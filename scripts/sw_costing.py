@@ -491,7 +491,7 @@ def collect_costing_evidence(cost_part) -> dict[str, Any]:
 # 定位:   段 4 续：把 Costing 的读数族挂上柜台（★ 护城河域）。
 # 官方依据: `IModelDocExtension.GetCostingManager` · `ICostManager` / `ICostPart` /
 #          `ICostAnalysis` / `ICostingDefaults`（★ 见 `scripts/sw_costing.py` 的来源块）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖: 后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 

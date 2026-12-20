@@ -38,7 +38,7 @@ previews  = drawing_save_review_previews(drawing_model, out/"previews", views=(.
 #           tView` ·
 #          `ISheet.GetName` / `GetProperties2` / `GetSheetFormatName` · `IView.GetName2` / `Type` / `GetNextView`；
 #          官方示例 `C:\\swapi\\examples\\Get_Drawing_View_Names_and_Types_Example_CSharp.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 本模块为静态比对后新写，**真机验证状态见 `output/drawing-query-evidence.json`**（铁律 2）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
@@ -402,7 +402,7 @@ def view_annotations_report(model) -> dict:
 #     bool ScaleAnnoTextHeight)` · "Sets the scale for this drawing sheet." ·
 #     "You can get the two scale values from the sheet by using ISheet::GetProperties"）·
 #   `C:\swapi\types\ISheet\GetProperties.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 

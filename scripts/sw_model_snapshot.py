@@ -176,7 +176,7 @@ ELEMENT_KIND_ZH = {**_ELEMENT_KIND_ZH_SKETCH, **_ELEMENT_KIND_ZH_NON_SKETCH}
 #          官方**没有** IAssemblyDoc.GetMates，已核实）·
 #          IEdge.GetStartVertex/GetEndVertex · IVertex.GetPoint · IFace2.GetEdges ·
 #          ISurface.IsCylinder（**属性**）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

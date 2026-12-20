@@ -14,7 +14,7 @@ r"""@brief 真机冒烟：`sw_export.export_to_bmp` —— ★★ **读 BMP 头�
 # 文件:   tools/verify_bmp_smoke.py
 # 定位:   给 `scripts/sw_export.export_to_bmp`（轮 146 补的 `export_image`）取真机证据。
 # 官方依据: `C:\swapi\types\IModelDoc2\SaveBMP.md`；BMP 头结构见微软 BMP 格式（小端）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

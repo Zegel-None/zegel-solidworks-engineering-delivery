@@ -58,7 +58,7 @@ from scripts.sw_connect import try_member as _member  # noqa: E402
 #          IAssemblyDoc\CreateMate.md / CreateMateData.md（继任者，`*` 表示支持预选）·
 #          ICoincidentMateFeatureData\EntitiesToMate.md · enums\swMateType_e.md（COINCIDENT=0）·
 #          IModelDocExtension\SelectByRay（12 参）· enums\swAddMateError_e.md
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

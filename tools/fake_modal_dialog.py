@@ -22,7 +22,7 @@ python tests/test_modal_dialogs_can_fire.py  # 测试会自己起/杀它
 # 文件:   tools/fake_modal_dialog.py
 # 定位:   给 Spec Kit `069` 提供「判据能不能真的响」的靶子（事实 62 的精神）。
 # 官方依据: Win32 预定义类 `#32770`（对话框）；`CreateWindowExW` / `GetMessageW`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

@@ -9,7 +9,7 @@
 #   官方依据: `c:\swapi\types\IFeatureManager\InsertEndCapFeature3.md`
 # （Remarks 逐字「select one or more **end faces**」；★ **没给 mark**，官方例子用 **0**
 # ）
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

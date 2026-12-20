@@ -16,7 +16,7 @@ r"""@brief 真机冒烟：`sw_equation`（把 `stitched` 往 `verified` 推一�
 # 文件:   tools/verify_equation_smoke.py
 # 定位:   给 `scripts/sw_equation.py`（`028` 补的能力）取**真机**证据。
 # 官方依据: `scripts/sw_equation.py` 的来源块（反射 + `C:\swapi`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────
 """

@@ -8,7 +8,7 @@
 # 官方依据: ① SolidWorks 官方
 #             [草图状态](https://help.solidworks.com/2026/Chinese-simplified/SolidWorks/acadhelp/c_moving2d3d_sketch_states.htm)
 #           ② `specs/315-eval-corpus/sketch-definition-protocol.md`
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # -----------------------------------------------------------------------------
 from __future__ import annotations

@@ -32,7 +32,7 @@ python tools/capture_simulation_evidence.py
 #         以及判据 A9 的落地。采集的调用全部来自 `scripts/sw_simulation.py`
 #         与 `scripts/sw_part.py`（那两个模块里的官方签名已各自核过）。
 # 官方签名依据: 本脚本**不引入新的 COM 成员**，只调用两个模块里已核过的函数。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 连真机（需要运行中的 SolidWorks + Simulation 加载项）。不在 pytest 里跑，
 #   避免拖慢常规测试；由人按需执行。**未在本机之外的环境实测。**
 # 覆盖:   全文件

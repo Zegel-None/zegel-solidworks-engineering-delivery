@@ -54,7 +54,7 @@
 # 定位:   objective⑤ 的推广：把"双假对象互锁"从一处扩到全仓 + 多族。
 # 官方依据: `sw_com_traps.DEPRECATED_ENTRIES`（★ 每条带官方 `Superseded by` 的依据）·
 #   调研 v2 发现②（`Cai-aa/CAD-Agent-Hub`，MIT，★ 只读其测试形状，未抄文本）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

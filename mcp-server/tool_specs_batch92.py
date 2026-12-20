@@ -27,7 +27,7 @@
 # **成立
 #        ⇒ 装配里必须给 `ambiguous`；
 #     ③ `GetDocumentDependencies2` 「**Library features 不会返回**」⇒ 盲区要随返回值带出去。
-# 许可:   本仓库 MIT。★ 无第三方代码引入（全部按官方签名自建）。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入（全部按官方签名自建）。
 # 规模:   **6 个工具** ⇒ 工具数 433 → **439**
 # ★★ 本批**不做**的（★ 裁决书已裁掉，**别顺手补**）：
 # · idx 273 `setup_template_positions` —— **缓办**（域未分类 + 要用 `ISheet::SetProperti

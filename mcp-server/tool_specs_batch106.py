@@ -9,7 +9,7 @@
 #            · `scripts/sw_part.py` 的来源块（linear_pattern_report）
 #            · `scripts/sw_curve_and_split.py` 的来源块（insert_mate_reference）
 #            · `scripts/sw_assembly.py` 的来源块（iter_feature_tree）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 规模:   **3 个工具** ⇒ 工具数 469 → **472**
 # ★★★ 等级如实：★ 本条**只增加暴露面**，★ **不动台账任何 `level`** ✓
 #   （★ 挂柜台定则：暴露成功 / 可运行 / 返回语义已验证是**三件事**）✓

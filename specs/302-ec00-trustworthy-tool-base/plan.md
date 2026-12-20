@@ -52,7 +52,7 @@
 | ★ **结构化 markdown**（精确签名／枚举值） | `C:\swapi\`（`README.md`/`docs`/`enums`/`examples`/`index`/`types`）；★ 入口 `python <mech-design>/tools/sw_know.py <子命令>`（`member`/`type`/`enum`/`find`/`examples`/`domain`/`suggest`/`verify`/`stats`） | ★ **已定位**：目录与 `sw_know.py` 均存在 | ★ 官方资料；★ **参考不代表可复制代码** | ★ 查精确签名与枚举值 | ★ 与类型库冲突时**以类型库为准** |
 | ★ **出厂 interop 类型库**（反射 · ★ 第三套源 · ★ **冲突裁决者**） | ★ `docs/sources.md`：读 `redist` 里 interop DLL，`Assembly.ReflectionOnlyLoadFrom(...).GetTypes()` | ★ **未定位**：本会话未核到 DLL 实际路径。★★ **区分口径**：`scripts/sw_selection_spec.py` 来源块对 `SolidWorks.Interop.sldworks.dll` 反射的引用属**历史既有引用**，★ **不代表本次已核验该 DLL 的路径或内容** | ★ 读官方程序集，**非实测**；★ **不得复制** | ★ 补 CHM 与 `C:\swapi` 缺的广度；★ **签名冲突最终裁决** | ★ 铁律 4 口径：`FeatureFillet3` 类型库 14 参数 vs 官方文档 7 参数 ⇒ ★ **以出厂类型库为准** |
 
-★★ **license 列口径**（宪法 §IV）：★ 本仓 MIT ⇒ 可复用本仓代码，★ 义务 = **保留版权与许可声明**；
+★★ **license 列口径**（宪法 §IV）：★ 本仓 MITNC-1.0 ⇒ 可复用本仓代码，★ 义务 = **保留版权与许可声明**；
 ★★ 官方资料与未明确许可的外部来源 ⇒ **只读思想，不抄代码不抄文本**。
 
 ★★★ **裁决顺序**（★ 本特性遵守）：

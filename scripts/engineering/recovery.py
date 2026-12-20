@@ -14,7 +14,7 @@
 #           py` 的既有资产（`FenceToken` /   `VersionBinding.matches` / `RecoveryPlan.HA
 #           S_GLOBAL_TRANSACTION = False`）③ 本仓**事实 8**（返回值不可信 ⇒ 窗口②必须**
 #           回读**判）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 等级 `stitched`：★ 尚未真机验证（真机验收入口 `tools/run_stage3_recovery.py`）。
 # ─────────────────────────────────────────────────────────────────────────────

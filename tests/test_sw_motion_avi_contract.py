@@ -12,7 +12,7 @@
 # 官方签名依据: `IMotionStudy::SaveToAVI(String, AVIParameter)`（**2 参**）·
 #         `IMotionStudyManager::CreateAVIParameter()`（**零参**）·
 #         `IAVIParameter` 的 15 个属性（反射里是 get_/set_）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────
 """

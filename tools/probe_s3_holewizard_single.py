@@ -59,7 +59,7 @@ from scripts.sw_feature_readback import feature_info, feature_names, hole_params
 #          IModelDocExtension.SelectByRay（经 resolve_face_selector + 射线）·
 #          IWizardHoleFeatureData2.ThruHoleDiameter / ThruHoleDepth
 #          （经 sw_feature_readback.hole_params；★ 单位口径见该函数 docstring）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

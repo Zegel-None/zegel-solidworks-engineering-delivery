@@ -23,7 +23,7 @@
 # 用法:   `python tools/lean_first_sentence.py --map <映射.json> [--apply]`
 #   ★ 映射形如 `{"solidworks_sweep_surface": "扫描曲面：按轮廓 + 路径生成一张曲面。"}` ✓
 #   ★ **不给 `--apply` 就是只演算**（★ 只打印将要插什么 ✓、★ 不写文件 ✓）
-# 许可:   本仓库 MIT。★ 只读 + 只插行。覆盖: 全文件
+# 许可:   本仓库 MITNC-1.0。★ 只读 + 只插行。覆盖: 全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 

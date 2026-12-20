@@ -17,7 +17,7 @@
 #         `output/bunny-rows-salvaged.json`（第一坡从截断值里救回的那 21 行）
 # 定位:   把多路产物合成一份，交给 `tools/check_bunny_toolspec_rows.py` 过门禁 ✓
 # 官方依据: 无（本仓自建工具）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations

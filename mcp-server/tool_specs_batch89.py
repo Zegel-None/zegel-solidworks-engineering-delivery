@@ -26,7 +26,7 @@
 #     ★ 真源是**本仓** `scripts/sw_costing.py`（它的来源块逐字写着依据是
 #     「**反射确认的实参个数** `COSTING_ARITY`」，成员名如 `ICostManager` / `ICostModel`）
 #     ⇒ ★ **不编官方签名**（铁律 5），doc 里如实说明真源 ✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 规模:   **5 个工具** ⇒ 工具数 414 → **419**
 # ★★ 本批**不做**的（FR-002/D-5 要求记"不做 + 原因"）：
 #     · `sw_costing.get_body_count` / `get_bodies` / `get_costing_method` /

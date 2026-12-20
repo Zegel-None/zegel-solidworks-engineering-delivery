@@ -9,7 +9,7 @@
 #         本模块给出唯一实现。判据 = `scripts/check_repo_uniformity.py` 指标⑤只降不升。
 # 官方依据: `unicodedata.east_asian_width` 的 `W`（Wide）与 `F`（Fullwidth）两类 ≠ 1 列。
 #         第 7 轮实测过：按**字符数**折行，ruff 的 E501 反而**变多**（因为 CJK 计 2 列）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

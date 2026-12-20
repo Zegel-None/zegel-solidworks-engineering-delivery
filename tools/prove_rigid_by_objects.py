@@ -18,7 +18,7 @@
 # 官方依据: `ICWLoadsAndRestraintsManager.AddRigidConnector(PersistIDFaceArray, PersistI
 #           DTargetArray)`
 #   （★ 出厂类型库反射）· `IBody2.GetFaces` · `swsAnalysisStudyTypeStatic = 0`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

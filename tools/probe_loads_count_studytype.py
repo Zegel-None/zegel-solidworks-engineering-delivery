@@ -11,7 +11,7 @@
 #     （★ 而不是继续在能力层猜）。
 # 官方依据: `ICWLoadsAndRestraintsManager.Count`（官方属性）·
 #   `swsAnalysisStudyTypeStatic = 0` / `swsAnalysisStudyTypeThermal = 3`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

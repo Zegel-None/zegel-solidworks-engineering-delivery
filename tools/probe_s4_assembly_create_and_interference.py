@@ -73,7 +73,7 @@ from scripts.sw_connect import try_member as _member  # noqa: E402
 #          IAssemblyDoc.AddComponent5 / GetComponents（经 sw_assembly.add_component /
 #          get_components）· IAssemblyDoc.GetMates（配合数）·
 #          IInterferenceDetectionMgr（经 sw_assembly 既有实现）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

@@ -18,7 +18,7 @@
 # 「**反射确认的实参个数** `COSTING_ARITY`」，接口 `ICostManager` / `ICostModel` / `ICos
 # tAnalysis`）
 #   ⇒ ★ **不编官方签名**（铁律 5），doc 里如实说明真源与"官方是属性还是方法" ✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 规模:   **3 个工具** ⇒ 工具数 419 → **422**
 # ★★ 本批**不做**的（FR-006/D-5）：
 #     · `sw_costing.read_cost_analysis` —— ★ 早已挂成 `solidworks_costing_read_analysis` ✓

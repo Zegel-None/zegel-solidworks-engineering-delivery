@@ -441,7 +441,7 @@ def deprecated_successor(member: str, interface: str = "") -> str | None:
 #   ⇒ ★ **`scripts/sw_api_*.py` 是反射转储表**（列出**所有**成员名），
 #     ★★ **它不是调用、也不是实现** ⇒ 凡"扫仓库"一律先排除。
 # 覆盖:   后续同级定义
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ────────────────────────────────────────────────────────────────────
 def iter_real_sources(root: Path | str | None = None, pattern: str = "sw_*.py"):
     """★ 逐个 yield **真实现**的源文件（★ **排除 `sw_api_*.py` 反射转储**）。

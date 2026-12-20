@@ -23,11 +23,11 @@
 
 | # | 需求 | 来源 | 许可 |
 |---|---|---|---|
-| FR-001 | `deprecated_successor(member, interface="")`：给接口 ⇒ 按 `(接口, 成员)` **精确查**；不给接口 ⇒ **只有唯一后继时**才回它，★ **按名歧义回 `None`（不猜）** | 本项目自身（`scripts/sw_com_traps.py`） | 本仓库 MIT |
-| FR-002 | `ambiguous_deprecated_members(table=None)`：把「同名 · 不同后继」**显式报出来**（★ 空 = 无歧义；★ `table` 可注入，供单测喂合成表） | 本项目自身 | 本仓库 MIT |
-| FR-003 | **准入三关**判据（真树逐条 + 合成负例）：关 0 按名歧义 = 0 · 关 1 在官方索引里 · **关 2 后继 = 官方链的终点** · 关 3 后继**在仓库里真的被调用** | `specs/202-*/recon/official-obsolete-index.json`（`tools/build_obsolete_index.py` 生成，★ 只读官方 `C:\swapi\types\**\*.md` 的 `Obsolete` 段） | 本仓库 MIT（★ 索引是官方文本的**解析产物**，非第三方代码） |
-| FR-004 | **边界冻结**：★「官方**链终点跨接口不同**」的名字，**未经表态不得进表**（豁免走 `_AMBIGUOUS_NAME_ALLOWLIST`，现为空） | 本项目自身 | 本仓库 MIT |
-| FR-005 | MCP 工具 `solidworks_api_deprecated_successor` 补 `interface` 形参并**说明 `None` 还表示"按名歧义"** | `mcp-server/tool_specs_batch80.py` | 本仓库 MIT |
+| FR-001 | `deprecated_successor(member, interface="")`：给接口 ⇒ 按 `(接口, 成员)` **精确查**；不给接口 ⇒ **只有唯一后继时**才回它，★ **按名歧义回 `None`（不猜）** | 本项目自身（`scripts/sw_com_traps.py`） | 本仓库 MITNC-1.0 |
+| FR-002 | `ambiguous_deprecated_members(table=None)`：把「同名 · 不同后继」**显式报出来**（★ 空 = 无歧义；★ `table` 可注入，供单测喂合成表） | 本项目自身 | 本仓库 MITNC-1.0 |
+| FR-003 | **准入三关**判据（真树逐条 + 合成负例）：关 0 按名歧义 = 0 · 关 1 在官方索引里 · **关 2 后继 = 官方链的终点** · 关 3 后继**在仓库里真的被调用** | `specs/202-*/recon/official-obsolete-index.json`（`tools/build_obsolete_index.py` 生成，★ 只读官方 `C:\swapi\types\**\*.md` 的 `Obsolete` 段） | 本仓库 MITNC-1.0（★ 索引是官方文本的**解析产物**，非第三方代码） |
+| FR-004 | **边界冻结**：★「官方**链终点跨接口不同**」的名字，**未经表态不得进表**（豁免走 `_AMBIGUOUS_NAME_ALLOWLIST`，现为空） | 本项目自身 | 本仓库 MITNC-1.0 |
+| FR-005 | MCP 工具 `solidworks_api_deprecated_successor` 补 `interface` 形参并**说明 `None` 还表示"按名歧义"** | `mcp-server/tool_specs_batch80.py` | 本仓库 MITNC-1.0 |
 
 ★ **不做**（★ 明写理由）：
 - ★ **不灌表** —— 82 个候选里 **11 个真歧义**，且每条都要"读两边签名"；★ 先把准入立起来（★ 与 224/237 同族顺序）。

@@ -48,7 +48,7 @@
 #     （6 参 `void`；★ "profile selections should be **1**"）
 #   · `C:\swapi\types\IModelDoc2\InsertLoftRefSurface.md`（★ **Obsolete** 那一行）
 #   · `C:\swapi\types\IModelDoc2\InsertSweepRefSurface{,2}.md`（★ **两个都 Obsolete**）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件（★ 逐函数另有来源块）。
 # ─────────────────────────────────────────────────────────────────────
 #

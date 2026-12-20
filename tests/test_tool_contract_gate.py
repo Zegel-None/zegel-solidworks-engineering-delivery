@@ -11,7 +11,7 @@
 #         一处误伤 498 条的机器 ✓
 # 官方依据: DSH `agent-experience`（「Describe behavior, not implementation」）
 #         + `@local/dsh-lean-mode/index.mjs` L130-131（lean 下 `description = firstLine`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

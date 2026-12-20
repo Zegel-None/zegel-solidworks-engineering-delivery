@@ -27,7 +27,7 @@ r"""@brief 探针：**从 model 取「草图对象」的三条路**，以及关�
 #           t-routes.json`。
 # 官方依据: `IModelDoc2.GetActiveSketch2` · `ISketchManager.ActiveSketch`
 #          （见 `C:\swapi\` 与 `D:\AI\SW\AI Solidworks\官方文档\` 的两处官方示例）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 真机脚本：跑之前确认只有一个 SolidWorks 实例（已知事实 24）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────

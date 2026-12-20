@@ -27,7 +27,7 @@ r"""@brief 探针：**回读着 mark 计数**去选 2 个草图实体，再试 `
 #           」的证据。
 # 官方依据: `IModelDoc2.InsertCompositeCurve`（Remarks：`SelectByID2` + mark 1）·
 #          `ICompositeCurveFeatureData.GetEntitiesToJoinCount` · `ISketch.GetSketchSegments`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

@@ -44,7 +44,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 #          起因：2026-10-26 手写 MHT 解析（boundary/CRLF）两次提取 0 张（根因 H）。
 # 官方依据: RFC 2045/2046（MIME）· Python 标准库 `email`（policy.default）；
 #          PSR 由 Windows 问题步骤记录器生成，图片为 `image/jpeg`。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

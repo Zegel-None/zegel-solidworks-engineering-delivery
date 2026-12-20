@@ -34,7 +34,7 @@ r"""@brief 探针：绕开不通的 `AddIndicator`，试 **`IGtolFrame.SetSymbol
 # 定位:   给 Spec Kit `091` 判定 `SetSymbolXml` 能否补上 `AddIndicator` 那半。
 # 官方依据: `C:/swapi/types/IGtolFrame/{SetSymbolXml,GetSymbolXml}.md`；出厂反射
 #          `Boolean SetSymbolXml(String)` / `String GetSymbolXml()`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

@@ -33,7 +33,7 @@
 # TranslateSurface2 / CapEnd1 / CapEnd2 / DeleteOriginalFace / KnitResult · **返回 void*
 # *）·
 #   ★ 反射 arity 表 `scripts/sw_api_sldworks.py:4300` = **22**（★ 两源一致，铁律 4）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -222,7 +222,7 @@ def create_extruded_surface_report(
 # Remarks：「Make selections using `IModelDocExtension::SelectByID2` with a **mark numbe
 # r of 1**」·
 #    「A knit tolerance's: lower limit is **0.0001 mm** · upper limit is **0.1 mm**」）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 

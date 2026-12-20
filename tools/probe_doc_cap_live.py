@@ -40,7 +40,7 @@ sys.path.insert(0, str(R / "tools"))
 #          本探针故意开 5 个**我方**文档，验证 enforce_doc_cap 只留 1 个。
 # 官方依据: ISldWorks::GetDocuments · ISldWorks::ActiveDoc · ISldWorks::CloseDoc ·
 #          ISldWorks::CloseAllDocuments（**不用**，它会连别人的一起关）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

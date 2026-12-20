@@ -18,7 +18,7 @@
 # 官方依据: `AddRelation( System.object Entities, System.int RelationType )`（★ 2 参 · ★
 #            已核）+ `## Remarks`「A sketch must be active for this method to have any e
 #           ffect.」+ `ISketchSegment::GetRelationsCount`（★ 回读判据）
-# 许可:   本仓库 MIT。★ 无第三方代码引入（★ 引用的四家仅作对照）。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入（★ 引用的四家仅作对照）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

@@ -24,7 +24,7 @@ r"""@brief 探针：`iter_studies` 与 `create_static_study` 的**真实形状**
 # 文件:   tools/probe_simulation_study_shapes.py
 # 定位:   给 Spec Kit `141` 定工具设计（★ 形状决定"列研究"能不能挂）。
 # 官方依据: `ICWStudyManager.CreateNewStudy3/2/1` · `ICWModelDoc.StudyManager`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 真机脚本：跑之前确认只有一个 SolidWorks 实例（已知事实 24）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

@@ -13,7 +13,7 @@
 #     `tools/capture_simulation_loads_evidence.py` 的 `call_via_tool`）。
 # 官方依据: `IFeatureManager.CreateDefinition(swFmBaseFlange)`（base flange）·
 #   `IModelDoc2.ExportToDWG2(..., swExportToDWG_e)`（展开 DXF）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

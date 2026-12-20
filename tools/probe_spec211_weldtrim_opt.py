@@ -22,7 +22,7 @@
 #   ★ 主判据一律**回读**：★ **特征树多了新特征**（★ 不看返回值 ✓）
 # 官方依据: `C:\swapi\types\IFeatureManager\InsertWeldmentTrimFeature2.md`（签名 + Param
 #           eters + Remarks）
-# 许可:   本仓库 MIT。无第三方代码引入。覆盖: 全文件
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。覆盖: 全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 

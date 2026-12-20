@@ -18,7 +18,7 @@
 #           `validate_hole_positions` —— ★ **本仓早已有**的孔读取链）
 # 定位:   ★ 守卫「孔组的孔径/孔位**必须有几何回读**」；★ 补 EC05 的 runtime 面。
 # 官方依据: `IFeatureManager::HoleWizard5`（★ 建孔）· B-Rep 圆柱面（★ 回读）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   只读（★ 读证据 JSON —— ★ 不碰 COM）
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

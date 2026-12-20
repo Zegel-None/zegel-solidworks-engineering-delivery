@@ -19,7 +19,7 @@
 #         ★ 同形先例：`tool_specs_batch17.py` 的角度那条（`_consumed` + `derived_args`）✓
 # 官方依据: `IFeatureManager/FeatureExtrusion3.md`（D1 = 深度）· `IDimension/SetSystemValue3.md`
 #           （NewValue = 米）· 本仓 `sw_connect.mm()`（规则 2 点名的换算助手）✓
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────
 from __future__ import annotations

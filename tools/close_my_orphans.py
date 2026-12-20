@@ -52,7 +52,7 @@ from scripts.sw_connect import get_com_member  # noqa: E402
 #          脏文档 `CloseDoc` 关不掉、`SetSaveFlag` 是"标脏"不能清脏
 #          ⇒ 只能用 `CloseAllDocuments(IncludeUnsaved=True)`，但必须先逐条核归属。
 # 官方依据: ISldWorks::CloseAllDocuments · ISldWorks::CloseDoc · ISldWorks::GetDocuments
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

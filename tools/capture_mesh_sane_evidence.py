@@ -27,7 +27,7 @@ r"""@brief 真机证据：**网格参数生效判据**（24h 段 5「修地基�
 # 文件:   tools/capture_mesh_sane_evidence.py
 # 定位:   Spec Kit `145` 的验收：产出 `output/mesh-sane-evidence.json`。
 # 官方依据: `ICWMesh.GetDefaultElementSizeAndTolerance`（本模块已记两次实测差 1000 倍）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 真机脚本：跑之前确认只有一个 SolidWorks 实例（已知事实 24）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

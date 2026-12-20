@@ -57,7 +57,7 @@
 # · `IModelDoc2.InsertNote`（注释）· `IView.InsertHoleTable3` / `ISheet.InsertRevisionTa
 # ble2`（表）
 #     · `IDrawingDoc.InsertCenterMark3` / `IView.AutoInsertCenterMarks2`（中心符号线）
-#   许可:   本仓库 MIT。★ **无第三方代码引入**。
+#   许可:   本仓库 MITNC-1.0。★ **无第三方代码引入**。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

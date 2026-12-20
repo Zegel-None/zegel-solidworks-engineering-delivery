@@ -98,7 +98,7 @@
 ## 7. 许可与红线
 
 - MIT（`LICENSE:3`，`Copyright (c) 2024 AutoCAD MCP Server Contributors`）：可读、可抄、可改、可商用，**义务只有保留版权声明**。
-- **红线一**：`pid` 那 12 个操作背后的符号库是**第三方商业库**（CAD Tools Online，须装在 `C:\PIDv4-CTO\`，`README.md:142` + `mcp_dispatch.lsp:1216`），**不在本仓 MIT 覆盖范围内** ⇒ 只能借 P&ID 的**分派形态**，不得把 CTO 符号当自有资产复制。
+- **红线一**：`pid` 那 12 个操作背后的符号库是**第三方商业库**（CAD Tools Online，须装在 `C:\PIDv4-CTO\`，`README.md:142` + `mcp_dispatch.lsp:1216`），**不在本仓 MITNC-1.0 覆盖范围内** ⇒ 只能借 P&ID 的**分派形态**，不得把 CTO 符号当自有资产复制。
 - **红线二**：`execute_lisp` 是任意 AutoLISP 执行（`README.md:158`），无沙箱、无 AST 校验（对比 Blender 有 opt-in 校验，本仓完全没有）。这种能力不得原样进入我方交付路径。
 - **红线三**：`lisp-code/mcp_dispatch.lsp` 50788 字节、`attribute_tools.lsp` 15170 字节（本地 `Get-ChildItem`），是 LISP 方言实现，与本方 COM 后端**语言层不同构** ⇒ 借机制不借代码。
 

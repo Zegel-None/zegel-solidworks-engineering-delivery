@@ -30,7 +30,7 @@ r"""@brief 真机证据：**渲染材质与外观域**（24h 段 5 的「方程 
 #           n`。
 # 官方依据: `IModelDocExtension.SetMaterialPropertyValues2` 族 / `IRenderMaterial`
 #          （见 `scripts/sw_appearance.py` 与 `scripts/sw_render_material.py` 的来源块）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 真机脚本：跑之前确认只有一个 SolidWorks 实例（已知事实 24）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

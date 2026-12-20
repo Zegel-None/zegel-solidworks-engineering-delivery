@@ -11,7 +11,7 @@ import time
 # 文件:   tools/_stall_fixture.py
 # 定位:   只用于 `tests/test_isolate.py` 验证 `sw_isolate` 的**超时 / 杀子进程**分支。
 # 官方依据: 不适用（一个 `time.sleep`）
-# 许可:   本仓库 MIT。
+# 许可:   本仓库 MITNC-1.0。
 # 覆盖:   下面这个 `forever`
 # ─────────────────────────────────────────────────────────────────────────────
 def forever() -> str:

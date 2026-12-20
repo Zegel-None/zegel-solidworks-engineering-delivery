@@ -20,7 +20,7 @@
 # 官方依据: 出厂程序集 `D:\Program Files\SOLIDWORKS Corp\SOLIDWORKS\api\redist\
 #   SolidWorks.Interop.sldworks.dll` 的 `System.Runtime.InteropServices.GuidAttribute` ·
 #   `TypeLibTypeAttribute`（★ 真机：`FHidden, FDual, FDispatchable`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

@@ -19,7 +19,7 @@ r"""@brief 真机冒烟：`sw_part.insert_composite_curve` —— ★★ **定�
 #           取真机证据。
 # 官方依据: `C:\swapi\types\IModelDoc2\InsertCompositeCurve.md`；
 #          `examples\Insert_a_Composite_Curve_Example_CSharp.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

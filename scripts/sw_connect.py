@@ -713,7 +713,7 @@ def select_by_id(extension, entity_name, entity_type, append=False, mark=0):
 #         IModelDocExtension.SelectByID2(String, String, Double, Double, Double, Boolean,
 #         Int32, Callout, Int32) 与 AddRenderMaterial(RenderMaterial, Int32&)。
 #         反射清单：D:\AI\SW\_raw\topo-reflect\iface_cosworks.txt。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   从本行到本文件内 out_i4 / create_empty_dispatch_variant 两个函数结束。
 # ────────────────────────────────────────────────────────────────────
 def out_i4(value: int = 0):
@@ -783,7 +783,7 @@ def out_dispatch(value=None):
 # 官方签名依据: ICWForce 的 `set_ForceType(Int32)` / `set_Unit(Int32)` /
 #         `set_NormalForceOrTorqueValue(Double)`（反射里是 `set_` 前缀）
 #         ⇒ 但在 pywin32 迟到绑定下**这三个名字都取不到**，只有属性赋值可用。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数整体（自本行至函数结束）
 # ─────────────────────────────────────────────────────────────────────────
 def set_com_member(obj, attr_name, value):
@@ -1260,7 +1260,7 @@ def new_document(sw, doc_type="part", template_path=None):
 # 未在本机实测: 不适用 —— ★ 本函数**已真机实测**（`output/open-doc-rootfix-evidence.json
 # `：
 #   ★ `external_ref_left = []` ⇒ 那个对话框**根本没有出现**）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数整体（自本行至函数结束）
 # ─────────────────────────────────────────────────────────────────────────────
 def open_document(sw, file_path, read_only=False, silent=False, raise_on_error=False):
@@ -1466,7 +1466,7 @@ def open_document(sw, file_path, read_only=False, silent=False, raise_on_error=F
 #         ★ 读数：`output/_probe284_saveas3.txt` · `output/_probe284_saveas3_opt.txt`。
 # 官方依据: `C:/swapi/types/IModelDocExtension/{SaveAs,SaveAs2,SaveAs3}.md` · `…/GetAdva
 #           ncedSaveAsOptions.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ────────────────────────────────────────────────────────────────────
 def save_document(model, file_path=None):

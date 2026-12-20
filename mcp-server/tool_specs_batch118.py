@@ -10,7 +10,7 @@
 # 官方依据: `C:\swapi\types\IDrawingDoc\InsertModelAnnotations4.md`（8 参 / 返回
 #           IAnnotation 数组 / AllViews 语义）+ `InsertModelDimensions.md`（void，1 参）
 #           + `C:\swapi\examples\Insert_Model_Annotations_Example_CSharp.md`（调用序）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 规模:   **1 个工具**
 # ★★★ 等级如实：★★ 本工具**尚未真机建出非空插入** ⇒ 对应台账条目**只能到 `stitched`**
 #         （红线⑥），★ 工具声明里不出现任何「已验证」措辞 ✓

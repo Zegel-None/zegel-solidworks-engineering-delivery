@@ -14,7 +14,7 @@
 # 定位:   规格 `specs/204-tool-ramp/spec.md` 的 **SC-005**（FR-008 两块各至少 1 个工具
 #           并**真机跑过**）
 # 官方依据: 逐页见上面两个模块的来源块
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 真机脚本：跑之前确认只有一个 SolidWorks 实例（已知事实 24）；
 # ★ 一律这样起：`python tools/sw_guard.py --timeout 600 -- python tools/probe_fr008_expl

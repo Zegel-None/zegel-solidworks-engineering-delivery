@@ -16,7 +16,7 @@
 #         **⇒ 这个 bug 是 `tests/test_cad_reliability.py::`
 #            `test_discover_installation_supports_injected_filesystem` **尽职抓到的**
 #            —— 它注入的 `exists` 只认精确字符串，于是把「路径拼错」暴露成了断言失败。**
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────
 from __future__ import annotations

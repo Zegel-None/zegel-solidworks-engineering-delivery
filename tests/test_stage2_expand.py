@@ -7,7 +7,7 @@
 # 官方依据: ① 方法真源 `scripts/engineering/compiler.METHOD_LIBRARY`
 #           ② 本仓**事实 53**（启发式 ≥3 次修补即回退 ⇒ 展开只用确定性规则）
 #           ③ 阶段 1 给 `hole_group` 的拒绝码 `sub-method-not-expanded`
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # -----------------------------------------------------------------------------
 from __future__ import annotations

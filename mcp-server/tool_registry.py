@@ -45,7 +45,7 @@ ToolSpec(
 #         `docs/history/T-011-expose-capabilities-assessment.md` 的实现层。
 #         写法照 `server.py` 既有 45 个工具的形状抽取（见该文件 1031/1045/1090 行附近）。
 # 官方签名依据: 不适用（本模块只做 Python 层注册，不直接调 COM）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ **本模块尚未接入 `mcp-server/server.py`** —— 那正是本会话 `mcp__solidworks__*` 工具的来源，
 #   改它会动**正在运行的** MCP 表面（「单源运行」原则，已知事实 24）。
 #   接入 = 在 `server.py` 里 `from tool_registry import register, SPECS` + `register(mcp, SPECS)`。

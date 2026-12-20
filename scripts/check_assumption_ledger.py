@@ -13,7 +13,7 @@
 # 官方依据: 上游 `skills/sdf/references/llm-guardrails.md:26-35` 的五档来源枚举（user-pr
 #           ovided / upstream / target docs / measured / explicit assumption）+ 本仓 `AG
 #           ENTS.md` 验收 A4「verified 必须有我们自己的运行证据」
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   `docs/assumption-ledger.md` 全文 + `capabilities.yaml` 的 verified 条目
 # ⚠ 等级 `stitched`（未真机跑过整条链）：★ 但本门禁**自带负例自证**
 #   （★ 见 `selftest()`）—— 三条判据各造一条违规，★ 必须逐条报出来。

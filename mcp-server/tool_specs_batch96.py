@@ -20,7 +20,7 @@
 #   `C:\\swapi\\types\\IView\\GetAnnotationCount.md` ·
 #   ★★ `C:\\swapi\\examples\\Insert_Model_Annotations_Example_VB.md`（**调用序**：
 #     选中视图 → **ActivateView** → 清选区 → 调它）✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 规模:   **1 个工具** ⇒ 工具数 444 → **445**
 # ★★ **诚实边界（别读成「成了」）**：本条在真机上**只验到"可达 + 回读可用"**，
 #   ★★ **没能产出非空插入**（我们的零件**没有可插的标注/尺寸**）⇒ 能力标 **`stitched`** ✓

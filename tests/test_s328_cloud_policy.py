@@ -7,7 +7,7 @@
 # 官方依据: ① `output/PROJECT_STATUS_REVIEW_CONTINUATION.md` Q7（L114-161）逐字
 #           ② `metadata/cloud-policy.json`
 #           ③ ★★ 业主 2026-10-12 三条拍板
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # -----------------------------------------------------------------------------
 from __future__ import annotations

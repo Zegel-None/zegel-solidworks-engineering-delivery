@@ -11,7 +11,7 @@
 #          ★ 291 实测：`AddMate5` 的分流语义被写在 **5 处** ⇒ ★ 前 3 处改了、后 2 处漏了
 #          ⇒ ★★ 「改了 A 没改 B」**永远发现不了**（★ 且 docstring 是**施工指令**，会骗下一轮）」。
 # 官方依据: `C:/swapi/types/IFeatureManager/FeatureLinearPattern5.md`（★ 后继 `CreateFeature`）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   只读（★ 不连 COM）
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

@@ -34,7 +34,7 @@ python tools/prove_render_material_sequence.py --keep # 不关文档（调试）
 # aterial ·
 #   GetRenderMaterialsCount2）· `C:\swapi\types\IConfiguration\CreateDisplayState.md` ·
 #   `C:\swapi\types\IModelDocExtension\AddDisplayStateSpecificRenderMaterial.md`。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 新建临时文档并关闭（★ 不保存、不另存 —— 硬约束⑦）
 # ─────────────────────────────────────────────────────────────────────

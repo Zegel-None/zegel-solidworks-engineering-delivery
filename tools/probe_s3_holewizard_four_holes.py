@@ -53,7 +53,7 @@ from scripts.sw_review import collect_geometry_measurements  # noqa: E402
 # 官方依据: IFeatureManager.HoleWizard5 · IModelDocExtension.SelectByRay ·
 #          IWizardHoleFeatureData2.ThruHoleDiameter（经 hole_params）·
 #          B-Rep 孔心（经 sw_review.collect_geometry_measurements）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

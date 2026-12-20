@@ -15,7 +15,7 @@
 #             上游改了插件组成要同步，否则被遮蔽）
 #         `@deepseek-ai/dsh-mcp-client` 条目形状取自交接文档 §三（`serverName`/`transport`/
 #           `failOnStartupError: false` —— 后者是硬教训：握手挂起会拖死 dsh boot）
-# 许可:   本仓库 MIT。★ vendored 插件 `tools/dsh-preset/lean-mode/` 自带 LICENSE 与
+# 许可:   本仓库 MITNC-1.0。★ vendored 插件 `tools/dsh-preset/lean-mode/` 自带 LICENSE 与
 #         THIRD-PARTY.md，随本目录一起分发。
 # 覆盖:   单入口；`--dry-run` 只打印、`--apply` 才落盘
 # ⚠ 只改 `cordis.patch.yml` 里**哨兵注释包住的区段**；改前写备份并打印一行回滚命令。

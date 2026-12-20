@@ -46,7 +46,7 @@
 #          swUnitsPowerUnit_e.md · swUnitsTimeUnit_e.md · swUnitsMassPropMass_e.md ·
 #          swUnitsMassPropVolume_e.md
 #          （量纲清单取自这些官方枚举，不靠猜）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

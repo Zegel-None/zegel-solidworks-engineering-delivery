@@ -33,7 +33,7 @@ from sw_feature_readback import feature_names
 # 官方签名依据: `C:\swapi\types\IFeatureManager\InsertProtrusionBlend2.md`（18 参 · mark
 #  1/2/4/8）·
 #   ★ 反射 arity 表 `scripts/sw_api_sldworks.py:4426` = **18**（★ 两源一致，铁律 4）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

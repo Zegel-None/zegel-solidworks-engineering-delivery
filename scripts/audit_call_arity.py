@@ -12,7 +12,7 @@
 #         这一个管「调用形状对不对」。
 # 签名源: 由 D:\\AI\\SW\\tools\\reflect-interop.ps1 对官方 interop DLL 做
 #         纯元数据反射生成的 iface_*.txt（读官方程序集，非实测）。
-# 许可:   本仓库 MIT。纯 AST + 文本解析，无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。纯 AST + 文本解析，无第三方代码引入。
 # ⚠ 本工具为静态比对，未在本机实测 SolidWorks（见 AGENTS.md 铁律 2）
 # ⚑ 定位: 5 处存疑、1 处查不到 —— 见 docs/signature-audit.md 批次 5。
 #   其中「查不到」的 GetSheet 是真实缺陷（成员根本不存在，静默回落），
@@ -31,7 +31,7 @@ from __future__ import annotations
 #         这一个管「调用形状对不对」。详见模块 docstring。
 # 签名源: D:\AI\SW\tools\reflect-interop.ps1 对官方 interop DLL 做纯元数据
 #         反射生成的 iface_*.txt（读官方程序集，不是实测）。
-# 许可:   本仓库 MIT。纯 ast + 文本解析，无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。纯 ast + 文本解析，无第三方代码引入。
 # 覆盖:   全文件 —— 内聚型工具模块，逐个私有函数贴来源块无意义。
 # ⚠ 本工具为静态比对，未在本机实测 SolidWorks（见 AGENTS.md 铁律 2）
 # ────────────────────────────────────────────────────────────────────

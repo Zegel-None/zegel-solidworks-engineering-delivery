@@ -29,7 +29,7 @@ scratch 存到 `output/` 的**每轮子目录**；收尾**关件不保存** + **
 # 官方依据: 反射 `SketchRelation AddRelation(Object, Int32)` / `Void AddRelation(String)
 #           ` ·
 #          `C:\swapi\types\ISketchRelationManager\AddRelation.md`（Remarks：**必须有活动草图**）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

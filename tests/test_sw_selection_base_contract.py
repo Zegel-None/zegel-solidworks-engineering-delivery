@@ -11,7 +11,7 @@
 #   ③ ★ 非法输入 / `model=None` ⇒ **回 `ok=False` + 有原因**，**不崩**（★ 本模块不碰 COM ⇒ 可离线测）。
 # 官方依据: `ISelectionMgr.GetSelectedObjectCount2` · `IEntity.Select4` ·
 #   `ISelectionMgr.GetSelectionPoint2(Index, Mark)`（★ 2 参；★ 而 `GetSelectionPoint(AtIndex)` **1 参**）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

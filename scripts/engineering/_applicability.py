@@ -8,7 +8,7 @@
 #         「`device_class in (self.applicable_devices or ())`」）⇒ 抽成 mixin，两个类继承。
 #         判据 = `scripts/check_repo_uniformity.py` 指标⑤「跨文件同函数体组」只降不升。
 # 官方依据: 不适用（本模块只做集合属性判定）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ──────────────────────────────────────────────────────────────
 from __future__ import annotations

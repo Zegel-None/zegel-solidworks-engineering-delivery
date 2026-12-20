@@ -129,4 +129,4 @@ Use the docs below only for the **lean presentation layer** on top of it:
 
 ## License
 
-MIT. See [LICENSE](LICENSE) and [THIRD-PARTY.md](THIRD-PARTY.md) — `cordis.patch.yml` restates a preset composition from DeepSeek Harness (MIT, Copyright (c) 2026 DeepSeek); the plugin source is original.
+MITNC-1.0. See [LICENSE](LICENSE) and [THIRD-PARTY.md](THIRD-PARTY.md) — `cordis.patch.yml` restates a preset composition from DeepSeek Harness (MIT, Copyright (c) 2026 DeepSeek); the plugin source is original.

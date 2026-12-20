@@ -35,7 +35,7 @@ path='' · title='板1_rev-1.SLDPRT' · visible=True · saved=True
 # 官方依据: IModelDoc2.GetTitle / GetPathName / GetSaveFlag / ISldWorks.CloseDoc；
 #          ⚠ types/IModelDoc2/SetSaveFlag.md 逐字「Flags the document as dirty」
 #          ⇒ 没有 API 能安全清脏，所以本脚本**不尝试**绕过保存提示。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

@@ -58,7 +58,7 @@
 #   · `C:\\swapi\\enums\\swGlobalBoundingBoxResult_e.md`（★ **Success=0**）
 #   · `C:\\swapi\\types\\IFeatureManager\\InsertCoordinateSystem.md`（3 参 → Feature）
 #   · `C:\\swapi\\types\\IModelDoc2\\InsertCoordinateSystem.md`（★ **Obsolete** 那一行）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 # ★ 注：本文件**没有**头部多行 docstring（★ 上面那个是**注释块**，不是字符串）——

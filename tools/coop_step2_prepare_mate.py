@@ -26,7 +26,7 @@
 # 官方依据: IAssemblyDoc::AddComponent5（文件须已在内存）·
 #          IModelDocExtension::SaveAs（6 参）·
 #          IModelDoc2::ShowNamedView2 / ViewZoomtofit2
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

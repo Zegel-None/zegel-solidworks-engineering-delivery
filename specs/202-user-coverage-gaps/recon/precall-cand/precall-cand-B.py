@@ -37,7 +37,7 @@
 #   · 面没有名字（事实 32）⇒ 带 mark 的面只能走 `IModelDocExtension::SelectByRay`
 #     （★ `C:\swapi\types\IModelDocExtension\SelectByRay.md` 的签名第 10 个形参就是 `Mark`；
 #       ★ `SelectByID2.md` L93 官方明说「Otherwise, you can call SelectByRay」）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ **未在本机实测**（候选文件，★ 不许跑 SolidWorks）—— 铁律 2。
 # ─────────────────────────────────────────────────────────────────────────────

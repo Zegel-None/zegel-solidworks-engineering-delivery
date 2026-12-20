@@ -10,7 +10,7 @@
 #              `DRAWING_REQUESTED_VIEWS_UNSUPPORTED` / `DRAWING_VIEW_OPTIONS_UNSUPPORTED`
 #              / `DRAWING_REQUIRED_DIMENSIONS_UNSUPPORTED` / `DRAWING_GBT_TEMPLATE_MISSING`
 #           ③ `tools/tool_caller.py` 只认 `all_specs()`（476）而工具面是 521
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # -----------------------------------------------------------------------------
 from __future__ import annotations

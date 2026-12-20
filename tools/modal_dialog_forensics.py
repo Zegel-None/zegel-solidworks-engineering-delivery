@@ -40,7 +40,7 @@ pack = collect_dialogs()            # 或 collect_dialogs(pid)
 # 官方签名依据: 不适用（★ 本文件只调 Win32 `user32`/`gdi32`，不调 SolidWorks API）。
 # ★ 判据来源：`scripts/sw_connect.py` 的 `_DIALOG_CLASS = "#32770"`（Win32 `WC_DIALOG`）
 # 。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

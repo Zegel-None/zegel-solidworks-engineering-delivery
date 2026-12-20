@@ -13,7 +13,7 @@
 #           实）·
 #   `C:\\swapi\\types\\ISldWorks\\RunCommand.md` · `C:\\swapi\\enums\\swCommands_e.md`
 #   （`RecordPauseMacro=29` · `StopMacro=31; **opens the Save As dialog**`）✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 规模:   **1 个工具** ⇒ 工具数 447 → **448**
 # ★★ **诚实边界**：★ 真机只到「**成对调用可达 + 逐行回 True**」，
 # 而 ★★ **`RecordLine` 在「未开录制」时也回 `True`** ⇒ ★ **返回值证明不了「写进去了」**

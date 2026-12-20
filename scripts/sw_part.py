@@ -20,7 +20,7 @@ SolidWorks 零件建模工具
 #         但**代码里读不出来** ⇒ 本轮用 `call_com_member` **让名字表态**。
 # 官方签名依据: 本次迁移**不改任何 COM 调用**（只是换个名字），
 #         各调用的官方依据在原函数的来源块里。
-# 许可:   本仓库 MIT（上游部分见 `THIRD-PARTY-NOTICES.md`）。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0（上游部分见 `THIRD-PARTY-NOTICES.md`）。无第三方代码引入。
 # 覆盖:   全文件 —— ⚠ 本块是**轮 145 迁移这件事**的说明，
 #         它**不替代**本文件里原有的、更精确的逐函数来源块。
 # ─────────────────────────────────────────────────────────────────────
@@ -740,7 +740,7 @@ def sketch_slot(model, x1, y1, x2, y2, radius):
         ★★ **为什么保持形参名 `radius` 而不改成 `width`**：★ `sketch_slot` 是**既有公开函数**，
           ★ 改名会**改契约**（★ 破坏现有调用方与 MCP 工具的 Param 名）⇒
           ★★★ **在函数内换算**（★ 与 MCP 工具说明的「半径（即宽度的一半）」一致）✓
-    许可:   本仓库 MIT。★ 无第三方代码引入（★ 值抄自官方枚举与示例）。
+    许可:   本仓库 MITNC-1.0。★ 无第三方代码引入（★ 值抄自官方枚举与示例）。
     覆盖:   全文件
     ─────────────────────────────────────────────────────────────────────
     """
@@ -2350,7 +2350,7 @@ def rib(model, sketch_name, thickness, direction=True):
 #            and **should not be used for  > comparison or calculation purposes**. Furth
 #           ermore, the bounding box  > **may vary after rebuilding the model**.④ 单位：
 #           与官方其它几何接口一致，是**米** ⇒ 本模块在边界处换成毫米。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件 —— ⚠ 追加在文件尾，前面已有来源块 ⇒ 用「全文件」最稳。
 # ─────────────────────────────────────────────────────────────────────
 def get_bounding_box(model, *, body_index: int = 0, include_hidden: bool = False):
@@ -2412,7 +2412,7 @@ def get_bounding_box(model, *, body_index: int = 0, include_hidden: bool = False
 #           `Obsolete. Superseded by IModelDoc2::CreateEllipse2.`  `IModelDoc2.CreateEll
 #           ipse2(Double ×9)`    ⇒ `Obsolete. Superseded by ISketchManager::CreateEllips
 #           e.`  ⇒ **现行入口是 `ISketchManager.CreateEllipse`**（本模块采用的那个）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义 —— 本块文档化 `sketch_ellipse` 一个单元。
 # ─────────────────────────────────────────────────────────────────────
 def sketch_ellipse(model, cx, cy, major_x, major_y, minor_x, minor_y, z=0.0):
@@ -2475,7 +2475,7 @@ def sketch_ellipse(model, cx, cy, major_x, major_y, minor_x, minor_y, z=0.0):
 #           Manager::CreateCenterLine.`  `IModelDoc2.CreateCenterLineVB(Double ×6)` —— *
 #           *Void** 返回，    是同一件事的 VB 变体（不取返回值）。  ⇒ **现行入口是 `ISke
 #           tchManager.CreateCenterLine`**（本函数采用的那个）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义 —— 本块文档化 `sketch_centerline` 一个单元。
 # ─────────────────────────────────────────────────────────────────────
 def sketch_centerline(model, x1, y1, x2, y2, z=0.0):
@@ -2537,7 +2537,7 @@ def sketch_centerline(model, x1, y1, x2, y2, z=0.0):
 #           ` 只能在**建完之后**从特征上取（`IFeature::GetDefinition`）。④ ⚠ **`InsertDo
 #           me` 返回 `Void`** ⇒ **没有返回值可查** ⇒ 照事实 40：  失败必须用**别的**证据
 #           暴露（本函数的冒烟用**特征树** + **边界框增长**）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义 —— 本块文档化 `insert_dome` 一个单元。
 # ─────────────────────────────────────────────────────────────────────
 def insert_dome(model, height, reverse=False, elliptic=False):
@@ -2590,7 +2590,7 @@ def insert_dome(model, height, reverse=False, elliptic=False):
 #           返**的抓手。④ ⚠⚠ 本函数**必须用 `call_com_member`**（不是 `get_com_member`）
 #           ：  官方签名**零参** ⇒ 而 `get_com_member` 在无实参时会「**先试调一次**」
 #           （已知事实 84：对 COM 成员，"取"就等于"调"）⇒ 那样会**替调用方悄悄调一次**。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义 —— 本块文档化 `insert_composite_curve` 一个单元。
 # ─────────────────────────────────────────────────────────────────────
 def insert_composite_curve(model):
@@ -2818,7 +2818,7 @@ def insert_composite_curve_report(model, feature_name: str = ""):
 # 官方依据: `IModelDoc2.GetActiveSketch2`（★ 读活动草图；★ 只用于**判在不在**）·
 #          `ISketchManager.CreateLine` 等（★ 那些是被守卫的函数）
 #          ⚠ **官方文档没说**"不先 start 会怎样" ⇒ ★ 守卫的定性见上。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   下面这个包装器与它的应用循环
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -2992,7 +2992,7 @@ def create_axis_report(
 #      **段 1 的选择底座**（`resolve_selection`）—— ★ 那正是"把选择底座排在前面"的红利。
 # 官方依据: `C:\swapi\types\IModelDoc2\AddDimension2.md` · `C:\swapi\types\IFeatureManag
 #           er\FeatureLinearPattern3.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 

@@ -27,7 +27,7 @@
 # 官方依据: `ISketchManager::CreateEquationSpline2` · `IFeatureManager::FeatureCircularP
 #           attern4`
 #         `IFeatureManager::FeatureExtrusion3`（★ D1 = meters）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

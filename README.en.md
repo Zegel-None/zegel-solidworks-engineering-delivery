@@ -146,4 +146,4 @@ The authors and maintainers of the projects above made that experience readable,
 
 ## 8. Licence
 
-MIT, see [LICENSE](LICENSE). Third-party code and licence obligations are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+MITNC-1.0, see [LICENSE](LICENSE). Third-party code and licence obligations are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

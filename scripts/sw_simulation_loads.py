@@ -56,7 +56,7 @@ from typing import Any
 # docstring）。
 # ⇒ 所以：**取得到就用，取不到置 `None`**（★ 调用点据此判断），**绝不让整模块 import 失
 # 败**。
-# 许可:   本仓库 MIT。
+# 许可:   本仓库 MITNC-1.0。
 # 覆盖:   下面这段 `try` 导入
 # ─────────────────────────────────────────────────────────────────────
 try:
@@ -972,7 +972,7 @@ def apply_centrifugal_force_report(manager, model):
 # 后批**。
 # 官方依据: `ICWLoadsAndRestraintsManager` 的 `AddConvection` / `AddElasticConnector` /
 #   `AddHeatFlux` / `AddHeatPower` / `AddTemperature` / `AddRadiation`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -1077,7 +1077,7 @@ def apply_radiation_report(manager, model, radiation_type: int = 0):
 #           ` 的 VB 声明 ·
 # 本模块既有的来源块（`AddDistributedMass` / `AddRemoteLoad` 的官方声明**逐字抄在 L441-4
 # 49**）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -1173,7 +1173,7 @@ def apply_remote_load_report(
 # ⚠★ **算例类型**：★ 这两条是**连接件** ⇒ ★ 预期 **static**（★ 而**真机要验**，★ 不能一
 # 概而论）。
 # 官方依据: 出厂类型库反射（★ 形参名逐字来自它）· 本模块既有的 `_check` 与 arity 表
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -1241,7 +1241,7 @@ def apply_rigid_connector_report(manager, model, *, faces_per_side: int = 1):
 #           DTargetArray)`
 # （★ 出厂类型库反射逐字）· `IBody2.GetFaces`（★ `entities_on_body` 已在用）· 事实 32 /
 # 336 / 337
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -1302,7 +1302,7 @@ def apply_rigid_connector_by_objects_report(
 #           ·
 # `IAssemblyDoc.AddComponent5`（★ `sw_assembly.add_component` 已在用）· `swsAnalysisStud
 # yTypeStatic = 0`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 

@@ -25,7 +25,7 @@
 #         「机器出草稿（可复现）+ 人核语义（留 verified.notes）」两半。
 # 官方依据: 官方页 front-matter 逐字含 `type:` / `member:` / `kind:`
 #           （`C:\\swapi\\types\\IFeatureManager\\FeatureRevolve2.md` 头 6 行）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   `--all` 覆盖 `tools/list` 的每个工具；**不连 SolidWorks**
 # ─────────────────────────────────────────────────────────────────────
 """

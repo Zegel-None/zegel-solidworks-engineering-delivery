@@ -9,10 +9,10 @@
 |---|---|---|---|
 | FR-001 | 官方 `CreateDefinition` **宿主页清单**必须被显式表达（`IFeatureManager` + `IMotionStudy`），**不得**再把「宿主」当隐含前提 | `C:\swapi\types\IFeatureManager\CreateDefinition.md` · `C:\swapi\types\IMotionStudy\CreateDefinition.md` | 官方文档（非开源，无第三方许可） |
 | FR-002 | `host_pages()` 收**逐条点名**的条目（`swFmX ([[IIface]])`）⇒ 直接映射（**官方断言**）；`host_consts()` 收**所有**宿主页的 `Type` 清单 ⇒ 回答「这个常量属于哪个宿主」 | 同上（`IMotionStudy` 页每条都带 `[[接口]]`） | 同上 |
-| FR-003 | `scan_sites()` 每条站点记录新增 `hosts` 字段；诊断打印「官方宿主页=…」 | 本项目既有实现 | 本仓库 MIT |
-| FR-004 | 新门禁 `scripts/check_cd_host_scope.py`：`should-map` / `host-mismatch` / `ambiguous-host` 三码 + 下界冻结 + 零检查即红 + `[SKIP]` 便携 | 本项目自身（元门禁） | 本仓库 MIT |
-| FR-005 | 237 的下界同步：`BASELINE_CHECKED 5 → 6`、`BASELINE_UNMAPPED 3 → 2`；删 `sw_motion.py` 的多余声明 | 本项目自身 | 本仓库 MIT |
-| FR-006 | 两个**无官方宿主**站点的 `unmapped` 声明写明**精确证据**（不是「映射表没有」） | 本项目自身 | 本仓库 MIT |
+| FR-003 | `scan_sites()` 每条站点记录新增 `hosts` 字段；诊断打印「官方宿主页=…」 | 本项目既有实现 | 本仓库 MITNC-1.0 |
+| FR-004 | 新门禁 `scripts/check_cd_host_scope.py`：`should-map` / `host-mismatch` / `ambiguous-host` 三码 + 下界冻结 + 零检查即红 + `[SKIP]` 便携 | 本项目自身（元门禁） | 本仓库 MITNC-1.0 |
+| FR-005 | 237 的下界同步：`BASELINE_CHECKED 5 → 6`、`BASELINE_UNMAPPED 3 → 2`；删 `sw_motion.py` 的多余声明 | 本项目自身 | 本仓库 MITNC-1.0 |
+| FR-006 | 两个**无官方宿主**站点的 `unmapped` 声明写明**精确证据**（不是「映射表没有」） | 本项目自身 | 本仓库 MITNC-1.0 |
 
 ## 二、★★★ 先量：推翻交接单待办 2
 

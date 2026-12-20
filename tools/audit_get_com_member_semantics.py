@@ -21,7 +21,7 @@ r"""@brief 审计：`get_com_member(x, "Name")`（**无实参**）的调用点�
 # 文件:   tools/audit_get_com_member_semantics.py
 # 定位:   给 Spec Kit `063` 取证：`get_com_member`「取即调」的影响面。
 # 官方依据: 出厂反射 `D:\AI\SW\_raw\**\iface_*.txt`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

@@ -22,7 +22,7 @@ r"""@brief 验收命令：`costing` 的端到端真机闭环（**A9 的可跑工
 # 定位:   `capabilities.yaml` 的 `costing` 条目里 `evidence` 字段指向的就是本脚本。
 # 官方签名依据: `IModelDocExtension::GetCostingManager` / `ICostManager` / `ICostPart` /
 #         `ICostAnalysis` 的官方反射（`D:\AI\SW\_raw\reflect\iface_sldcostingapi.txt` 等）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 连真机；**只用自己新建的文档**；收尾恢复 CommandInProgress 并关自己的文档。
 # ─────────────────────────────────────────────────────────────────────────
 """
@@ -73,7 +73,7 @@ OUT = Path(Path(__file__).resolve().parents[1] / "output" / "costing-evidence.js
 # anufacture` …）。
 # ⚠ **判据不看 `CreateCostAnalysis` 的返回值** —— 它返 `None` 但分析确实建了
 #   （SolidWorks「返回码撒谎」家族）；判据取 `GetCostAnalysis() is not None`。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 连真机；只用自己新建的文档；收尾恢复 CommandInProgress。
 # 覆盖:   本文件全部代码
 # ────────────────────────────────────────────────────────────────────

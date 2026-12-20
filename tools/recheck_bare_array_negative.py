@@ -22,7 +22,7 @@ r"""@brief **负例校验**：证明 `scan_bare_array_args.py` 的判据抓得�
 # 定位:   给 Spec Kit `105` 提供「判据站得住」的证据（事实 62 的用法）。
 # 官方依据: 出厂反射 `D:/AI/SW/_raw/reflect_sldworks/iface_sldworks.txt`
 #          （`SketchSegment CreateSpline(Object)` / `CreateSpline2(Object, Boolean)`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

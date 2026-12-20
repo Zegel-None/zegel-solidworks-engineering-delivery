@@ -66,7 +66,7 @@ from scripts.sw_sketch_dimensions import (  # noqa: E402
 #           ISketchArc.GetCenterPoint2 / ISketchLine.GetStartPoint2（取两个点）
 #           IFeature.GetFirstDisplayDimension + IDisplayDimension.GetNext2（数尺寸）
 #           事实 422：必须先选中实体；判据用尺寸计数，不看返回值
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

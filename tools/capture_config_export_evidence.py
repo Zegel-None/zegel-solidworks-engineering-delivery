@@ -24,7 +24,7 @@ r"""@brief 真机证据：**配置族 6 + 导出族 6**（24h 段 4 / Spec Kit `
 # 定位:   Spec Kit `147` 的**验收②**：产出 `output/config-export-evidence.json`。
 # 官方依据: `IConfigurationManager` / `ICustomPropertyManager` / `IModelDoc2.SaveAs3`
 #          （见 `scripts/sw_document_data.py` 与 `scripts/sw_export.py` 的来源块）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 真机脚本：跑之前确认只有一个 SolidWorks 实例（已知事实 24）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

@@ -45,7 +45,7 @@ tests/test_relation_enum_alignment.py # 新增：枚举对齐 + 公开面 + 前�
 - §I 每个 FR 有来源与许可（见 spec.md 表格）。
 - §II 上方源表已列，裁决顺序已写明。
 - §III 未决项写成「查不到并登记」，无「应该有」式臆造。
-- §IV 全部来源为 reference-only 或本仓 MIT，无第三方代码引入，`THIRD-PARTY-NOTICES.md` 无需变更。
+- §IV 全部来源为 reference-only 或本仓 MITNC-1.0，无第三方代码引入，`THIRD-PARTY-NOTICES.md` 无需变更。
 - §V 每个任务带可跑的离线命令。
 - Flow-forward：新开 `specs/222-*`，不改 `specs/221-*`；状态写在 `capabilities.yaml` 与 ROADMAP 游标。
 

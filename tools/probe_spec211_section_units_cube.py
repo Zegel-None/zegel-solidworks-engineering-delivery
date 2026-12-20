@@ -19,7 +19,7 @@
 #     ★ **如实记"单位未定"**，★ 并在返回值里带 `units_verified: false`（★ 不许假装知道）✓
 # 官方依据: `C:\swapi\types\IFace2\GetArea.md`（Returns: square meters）+
 #   `C:\swapi\types\IModelDocExtension\GetSectionProperties2.md`（24 元，retval[1]=area）
-# 许可:   本仓库 MIT。无第三方代码引入。覆盖: 全文件
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。覆盖: 全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 

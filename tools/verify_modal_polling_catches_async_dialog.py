@@ -21,7 +21,7 @@ r"""@brief 证伪实验：证明**一次性**模态框检查**真的会漏**，�
 # 官方依据: Win32 `WC_DIALOG`；`ISldWorks.GetProcessID()`；`IFeatureManager.MoldUndercut
 #           Detect` 的
 #          `BCoordInput`（官方 md）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

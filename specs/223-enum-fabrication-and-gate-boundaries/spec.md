@@ -43,7 +43,7 @@ description: "Feature specification: 伪造枚举表裁决与门禁边界透明�
 - **来源**：官方 `C:\swapi\enums\swPatternElementSelection_e.md`（MIT-free 官方文档快照）·
   `C:\swapi\enums\swFeaturesToPatternType_e.md` · 出厂反射 `D:\AI\SW\_raw\enum_values_sldworks.txt`
   · `C:\swapi\types\ILinearPatternFeatureData\PatternElement.md`（证明 `PatternElement` 属性的取值域**就是** `swPatternElementSelection_e`）。
-- **license**：官方文档与反射转储为本仓工作区内的**只读参考**，不引入第三方代码；本仓 MIT。
+- **license**：官方文档与反射转储为本仓工作区内的**只读参考**，不引入第三方代码；本仓 MITNC-1.0。
 - **验收场景**：`tests/test_pattern_enum_alignment.py` 断言两张表与官方枚举**逐项相等**（键、值、成员名）。
   改动前必须**红**。
 
@@ -51,7 +51,7 @@ description: "Feature specification: 伪造枚举表裁决与门禁边界透明�
 （使 F3 的门禁**能覆盖**它们）。
 
 - **来源**：同 FR-001；写法沿用本模块既有 `SWS_PATTERN_END_CONDITIONS` 的「小写语义键 + `# swXxx`」约定。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 - **验收场景**：门禁 `scripts/check_enum_values_vs_reflection.py` 里 `sw_pattern.py` 的覆盖行数
   从 **2**（仅 `SWS_PATTERN_END_CONDITIONS`）升到 **≥7**（+3 +2 两张表）—— 即两张表**首次**贡献覆盖行。
 
@@ -59,7 +59,7 @@ description: "Feature specification: 伪造枚举表裁决与门禁边界透明�
 以及本表是**官方枚举的忠实投影**（不是自造语义层）。
 
 - **来源**：AGENTS.md 铁律 1 / 铁律 5（查不到就写查不到）。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 - **验收场景**：`tests/test_pattern_enum_alignment.py` 断言来源块里出现官方页路径**且**不再出现
   「7 项/8 项」这类与官方不符的自述（用「官方页项数」与「表项数」相等来机器判定）。
 
@@ -68,7 +68,7 @@ description: "Feature specification: 伪造枚举表裁决与门禁边界透明�
 旧表会让调用方**按错值解读**。
 
 - **来源**：`C:\swapi\types\ILinearPatternFeatureData\PatternElement.md` 的 `## Returns` 逐字。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 - **验收场景**：`tests/test_sw_pattern_contract.py`（既有）保持绿；新增判据断言 `__all__` 含两表名。
 
 ### US2（P1）—— 两道门禁的边界透明化
@@ -78,7 +78,7 @@ description: "Feature specification: 伪造枚举表裁决与门禁边界透明�
 
 - **来源**：本项目自身门禁（`scripts/check_undefined_names.py` 的 `_has_star_import` 注释自陈
   「本文件跳过」，但主流程从不报告）。判据依据：AGENTS.md「一个事实一个家」的反面 —— **看不见的豁免**。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 - **验收场景**：`tests/test_gate_boundary_transparency.py` 跑该门禁为子进程，断言 stdout 里出现
   被跳过文件的**相对路径**与**原因词**；改动前必须**红**（当前输出只有「扫 962 个文件 · 命中 0 处」）。
 
@@ -87,7 +87,7 @@ description: "Feature specification: 伪造枚举表裁决与门禁边界透明�
 并把未覆盖的**表名逐个列出**（不是只给个数）。
 
 - **来源**：本项目自身门禁。判据依据：同 FR-010 —— **静默漏过 = 看不见的豁免**。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 - **验收场景**：`tests/test_gate_boundary_transparency.py` 断言 stdout 出现覆盖清单段
   （含「已覆盖 / 未覆盖」计数）且**计数与所列表名条数一致**；改动前必须**红**。
 
@@ -95,7 +95,7 @@ description: "Feature specification: 伪造枚举表裁决与门禁边界透明�
 新增的是**可见性**而非放宽判定）。`mcp-server/**/*.py` 只做**只读清点**，不引入新的 FAIL。
 
 - **来源**：本项目自身门禁。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 - **验收场景**：`tests/test_gate_boundary_transparency.py` 断言覆盖清单的「扫描文件数」> 原 `scripts/sw_*.py` 的条数。
 
 ### US4（P2）—— 同类候选：门禁看不见的错值表
@@ -112,7 +112,7 @@ description: "Feature specification: 伪造枚举表裁决与门禁边界透明�
   （写 `1028 or 0x400`、`2056 or 0x800`，而 `0x400=1024`、`0x800=2048`）· 出厂反射
   `_raw/enum_values_sldworks.txt`（`…NearestLocation = 1024` / `…AlongSketchNormal = 2048`）。
   ⇒ 铁律 4：取反射（反射恰等于 md 的**十六进制列**）。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 - **验收场景**：`tests/test_pattern_enum_alignment.py::test_ref_plane_constraints_values_match_reflection`
   断言 10 项与反射一致；改动前必须**红**。
 
@@ -122,7 +122,7 @@ description: "Feature specification: 伪造枚举表裁决与门禁边界透明�
 
 - **来源**：官方 `C:\swapi\enums\swHemPositionTypes_e.md`（1/2）· 出厂反射（0/1）·
   事实 34/53（`create_hem` 真机五种形态全 `None` ⇒ 改它**不回退任何已验证路径**）。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 - **验收场景**：`tests/test_tool_specs_batch93.py::test_hem_position_and_relief_tables` 与
   `tests/test_pattern_enum_alignment.py::test_hem_positions_matches_reflection` 同时绿；
   后者改动前必须**红**。
@@ -131,7 +131,7 @@ description: "Feature specification: 伪造枚举表裁决与门禁边界透明�
 它此前仍写 `sgEQUAL` / `sgMIDPOINT`（★ 222 只改了 `.py`，**漏了这份文档**）。
 
 - **来源**：官方 `C:\swapi\types\IModelDoc2\SketchAddConstraints.md` 的 `## Remarks` · `specs/222` 的裁决。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 - **验收场景**：`tests/test_rule2_length_suffix_is_enforced.py::test_bundled_doc_lists_only_official_sg_names`
   断言清单行无旧名、含官方名；改动前必须**红**。
 
@@ -141,13 +141,13 @@ description: "Feature specification: 伪造枚举表裁决与门禁边界透明�
 `find_bundled_skill_drift()` 返回空。**同步只做复制，不删除任何文件**（先验证待裁剪集为空）。
 
 - **来源**：`scripts/release_check.py`（既有生成器）· `scripts/release_check.py::find_bundled_skill_drift`（既有门禁）。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 - **验收场景**：`find_bundled_skill_drift(ROOT, BUNDLED)` == `[]`；且 `sync_bundled_skill()` 的 `pruned` 为空列表。
 
 **FR-021**：打包副本内**不得**再出现 `sgEQUAL` / `sgMIDPOINT`（222 已判定的非官方名）。
 
 - **来源**：`specs/222` 的裁决；官方 `C:\swapi\types\IModelDoc2\SketchAddConstraints.md` 的 `## Remarks`。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 - **验收场景**：`tests/test_rule2_length_suffix_is_enforced.py` 断言打包副本的
   `scripts/sw_part.py` / `mcp-server/tool_specs_batch16.py` / `references/part-modeling.md`
   不含那两个串；改动前必须**红**。

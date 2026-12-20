@@ -36,11 +36,11 @@
 
 | # | 需求 | 来源 | 许可 |
 |---|---|---|---|
-| FR-001 | **关 4** `successor-same-name`：后继**成员名**必须 ≠ 被废弃的成员名（★ 相等 ⇒ 接口迁移 ⇒ 表表达不了 ⇒ 不得收） | 官方 `C:\swapi\types\**\*.md`（`Obsolete. Superseded by [[…]]` 段）· `tools/build_obsolete_index.py` 产物 | 本仓库 MIT（★ 索引是官方文本的**解析产物**，非第三方代码） |
-| FR-002 | **关 5** `multiple-official-successors`：官方那句**只许点名一个**后继；多后继 ⇒ **必须人工表态**，不得自动放行 | 同上（★ 判据用 `obsolete_line` 的 `[[…]]` 链接数） | 本仓库 MIT |
-| FR-003 | **关 6** `successor-page-missing` / `successor-still-obsolete`：后继页**必须存在**，且**自己不是废弃的**（★ 判据用**页首行**，口径同 `build_obsolete_index.py`；★ **不许**全文搜 `obsolete`） | `C:\swapi\types\<接口>\<成员>.md` | 本仓库 MIT |
-| FR-004 | `_admission_failures(table, imap, called, entries)` 签名扩为**四参**（★ 关 5/关 6 要**原始索引条目**，`imap` 里没有 `obsolete_line`） | 本项目自身（`tests/test_deprecated_table_admission.py`） | 本仓库 MIT |
-| FR-005 | **普查判据**：82 个候选分桶，★ **五个桶各自非空**（**下界**，不写精确数）—— 防"检查量为 0 判失败" | 本项目自身 | 本仓库 MIT |
+| FR-001 | **关 4** `successor-same-name`：后继**成员名**必须 ≠ 被废弃的成员名（★ 相等 ⇒ 接口迁移 ⇒ 表表达不了 ⇒ 不得收） | 官方 `C:\swapi\types\**\*.md`（`Obsolete. Superseded by [[…]]` 段）· `tools/build_obsolete_index.py` 产物 | 本仓库 MITNC-1.0（★ 索引是官方文本的**解析产物**，非第三方代码） |
+| FR-002 | **关 5** `multiple-official-successors`：官方那句**只许点名一个**后继；多后继 ⇒ **必须人工表态**，不得自动放行 | 同上（★ 判据用 `obsolete_line` 的 `[[…]]` 链接数） | 本仓库 MITNC-1.0 |
+| FR-003 | **关 6** `successor-page-missing` / `successor-still-obsolete`：后继页**必须存在**，且**自己不是废弃的**（★ 判据用**页首行**，口径同 `build_obsolete_index.py`；★ **不许**全文搜 `obsolete`） | `C:\swapi\types\<接口>\<成员>.md` | 本仓库 MITNC-1.0 |
+| FR-004 | `_admission_failures(table, imap, called, entries)` 签名扩为**四参**（★ 关 5/关 6 要**原始索引条目**，`imap` 里没有 `obsolete_line`） | 本项目自身（`tests/test_deprecated_table_admission.py`） | 本仓库 MITNC-1.0 |
+| FR-005 | **普查判据**：82 个候选分桶，★ **五个桶各自非空**（**下界**，不写精确数）—— 防"检查量为 0 判失败" | 本项目自身 | 本仓库 MITNC-1.0 |
 
 ★ **不做**（★ 明写理由）：
 - ★ **不灌表** —— `SketchTrim` 已被证是**索引有损**导致的错后继；★ 扩容必须先逐条复核多后继条目（★ 下一轮）。

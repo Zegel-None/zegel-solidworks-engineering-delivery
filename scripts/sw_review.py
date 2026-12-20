@@ -780,7 +780,7 @@ def activate_model_for_preview(model):
 # ok=true`）；
 #   ⚠ 而其中「**回读视图名**」那一步**真机走不通**（`ActiveView` 成员全报 `<unknown>`）——
 #   ★ 已按铁律 5 如实写进 `readback_note`，并在 capabilities 的 `limitations` 里标注。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数整体（自本行至函数结束）
 # ─────────────────────────────────────────────────────────────────────────────
 def set_standard_view(model, view_name="isometric"):

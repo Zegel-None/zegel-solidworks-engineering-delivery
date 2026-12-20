@@ -11,7 +11,7 @@
 #     · `ISketchManager/CreateLine.md` ⇒「If a sketch is not active, then the line is
 #       **not created and NULL is returned**.」✓
 #     · ★ 而 `CreateLine2.md` **不存在**（★ 只有 `CreateLine`）✓
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

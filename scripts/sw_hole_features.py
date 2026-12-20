@@ -41,7 +41,7 @@ except ImportError:
 # 定位:   本模块的证据数据类与入参校验（★ `HoleFeatureEvidence` / `_positive` / `_cent
 #           er`）。
 # 官方依据: `ISketchManager` / `ICurve` 族（★ 见本文件各段自己的来源块）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 未在本机实测: 见各条 `limitations`。
 # 覆盖:   后续同级定义
 # ──────────────────────────────────────────────────────────────────────────
@@ -354,7 +354,7 @@ def create_hole_pattern(
 #           able`，类型 `[[IHoleDataTable]]`）③ ★ **必须热身的约束**是**真机查出**的，官
 #           方**未写**  （`_probe_fastener_ordering.py` 四组对照 A/B/C/D）④ ★ 出参读回来
 #           是 `tuple`、两组一一对应（`tools/verify_hole_standards_smoke.py` 11/11）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件 —— ⚠ 本段与文件里**已有**的来源块交错，用「后续同级定义」会被
 #         下一个来源块截断（**轮 125 实测踩到**）⇒ 这里用「全文件」以保证覆盖。
 # ─────────────────────────────────────────────────────────────────────
@@ -476,7 +476,7 @@ def get_fastener_table(
 #           真机裁断（已知事实 68，  `tools/probe_outparam_object_byref.py`）：只有 `VT_
 #           BYREF|VT_VARIANT` 可用。⑤ ★ **出参读回来是 tuple**：真机量到两组各 15 元、**
 #           一一对应**  （`tools/verify_hole_standards_smoke.py`）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义 —— 本块文档化 `_out_container` / `_out_value` / `_as_list` /
 #         `list_hole_standards` 四个单元。
 # ─────────────────────────────────────────────────────────────────────
@@ -561,7 +561,7 @@ def _as_list(v):
 #           Table]]`）③ ★ **必须热身的约束**是本轮**真机查出**的，官方**未写**  （`_prob
 #           e_fastener_ordering.py` 四组对照 A/B/C/D）。④ ★ 出参读回来是 `tuple`、两组一
 #           一对应（`tools/verify_hole_standards_smoke.py`）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义 —— 本块文档化 `_hole_standards_data` / `_pair` /
 #         `list_fastener_types` / `list_fastener_table_types` / `get_fastener_table` 五个单元。
 # ─────────────────────────────────────────────────────────────────────
@@ -818,7 +818,7 @@ def get_fastener_table_raw(standards_data, table_name, size, kind, table_data_ou
 # 定位:   段 4 的"声明式建孔"（★ 规则 3 合规版，替代上游的裸坐标入口）。
 # 官方依据: `IModelDoc2.HoleWizard5` 族（★ 既有函数的来源块）·
 #          `ISelectionMgr.GetSelectionPoint2(Index, Mark)`（★ 读点，Index 从 1 起）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   下面 5 个包装 + 1 个助手
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -911,7 +911,7 @@ def _point_from_selection(model, selection: str):
 #     ⇒ ★★★★ **所以上层那个 `"ok": True` 连"底层成没成"都不知道** —— ★ 那正是「静默成功」 ✓
 # ⇒ 修法：★ **按 doc 承诺的判据（**特征树增量**）真取样** —— ★ 见 `_with_tree_judgement`
 #  ✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 def _feature_names_here(model) -> list:
@@ -1155,7 +1155,7 @@ def create_semicircular_slot_at_selection_report(
 # 官方依据: `IBody2.GetFaces` · `IFace2.GetEdges` · `IEdge.GetCurve` ·
 # `ICurve.IsCircle` / `ICurve.CircleParams`（★ 见 `scripts/sw_hole_features.py` 既有来源
 # 块）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖: 全文件
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -1287,7 +1287,7 @@ def _find_hole_entry_edge(
 #     ⇒ ★ MCP 层**给不出** ⇒ 记「内部件」并把理由写清（★ 而不是挂一个调不通的按钮）。
 # 官方依据: `IFeatureManager.HoleWizard5`（各 `create_*_hole` 走它）· `IWizardHoleFeatur
 #           eData2`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -1419,7 +1419,7 @@ def hole_pattern_report(
 #   ★ 而它产出的是**真的异型孔向导特征**（名如 `M8 间隙孔1`）。
 # ⚠ 上游同类包装是**画圆 + 剪切**（`_circle_cut`）—— 故两者**几何上等价、特征层不等价**
 # （事实 464）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #: 枚举均取自**本机反射 dump**（铁律 4 的裁决者）

@@ -50,7 +50,7 @@ R = Path(__file__).resolve().parents[1]
 # 官方依据: IComponent2::GetBox(IncludeRefPlanes, IncludeSketches)（回两对角，米）·
 #          swStandardViews_e（swFrontView=1 / swTopView=5 / swRightView=4）·
 #          IModelDoc2::ShowNamedView2
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

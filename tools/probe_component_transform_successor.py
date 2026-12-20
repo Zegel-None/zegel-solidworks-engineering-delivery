@@ -17,7 +17,7 @@
 # 文件:   tools/probe_component_transform_successor.py
 # 定位:   ★ 阶段 2：`scripts/sw_assembly.py` 的 `SetTransformAndSolve2`（1 条）与
 #   `AddComponent4`（1 条，★ 而它是**刻意兜底**，★ 只作对照）。
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

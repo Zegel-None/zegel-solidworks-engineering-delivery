@@ -30,7 +30,7 @@
 #     本门禁只报 **`kind: property` 的**，方法与"查不到"都放过 ✓
 #   ⚠ **它自己有负例自证**：`tests/test_com_write_form_gate.py`（事实 62）。
 # 官方依据: `C:\swapi\types\**\*.md` 的 `kind:` 字段（property / method）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   `scripts/**` · `tools/**` · `tests/**` · `mcp-server/**` 的 `.py`。
 # ─────────────────────────────────────────────────────────────────────
 #

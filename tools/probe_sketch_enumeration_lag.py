@@ -22,7 +22,7 @@ Spec Kit `071`（轮 152）用**三种独立数法**核对 ⇒ **那个结论是
 # 官方依据: `IModelDoc2.FeatureByPositionReverse` / `IFeatureManager` / `FeatureByName`
 #           /
 #          `ISketchManager.ActiveSketch`（见 `C:\swapi\types\` 对应 md）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

@@ -7,7 +7,7 @@
 # 官方依据: `C:\swapi\types\IInterferenceDetectionMgr\`（`GetInterferences` 复数）·
 #         `C:\swapi\types\IInterference\`（**无 `Name`**，有 `Volume` / `GetComponentCount`）·
 #         出厂反射 `get_InterferenceDetectionManager()`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """装配干涉报告无 COM 门禁测试。"""

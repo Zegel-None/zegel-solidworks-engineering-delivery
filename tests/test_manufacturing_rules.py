@@ -11,7 +11,7 @@
 # 官方依据: ① `subskills/solidworks-vibecad/knowledge/manufacturing_rules.yaml`
 #           ② `subskills/solidworks-fillet-chamfer-cnc/references/
 #              cnc-fillet-chamfer-lessons.md`
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # -----------------------------------------------------------------------------
 from __future__ import annotations

@@ -21,7 +21,7 @@ r"""@brief 真机核 `MoldDraftAnalysis` 到底在不在 `IFeatureManager` 上�
 # 定位:   给 Spec Kit `097` 核对检查器的 L197 新命中。
 # 官方依据: 反射 `D:/AI/SW/_raw/reflect_sldworks/iface_sldworks.txt`（`MoldDraftAnalysis
 #           ` 出现在哪些段）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

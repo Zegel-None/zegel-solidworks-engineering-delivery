@@ -5,7 +5,7 @@
 # 文件:   tools/gen_iview_registry.py —— 本文件自身
 # 定位:   scripts/sw_drawing_view.py 的机械生成器（从反射清单生成登记表 + 通用访问器）
 # 官方依据: D:\\AI\\SW\\_raw 的 sldworks 反射清单
-# 许可:   本仓库 MIT
+# 许可:   本仓库 MITNC-1.0
 # ⚠ 只做静态读取与生成，不连 SolidWorks。输入源依赖本机布局（`C:\\swapi` / `D:\\AI\\SW\\_raw`），
 #   未在第二台机器上实测。
 # 覆盖:   全文件

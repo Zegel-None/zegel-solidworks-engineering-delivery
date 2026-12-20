@@ -135,7 +135,7 @@ def _as_tuple(value) -> tuple:
     #         但**代码里读不出来** ⇒ 本轮用 `call_com_member` **让名字表态**。
     # 官方签名依据: 本次迁移**不改任何 COM 调用**（只是换个名字），
     #         各调用的官方依据在原函数的来源块里。
-    # 许可:   本仓库 MIT（上游部分见 `THIRD-PARTY-NOTICES.md`）。无第三方代码引入。
+    # 许可:   本仓库 MITNC-1.0（上游部分见 `THIRD-PARTY-NOTICES.md`）。无第三方代码引入。
     # 覆盖:   全文件 —— ⚠ 本块是**轮 145 迁移这件事**的说明，
     #         它**不替代**本文件里原有的、更精确的逐函数来源块。
     # ─────────────────────────────────────────────────────────────────────
@@ -912,7 +912,7 @@ def configure_member_profile(
 # l.txt`。
 # 官方依据: `C:/swapi/types/{IAssemblyDoc/CreateMate,IAssemblyDoc/CreateMateData,IProfil
 #           eCenterMateFeatureData/_overview}.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ────────────────────────────────────────────────────────────────────
 def create_profile_center_mate(
@@ -1124,7 +1124,7 @@ def create_sub_weld_folder(model, folder=None):
 #           在用）·
 # `ISketch.GetSketchSegments()`（★ 出厂类型库：**0 参** → Object）· `IFeature.GetSpecifi
 # cFeature2`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 

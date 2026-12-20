@@ -5,7 +5,7 @@
 # 文件:   tests/test_cnc_fillet_chamfer_subskill.py
 # 定位:   同一族缺陷：`subprocess.run(..., text=True)` 缺 `encoding=` ⇒ 中文环境用 GBK
 #         解 UTF-8 输出。**⇒ 已补 `encoding="utf-8", errors="replace"`**（轮 45）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────
 from __future__ import annotations

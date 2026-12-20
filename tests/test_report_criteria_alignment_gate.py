@@ -5,7 +5,7 @@
 # 文件:   tests/test_report_criteria_alignment_gate.py
 # 定位:   守 `scripts/check_report_criteria_alignment.py`（轮 82 建 · 轮 100 推广）。
 # 官方签名依据: 不适用（纯静态门禁测试，不连 SolidWorks）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 #
 # ⚠⚠ **为什么这个测试是必要的（已知事实 62）**：
 #   轮 82 写了这个门禁，但它**只扫 `harvest-report.md`**；

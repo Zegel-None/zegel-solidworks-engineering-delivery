@@ -33,7 +33,7 @@
 #           壳。
 # 官方依据: 被包住的调用见 `scripts/sw_simulation.py` 的来源块
 #          （`ICWStudy.CreateMesh` / `RunAnalysis` / `ICWMesh.ElementCount` / `ICWResults.GetPlotCount`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 直接调用会放弃进程隔离保护 —— 见上。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

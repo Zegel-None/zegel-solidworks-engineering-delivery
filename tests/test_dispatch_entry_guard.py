@@ -6,7 +6,7 @@
 # 定位:   证 `scripts/check_dispatch_entry_guard.py` **能红**（合成树端到端负例）、
 #         **每个 code 的自证都承重**、且真树读数**非 0**（不是空判据）。
 # 官方依据: 无（纯 AST + `docs/gate-classification.json` + `audit_call_arity.WRAPPERS`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────
 from __future__ import annotations

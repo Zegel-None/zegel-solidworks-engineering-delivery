@@ -21,7 +21,7 @@
 #     python tools/swdoc_search.py AddPinConnector          # 到处找这个名字
 #     python tools/swdoc_search.py --grep "DispArrayComp"   # 找**内容**（★ 在正文里搜）
 # 官方依据: 不适用（本仓自有的检索工具）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

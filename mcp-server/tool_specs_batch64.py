@@ -34,7 +34,7 @@
 # 本仓 `scripts/sw_simulation_loads.py` 的 `add_link_connector_report` / `add_link_conne
 # ctor` / `_check` ·
 #   `scripts/sw_selection_spec.py` 的 `ENTITY_KINDS`（★ 含 `VERTEX`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

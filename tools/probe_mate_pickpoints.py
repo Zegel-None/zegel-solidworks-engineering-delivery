@@ -42,7 +42,7 @@ sys.path.insert(0, str(R / "tools"))
 #          已排除 12 个（事实 565/566；存盘那条见 `probe_mate_after_save.py`）。
 # 官方依据: C:\swapi\types\ICoincidentMateFeatureData\PickPoints.md（签名 + Returns + Remarks）·
 #          IAssemblyDoc::CreateMate / CreateMateData · IModelDocExtension::SelectByRay（Mark=1）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

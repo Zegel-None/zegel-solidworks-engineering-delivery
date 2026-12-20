@@ -52,7 +52,7 @@
 # 定位:   24h 计划 段 2.1（Spec Kit `143`）—— 载荷族广度 4 个工具。
 # 官方依据: `ICWLoadsAndRestraintsManager.AddPressure` / `AddForce` / `AddGravity` /
 #          `AddCentriFugalForce`（`scripts/sw_simulation_loads.py` 的来源块）
-# 许可:   本仓库 MIT。
+# 许可:   本仓库 MITNC-1.0。
 # ⚠ 需要 Simulation 加载项；首次调用会自动 `LoadAddIn`。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

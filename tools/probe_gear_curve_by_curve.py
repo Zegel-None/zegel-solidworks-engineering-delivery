@@ -10,7 +10,7 @@
 # 文件:   tools/probe_gear_curve_by_curve.py
 # 定位:   ★ 业主 2026-10-10「方法要规范」—— ★ 定位"6 条曲线只成 5 段"。
 # 官方依据: `c:\swapi\types\ISketchManager\CreateEquationSpline2.md`
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

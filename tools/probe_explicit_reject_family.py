@@ -11,7 +11,7 @@
 #   官方依据: `scripts/sw_sweep.py` 的 `create_sweep_report` docstring 逐字
 #     「用选中的「轮廓（mark=1）+ 路径（mark=4）」建扫描特征」+
 #     `c:\\swapi\\types\\IFeatureManager\\CreateDefinition.md`（`swFmSweep`）
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

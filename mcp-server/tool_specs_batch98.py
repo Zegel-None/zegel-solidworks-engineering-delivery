@@ -17,7 +17,7 @@
 # 再按**点**选 **FACE**）· `IView\\GetVisibleEntities2.md` · `IView\\GetCenterLineCount.
 # md` ·
 #   `enums\\swViewEntityType_e.md`
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 规模:   **1 个工具** ⇒ 工具数 446 → **447**
 # ★★ **诚实边界**：本条真机**只走到"选中成功但产出 0"**，而且**官方前置只复现了一半**
 #   （★ 官方是先选 **COMPONENT** 再选面，且它的视图来自**装配**）⇒ 能力标 **`stitched`** ✓

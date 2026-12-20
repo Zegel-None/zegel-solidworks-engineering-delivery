@@ -26,7 +26,7 @@
 #     · ★ **抛异常** ⇒ ★ 记下来（★ 那说明形态本身被拒 ✓）
 # 官方依据: `C:\swapi\types\IFeatureManager\InsertSweepSurface2.md`（签名 + Remarks 的 m
 #           ark 表）
-# 许可:   本仓库 MIT。无第三方代码引入。覆盖: 全文件
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。覆盖: 全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 

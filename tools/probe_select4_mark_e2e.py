@@ -13,7 +13,7 @@
 # ete 那句）·
 #     `c_:\\swapi\\examples\\Exclude_Faces_Before_Flattening_Example_CSharp.md`
 #     （`data.Mark = 1; entity.Select4(true, data);`）
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

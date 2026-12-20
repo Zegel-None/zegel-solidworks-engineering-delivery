@@ -24,7 +24,7 @@
 #   ★ 副作用判据：★ `selection` 计数在**调用前后**的变化（★ 用回读，不看返回值）✓
 # 官方依据: `C:\swapi\types\IModelDocExtension\GetSectionProperties2.md`（签名 + Remarks
 #            + 24 元格式）
-# 许可:   本仓库 MIT。无第三方代码引入。覆盖: 全文件
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。覆盖: 全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 

@@ -9,7 +9,7 @@
 # 定位:   ★ 阶段 5：验证新增的 `sw_part.feature_suppress` / `feature_unsuppress`。
 #   官方依据: `c_:\\swapi\\types\\IModelDoc2\\EditSuppress2.md` ·
 #     `EditUnsuppress2.md` · `IFeature\\IsSuppressed2.md`
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

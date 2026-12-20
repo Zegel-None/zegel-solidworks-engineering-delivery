@@ -41,7 +41,7 @@ r"""@brief 探针：**读质量属性** —— 怎么取 `IMassProperty2`、成�
 # 定位:   给砌墙 W5 定包装层与单位；产出 `output/mass-property-reads.json`。
 # 官方依据: `IModelDocExtension.CreateMassProperty` · `IMassProperty` / `IMassProperty2`
 #          （`Mass`/`Volume`/`SurfaceArea`/`CenterOfMass`/`Density`/`AccuracyLevel`）· `IModelDoc2.GetMassProperties`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 真机脚本：跑之前确认只有一个 SolidWorks 实例（已知事实 24）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

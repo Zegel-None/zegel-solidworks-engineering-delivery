@@ -26,7 +26,7 @@ call_com_member(...)  —— **调用**（方法）
 # 定位:   给 Spec Kit `092` 判定 `mold_evidence` 的读法是否正确。
 # 官方依据: `sw_mold.py::mold_evidence` 的 docstring（GetPartingLinesCount / … /
 #          PartingType / CoreCavitySplit）；`sw_connect` 的 get_com_member / call_com_member 分工
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

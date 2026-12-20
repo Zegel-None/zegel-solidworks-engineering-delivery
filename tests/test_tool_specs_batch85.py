@@ -6,7 +6,7 @@
 #         · `create_three_standard_views` —— ★ `capabilities.yaml` 曾记它 `blocked`，
 #           2026-10-04 查明真因是**成员名拼错**（官方真名 `Create1stAngleViews2`）⇒ 已修正，本工具挂修好后的入口 ✓
 #         · `costing_defaults` —— Costing 是**护城河域**之一 ⇒ 挂它有意义 ✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

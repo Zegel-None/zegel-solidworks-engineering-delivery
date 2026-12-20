@@ -5,7 +5,7 @@
 # 文件:   tests/test_enum_values_gate.py
 # 定位:   守 `scripts/check_enum_values_vs_reflection.py`。
 # 官方签名依据: 不适用（纯静态门禁测试，不连 SolidWorks）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 #
 # ⚠⚠ **为什么这个门禁必须有负例（已知事实 62）**：
 #   它补的是「**值级**」覆盖缺口 —— 023（枚举凭记忆写反）与 024（两源冲突）

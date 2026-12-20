@@ -16,7 +16,7 @@
 # 官方依据: `scripts/sw_simulation_loads.add_link_connector`（★ 走 `_check(..., 2, …)` ⇒
 #            **自动补 out_i4()**）·
 #   `ICWLoadsAndRestraintsManager.AddLinkConnector`（★ arity 3）· 事实 338 / 373
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

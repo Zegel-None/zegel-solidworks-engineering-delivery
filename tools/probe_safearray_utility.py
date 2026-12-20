@@ -36,7 +36,7 @@ r"""@brief 探针：`ISldWorks.GetSafeArrayUtility()` 在 pywin32 上**可达吗
 # 官方依据: `C:/swapi/types/ISafeArrayUtility/{_overview,PackVariant,PutDouble,GetDouble
 #           }.md` ·
 #          反射 `ISldWorks.GetSafeArrayUtility() -> Object` · 出厂类型库
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

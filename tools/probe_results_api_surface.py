@@ -21,7 +21,7 @@ r"""@brief P1 终局判定：运行期枚举活对象的成员，查三个「看
 #         被 `specs/001-topology-result-readout/spec.md` 的 **SC-001** 点名为 Independent Test。
 # 官方签名依据: `D:\AI\SW\_raw\topo-reflect\iface_cosworks.txt`（`ICWResults` **107 个成员**）
 #         + `enum_cosworks.txt`（`swsExportSmoothedMesh*`）+ `C:\cworks_en\api`（2790 页）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 连真机；**不保存任何文档**（收尾 `CloseDoc`）。需要 Simulation 加载项。
 # ⚠ **2026-10-01（轮 56）从工作区根搬进 `tools/`**：原先只在 `D:\AI\SW\`，
 #   而 SC-001 把它当验收判据 ⇒ **换机器 / CI 跑不了**（与 `capability_gap.py` 同类，这是第 2 例）。

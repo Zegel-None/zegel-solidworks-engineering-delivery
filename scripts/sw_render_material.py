@@ -536,7 +536,7 @@ def collect_appearance_evidence(model) -> dict[str, Any]:
 #     `IConfigurationManager::ActiveConfiguration`**）⇒ 本函数走**后继**✓
 # · `C:\swapi\enums\swDocumentTypes_e.md` —— `swDocPART=1` · `swDocASSEMBLY=2` · `swDocD
 # RAWING=3`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 # ★★★ **裁决书点名的硬约束（照做，否则会做出静默错的东西）**：

@@ -37,7 +37,7 @@ python tools/reclaim_solidworks.py --close          # ★ **只关**（★ 纪�
 # 文件:   tools/reclaim_solidworks.py
 # 定位:   把"卡死的 SolidWorks 该怎么办"机械化（★ 本会话卡 7 轮的直接产物）。
 # 官方依据: 不适用（★ 用 `sw_connect.connect_solidworks` + Win32 进程操作）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 本工具会**结束进程** ⇒ 只在自己的临时件开着时才允许（脚本自己判定，见 `_our_own_docs
 # `）

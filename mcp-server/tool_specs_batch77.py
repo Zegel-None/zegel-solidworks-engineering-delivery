@@ -20,7 +20,7 @@
 # 定位:   阶段 3 · 把轮 95–102 的 6 个**回读能力**挂成 MCP 工具。
 # 官方签名依据: `C:\swapi\types\{IExtrudeFeatureData2,ILinearPatternFeatureData,
 #   IWizardHoleFeatureData2,IFeature,ISimpleFilletFeatureData2}\*.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

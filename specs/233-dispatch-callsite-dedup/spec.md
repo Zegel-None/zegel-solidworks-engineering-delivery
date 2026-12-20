@@ -47,11 +47,11 @@ def mass_properties(model):          # 外层：walk 也会走到 _num 里的调
 
 | # | 需求 | 来源 | 许可 |
 |---|---|---|---|
-| FR-001 | `scan()` 按**调用点**去重，且按**最内层包围 `def`** 归属 ⇒ `sum(buckets) == nonliteral` | 本仓 spec 229 读数缺陷（本轮量出） | 本仓 MIT |
-| FR-002 | 下界常量按去重口径订正：`BASELINE_VISIBLE` 1219→1185、`BASELINE_INVISIBLE` 91→85 | 同上 | 本仓 MIT |
-| FR-003 | 新增**口径自洽硬断言** `bucket_consistency(buckets, nonliteral)` —— 不自洽即红 | 本仓纪律「分类不是判据 / 口径要有判据」 | 本仓 MIT |
-| FR-004 | 受影响的既有判据同步订正（`test_dispatch_entry_guard` 的 1219 / `test_dispatch_resolution` 的基线串） | 同上 | 本仓 MIT |
-| FR-005 | 新增判据 `tests/test_dispatch_call_site_dedup.py`：真树读数 + 嵌套去重 + **防去重过头** + 断言本体承重 | 本仓纪律「先写判据并确认能红」 | 本仓 MIT |
+| FR-001 | `scan()` 按**调用点**去重，且按**最内层包围 `def`** 归属 ⇒ `sum(buckets) == nonliteral` | 本仓 spec 229 读数缺陷（本轮量出） | 本仓 MITNC-1.0 |
+| FR-002 | 下界常量按去重口径订正：`BASELINE_VISIBLE` 1219→1185、`BASELINE_INVISIBLE` 91→85 | 同上 | 本仓 MITNC-1.0 |
+| FR-003 | 新增**口径自洽硬断言** `bucket_consistency(buckets, nonliteral)` —— 不自洽即红 | 本仓纪律「分类不是判据 / 口径要有判据」 | 本仓 MITNC-1.0 |
+| FR-004 | 受影响的既有判据同步订正（`test_dispatch_entry_guard` 的 1219 / `test_dispatch_resolution` 的基线串） | 同上 | 本仓 MITNC-1.0 |
+| FR-005 | 新增判据 `tests/test_dispatch_call_site_dedup.py`：真树读数 + 嵌套去重 + **防去重过头** + 断言本体承重 | 本仓纪律「先写判据并确认能红」 | 本仓 MITNC-1.0 |
 
 ## 三、非目标（**明确不做**）
 

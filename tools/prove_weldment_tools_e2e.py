@@ -27,7 +27,7 @@
 # 官方依据: `c:\swapi\types\IFeatureManager\InsertStructuralWeldment2{,3}.md` ·
 # `…\InsertWeldmentCutList2.md`（`Feature InsertWeldmentCutList2( System.object Bodies )
 # `）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

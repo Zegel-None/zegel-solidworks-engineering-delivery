@@ -45,7 +45,7 @@
 #      `sw_drawing_expose.set_sheet_format` 实际调的是 **`ISheet.SetTemplateName`**
 #      （`subskills/solidworks-engineering-drawing/scripts/drawing_workflow.py:1454-1455`），
 #      **不是** ToolSpec `doc` 里写的 `SetupSheet6` ⇒ `set_sheet_format` 这条**不是 SetupSheet6 的证据**。
-# 许可:   本仓库 MIT。★ 无第三方代码引入（官方例子只用来核**调用序**，未抄文本）。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入（官方例子只用来核**调用序**，未抄文本）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

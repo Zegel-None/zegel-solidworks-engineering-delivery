@@ -15,7 +15,7 @@ r"""@brief 探针：`sw_part.sketch_spline` 到底建没建成？（轮 141 里 
 # 文件:   tools/probe_spline_creation.py
 # 定位:   给 Spec Kit `060` 取证：`sketch_spline` 是否静默空操作。
 # 官方依据: 出厂反射 `iface_*.txt` 的 `CreateSpline*` 成员
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

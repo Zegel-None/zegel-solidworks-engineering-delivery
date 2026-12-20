@@ -21,7 +21,7 @@ r"""@brief **故意写错**的 arity 负例 —— 给 `scripts/audit_call_arity
 # 文件:   tools/arity_negative_case.py
 # 定位:   固化 `docs/signature-audit.md` 的"判据有效性检验"输入。
 # 官方依据: 出厂反射 `iface_*.txt`（ICWStudyManager / IFeatureManager）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────
 """

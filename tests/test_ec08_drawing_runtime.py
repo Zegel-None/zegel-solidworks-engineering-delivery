@@ -18,7 +18,7 @@
 #         `scripts/sw_drawing_query.py`（★ `view_annotations_report` —— ★ 本仓已有的读侧）
 # 定位:   ★ 守卫 EC08A 的**真机**面。
 # 官方依据: `IDrawingDoc::CreateDrawViewFromModelView3` · `IDrawingDoc::InsertNote`
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   只读（★ 读证据 JSON —— ★ 不碰 COM）
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

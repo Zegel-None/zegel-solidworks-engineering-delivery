@@ -12,7 +12,7 @@
 # 官方依据: `ISelectionMgr.GetSelectedObjectCount2(-1)`（判据回读数）· `IEntity.Select4`
 #           （按对象选）·
 #   `IModelDocExtension` 的 `GetSelectionPoint2` / `GetSelectionPoint`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

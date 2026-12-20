@@ -27,7 +27,7 @@
 # 文件:   tests/test_compare_geometry_absolute.py
 # 定位:   objective④：给**绝对 mm 判据**补契约测试（相对判据已真机 PASS，绝对的那条此前无测试）。
 # 官方依据: 不适用（★ 被测对象是本地工具；其判据来源在 `tools/compare_geometry.py` 的来源块里）。
-# 许可:   本仓库 MIT。被测判据的来源 `native_features.py` 标注为 MIT（见该文件内注）。
+# 许可:   本仓库 MITNC-1.0。被测判据的来源 `native_features.py` 标注为 MIT（见该文件内注）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

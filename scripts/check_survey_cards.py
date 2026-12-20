@@ -10,7 +10,7 @@
 #         枚举内 ④ 有「未确认事项」段。★ 只判结构 + 出处，不判内容对错。
 # 官方依据: AGENTS.md §十八（一行 docstring + 来源块）·
 #           docs/ai-3d-survey-plan.md §4（卡片验收判据）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   docs/survey/cards/*.md
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

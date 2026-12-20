@@ -9,7 +9,7 @@
 #         并且把 `check_param_binding.py` 与 `probe_all_specs.py` **本身**打崩。
 #         ★ 修法：捕获 `Exception` 记成该 spec 的问题并继续。
 # 官方依据: AGENTS.md 停止条件「misconfiguration fails loud」——**响亮地报错，而不是让门禁停摆**
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   tool_registry.check_specs 的异常分支（含负例）
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations

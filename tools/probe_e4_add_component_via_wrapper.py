@@ -57,7 +57,7 @@ from scripts.sw_connect import try_member as _member  # noqa: E402
 #          本轮走高层封装重测，用**组件数**做独立判据。
 # 官方依据: IAssemblyDoc.AddComponent5 / AddComponent4（经模块封装）·
 #          IAssemblyDoc.GetComponents（回读组件清单）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

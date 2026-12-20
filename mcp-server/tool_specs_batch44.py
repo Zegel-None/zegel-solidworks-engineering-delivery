@@ -21,7 +21,7 @@
 # 官方签名依据: `C:\swapi\types\ISheet\SetScale.md`（4 参 · 回 bool ·
 #   "You can get the two scale values from the sheet by using ISheet::GetProperties"）·
 #   `C:\swapi\types\ISheet\GetProperties.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

@@ -39,7 +39,7 @@ sys.path.insert(0, str(R / "tools"))
 #          `IModelDocExtension.AddDimension` 可用），本脚本是动手前的地形。
 # 官方依据: ISketch::GetSketchSegments / GetSketchPoints2 · IFeature::GetFirstDisplayDimension ·
 #          IModelDoc2::GetBox（包围盒）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

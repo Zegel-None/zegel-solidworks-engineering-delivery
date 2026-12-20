@@ -8,7 +8,7 @@
 # 官方依据: ① `output/PROJECT_STATUS_REVIEW_CONTINUATION.md` Q8（L163-174）逐字② 同文件
 #           Q9（L176-199）· Q11（L201-212）· Q15（L299-327）逐字③ `metadata/scope-v1.jso
 #           n`
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # -----------------------------------------------------------------------------
 from __future__ import annotations

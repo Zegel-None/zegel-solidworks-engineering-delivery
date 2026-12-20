@@ -117,7 +117,7 @@
 #       ⇒ `recon/api/SetupSheet5.md`（★ 只读到 SetupSheet5，**SetupSheet6 的页没读到** ⇒ 见 §3.3）
 #     · `IView.AutoInsertCenterMarks2` / `ISheet.SetTemplateName` / `IDrawingDoc.InsertTableAnnotation(2)`
 #       · `IView` 中心标记枚举 `swAutoInsertCenterMarkTypes_e` 在实现里已录（`:45-49`，holes=1/fillets=2/slots=4）
-#   许可:   本仓库 MIT。★ **无第三方代码引入**（不外抄任何项目文本）。
+#   许可:   本仓库 MITNC-1.0。★ **无第三方代码引入**（不外抄任何项目文本）。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

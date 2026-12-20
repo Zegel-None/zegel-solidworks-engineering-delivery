@@ -23,7 +23,7 @@
 #   ⚠ 全程走 `tools/sw_guard.py`（★ 超时 + 弹窗处置 + `sw_alive` 复查）。
 # 官方依据: `c:\swapi\types\IFeatureManager\InsertWeldmentCutList2.md`
 #   （`Feature InsertWeldmentCutList2( System.object Bodies )` · `kind: method`）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

@@ -7,7 +7,7 @@
 #          （`capabilities.yaml` 的 `simulation_loads_wiring` 引用了它）。
 # ⚠ 只读；★ 四家的克隆在 `C:/swprojects/<owner>/`（只读对照，见 AGENTS.md §4.2）。
 # 官方依据: `C:\\swapi\\types\\ICWLoadsAndRestraintsManager` 等（本脚本只列现状）
-# 许可:   本仓库 MIT。
+# 许可:   本仓库 MITNC-1.0。
 # ⚠ 只读。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────

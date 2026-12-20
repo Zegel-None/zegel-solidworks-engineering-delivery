@@ -18,7 +18,7 @@
 # 官方签名依据: `C:\swapi\types\IFeatureManager\FeatureExtruRefSurface3.md`（22 参 · 回
 # void）·
 #   `scripts/sw_api_sldworks.py:4300`（反射 arity 22）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -80,7 +80,7 @@ SPECS_BATCH45 = [
 # 定位:   段 6 续：把 `sw_surface_features.knit_surfaces_report` 挂成 MCP 工具。
 # 官方签名依据: `C:\swapi\types\IFeatureManager\InsertSewRefSurface.md`
 #   （5 参 · Remarks：mark = 1 · 容差 0.0001–0.1 mm）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -135,7 +135,7 @@ SPECS_BATCH45 = SPECS_BATCH45 + [_SPEC_KNIT]
 # （3 参：`bool ExtendLinear` / `int EndCondition`（0=按距离 · 1=到选定点）/ `double Dis
 # tance`；
 #    ★ 回 `void` ⇒ 判据只能是特征树）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -204,7 +204,7 @@ SPECS_BATCH45 = SPECS_BATCH45 + [_SPEC_EXTEND]
 # `Resolutions` = 1/2/3）· `C:\swapi\enums\swFeatureFillSurfaceOptions_e.md`（★ Bitmask
 # ，
 #   `swOptimizeSurface = 1`，★ md 表与反射两源一致）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 

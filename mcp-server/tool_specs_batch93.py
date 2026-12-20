@@ -18,7 +18,7 @@
 #   ★★ 两份官方示例（**mark 与调用序的唯一出处**）：
 #     `examples\Insert_and_Access_Fold_Feature_Example_VB.md` ·
 #     `examples\Insert_Sheet_Metal_Hem_Example_VB.md`
-# 许可:   本仓库 MIT。★ 无第三方代码引入（全部按官方签名与官方示例自建）。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入（全部按官方签名与官方示例自建）。
 # 规模:   **3 个工具** ⇒ 工具数 439 → **442**
 # ★★ **本批的诚实边界（别把它读成「三个都成了」）**：
 # · `create_unfold` / `create_fold` —— ★ **真机建成了**（`展开1` / `折叠1`，marks 逐条 `

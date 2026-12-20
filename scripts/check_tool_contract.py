@@ -19,7 +19,7 @@
 #           `description: firstLine(t.description)` ⇒ lean 下只保留首句、≤120 字符
 #         ③ DSH 官方 n=72 工具实测（`docs/tool-description-style.md` §一）：
 #           82% 动词开头、99% 句号收尾、参数描述 100% 句号收尾
-# 许可:   本仓库 MIT。无第三方代码引入。★ 纯静态：读 `ToolSpec`，不连 SolidWorks。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。★ 纯静态：读 `ToolSpec`，不连 SolidWorks。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

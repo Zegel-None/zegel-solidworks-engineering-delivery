@@ -24,7 +24,7 @@
 #     ★ ④ `SelectByID2` 的 Callout **必须传** `VARIANT(VT_DISPATCH, None)`（**事实 33**）✓
 # 官方依据: `C:\swapi\types\IFeatureManager\InsertWeldmentTrimFeature2.md`（签名 + Remar
 #           ks 的 mark 表）
-# 许可:   本仓库 MIT。无第三方代码引入。覆盖: 全文件
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。覆盖: 全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 

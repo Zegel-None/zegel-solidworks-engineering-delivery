@@ -27,7 +27,7 @@ r"""@brief 真机证据：**网格 / 求解 / 读数 4 个工具**（24h 段 1.2
 # 定位:   Spec Kit `142` 的**验收②**：产出 `output/mesh-solve-evidence.json`。
 # 官方依据: `ICWStudy.CreateMesh` / `RunAnalysis` · `ICWMesh.ElementCount` · `ICWResults
 #           .GetPlotCount`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 真机脚本：跑之前确认只有一个 SolidWorks 实例（已知事实 24）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

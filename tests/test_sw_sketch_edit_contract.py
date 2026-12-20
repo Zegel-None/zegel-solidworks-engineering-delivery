@@ -6,7 +6,7 @@
 # 定位:   守 `scripts/sw_sketch_edit.py`（轮 105：从「真缺」档补的第二批）。
 # 官方签名依据: 出厂反射 + `C:\\swapi\\types\\ISketchManager\\CreateChamfer.md`
 #               + `C:\\swapi\\types\\IModelDoc2\\SketchMirror.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 #
 # ★ **本文件最重要的一条是「枚举冲突」那条**：
 #   `swSketchChamfer_DistanceDistance` 在 `C:\\swapi` 的 md 里写 **-1**、

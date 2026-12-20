@@ -27,7 +27,7 @@
 # 官方依据: `ICWMesh` 的 `Quality`/`MesherType`（`swsMeshQuality_e` / `swsMesherType_e`
 #           ）·`ICWStaticStudyOptions.SolverType`（`swsSolverType_e`）·`c_meshing_option
 #           s.htm` / `c_Element_Size_in_Curvature_Based_Mesher.htm`（本机官方手册）
-# 许可:   本仓库 MIT。★ 无第三方代码引入（`THIRD-PARTY-NOTICES.md` 不因本批变动）。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入（`THIRD-PARTY-NOTICES.md` 不因本批变动）。
 # ⚠ 未验证项：★ `memory_budget_gb` 的取值只影响**拒绝阈值**、不影响几何；
 #   ★ 本批两个工具都在真机上跑过（证据见 `output/mesh-profile-matrix-evidence.json`
 #   与 `output/analysis-run-long-timeout-evidence.json`）✓

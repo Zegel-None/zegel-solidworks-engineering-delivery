@@ -32,7 +32,7 @@ r"""@brief 探针：`InsertCompositeCurve` 到底要选**实体（草图段）**
 # 官方依据: `C:/swapi/types/IModelDoc2/InsertCompositeCurve.md`（Remarks：**select the e
 #           ntities**，
 #          mark = 1）· 官方样例（两条**样条**草图）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

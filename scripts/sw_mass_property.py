@@ -45,7 +45,7 @@
 # 官方依据: `IModelDocExtension.CreateMassProperty` · `IMassProperty2` 的
 #          `Mass` / `Volume` / `SurfaceArea` / `CenterOfMass` / `Density`
 #          （swapi 里这 11 个成员**全是 `kind: property`** ⇒ 无 by-ref out）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 真机验证状态见 `output/mass-property-evidence.json`（铁律 2）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

@@ -8,7 +8,7 @@
 #         C:/swapi/types/IProfileCenterMateFeatureData/_overview.md（★ 创建三步）
 # 定位:   ★ 业主**已授权**（GOAL §三 C）⇒ ★ 本轮**首次真机跑** ⇒ ★ 逐层量 + 读消息栈。
 # 官方依据: 见上（★ 官方页 + 反射 `Object CreateMateData(Int32)` / `Object CreateMate(Object)` 三源一致）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   只读（★ 真机读数由探针产出；★ 本文件不连 COM）
 # ────────────────────────────────────────────────────────────────────
 from __future__ import annotations

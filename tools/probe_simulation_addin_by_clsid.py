@@ -33,7 +33,7 @@ r"""@brief 纯读探针：用 **CLSID 的 `{GUID}`** 取 Simulation 加载项对
 # 定位:   复核「仿真加载项取不到」的**归因**（轮 179 归为许可，本轮发现归因错了）。
 # 官方依据: `ISldWorks.GetAddInObject(String Clsid)` 的 Remarks ——
 #         「a GUID, use curly brackets as in "{GUID}", or the string is interpreted as a ProgID」
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

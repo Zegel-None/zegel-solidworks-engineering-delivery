@@ -19,7 +19,7 @@
 # *）·
 #   `C:\\swapi\\types\\IModelDocExtension\\InsertBOMBalloon2.md`（单发气泡，四步前置）·
 #   ★★ `examples\\Add_Autoballoon_to_Face_Example_VB.md`（**调用序**）✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 规模:   **1 个工具** ⇒ 工具数 445 → **446**
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations

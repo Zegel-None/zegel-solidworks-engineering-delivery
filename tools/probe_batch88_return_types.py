@@ -10,7 +10,7 @@
 #         静态查不到 ⇒ **未做真机验证**」⇒ 本探针就是去补那一刀 ✓
 # 官方依据: 各实现的来源块（本探针只按 **ToolSpec 的契约**调，不手调内部实现 —— AGENTS.m
 #           d 的纪律）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ★ 跑法：`python tools/sw_guard.py --timeout 420 -- python tools/probe_batch88_return_t
 # ypes.py`

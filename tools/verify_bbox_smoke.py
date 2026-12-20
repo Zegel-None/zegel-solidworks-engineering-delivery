@@ -26,7 +26,7 @@ r"""@brief 真机冒烟：`sw_part.get_bounding_box`（边界框）。
 # 文件:   tools/verify_bbox_smoke.py
 # 定位:   给 `scripts/sw_part.get_bounding_box`（轮 127 补的 `bbox`）取**真机**证据。
 # 官方依据: `C:\swapi\types\IBody2\GetBodyBox.md`（含 IMPORTANT 的"近似"声明）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

@@ -59,7 +59,7 @@ from scripts.sw_sketch_dimensions import count_sketch_dimensions  # noqa: E402
 #           IPartDoc.GetBodies2(0, True) → IBody2.GetBodyBox() ·
 #           IModelDoc2.OpenDoc6 / Save3（经 sw_connect.open_document / save_document）·
 #           IFeature.GetFirstDisplayDimension + IDisplayDimension.GetNext2（数尺寸）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

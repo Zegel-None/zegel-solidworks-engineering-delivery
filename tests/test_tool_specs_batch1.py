@@ -6,7 +6,7 @@
 # 定位:   `docs/history/T-011-expose-capabilities-assessment.md` 第一批的守卫；
 #         确保「声明里写的 module/function/参数」与 `scripts/` 里的**真实签名**一致。
 # 官方签名依据: 不适用（纯静态核对）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 本测试的**核心价值**：声明是**手抄**的，而手抄会漂移。
 #   故这里用 `inspect.signature` 对着真实函数核 —— 声明与实现不一致就红。
 # 覆盖:   全文件

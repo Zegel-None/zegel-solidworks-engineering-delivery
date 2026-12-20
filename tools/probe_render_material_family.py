@@ -30,7 +30,7 @@
 # `c:\\swapi\\examples\\Add_and_Delete_Materials_from_Specific_Display_States_Example_VB
 # .md` ·
 #     `c:\\swapi\\enums\\swDisplayStateOpts_e.md`
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

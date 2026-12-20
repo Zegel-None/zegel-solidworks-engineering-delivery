@@ -25,7 +25,7 @@
 # 官方依据: `c_:\swapi\types\ISketchManager\CreateEquationSpline2.md`（★ 11 参签名 + Rema
 #           rks）
 #         `c_:\swapi\examples\Create_Equation-driven_Curve_Example_VB.md`（★ 调用序）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

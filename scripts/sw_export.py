@@ -143,7 +143,7 @@ def export_to_parasolid(model, output_path):
 #         （`server.py` / `sw_session.py`）本来就有 `sw`，故**加可选入参 `sw=None`**
 #         （向后兼容：缺省时走既有 `sw_connect.connect_solidworks()`，
 #          COM 是**单实例**，拿到的是**同一个** SolidWorks —— 与事实 24 的单源约束一致）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数的签名与第一行（至 `pdf_data` 那行之前）
 # ─────────────────────────────────────────────────────────────────────
 def export_to_pdf(model, output_path, sheet_names=None, *, sw=None):
@@ -850,7 +850,7 @@ def set_mass_property_override(
 #           fully, false if not**  · Remarks: **必须带完整路径且扩展名是 `.bmp`**；    *
 #           *WidthIn/HeightIn ≤ 0 ⇒ 按当前窗口尺寸**③ ★ 三源一致（反射 / swapi / 官方示
 #           例链接），无冲突（铁律 4）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义 —— 本块文档化 `export_to_bmp` 一个单元。
 # ─────────────────────────────────────────────────────────────────────
 def export_to_bmp(model, output_path, width=0, height=0):
@@ -893,7 +893,7 @@ def export_to_bmp(model, output_path, width=0, height=0):
 #           块**只用现行那个**。③ ★ 本函数用的是**反射里那个 3 参重载**（`Int32 SaveAs3(
 #           String, Int32, Int32)`）——  它**没有出参** ⇒ 免掉 `out_i4()`（事实 12/68 那
 #           一族的坑），返回 `Int32` 状态码。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义 —— 本块文档化 `export_to_image` 一个单元。
 # ─────────────────────────────────────────────────────────────────────
 #: 官方 `swSaveAsOptions_e.swSaveAsOptions_Silent` —— 静默（不弹对话框）。
@@ -1064,7 +1064,7 @@ def export_bmp_report(
 # 。
 # 官方依据: `IModelDocExtension.SaveAs3`（★ `export_to_image` 走它）·
 #   `IModelDoc2.ExportToDWG2(..., swExportToDWG_e)`（★ `export_flat_pattern_dxf` 走它）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 

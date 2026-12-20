@@ -268,7 +268,7 @@ IMODELER_RUNTIME_UNAVAILABLE = frozenset(
 #    （裸 list / 裸 tuple / `VT_ARRAY|VT_R8` / `VT_ARRAY|VT_VARIANT` /
 #    逐元素 VARIANT）—— pywin32 会自动把 list/tuple 转 SAFEARRAY。
 #    ⇒ **不必强制调用方包 VARIANT**。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数整体（自本行至函数结束）
 # ⚠ 本表只覆盖**本机**实测到的成员；未逐个测的成员按「未知」处理（不假设可用）。
 # ────────────────────────────────────────────────────────────────────
@@ -328,7 +328,7 @@ def _invoke(modeler, method: str, *args):
 #     **⇒ `_invoke` 只管 arity（保持形状可验）；可用性由调用方显式问。**
 #     MCP/声明层应当在**调用前**调 `require_runtime_available()`，
 #     这样人拿到的是「成员不可达」而不是含混的 `'NoneType' object is not callable`。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 #         ↑ 本块说明 `runtime_available` 与 `require_runtime_available` **两个**函数。
 #         ⚠ 标记必须写成**裸的** `覆盖: 后续同级定义` —— 本项目第一次写时给它加了

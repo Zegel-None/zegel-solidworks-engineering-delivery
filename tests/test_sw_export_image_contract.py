@@ -10,7 +10,7 @@
 #           ② `ExportData` / `AdvancedSaveAsOptions` 传 `None` 报 **`类型不匹配`**
 #              ⇒ 必须用 `create_empty_dispatch_variant()`（事实 12 / 33）。
 # 官方依据: `C:\\swapi\\types\\IModelDocExtension\\SaveAs3.md`（三级废弃链：SaveAs ⇒ SaveAs2 ⇒ SaveAs3）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

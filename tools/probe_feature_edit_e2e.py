@@ -14,7 +14,7 @@
 # 文件:   tools/probe_feature_edit_e2e.py
 # 定位:   ★ 阶段 5：验证新增的 `sw_part.feature_delete`。
 #   官方依据: `c:\\swapi\\types\\IModelDoc2\\EditDelete.md`
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

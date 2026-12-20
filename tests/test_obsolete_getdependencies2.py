@@ -9,7 +9,7 @@
 #   ★★★ **后继逐字**（★ `IModelDocExtension/GetDependencies.md`）：
 #     `(bool Traverseflag, bool Searchflag, bool AddReadOnlyInfo, bool ListBrokenRefs,
 #      bool AppendImportedPaths)` ⇒ **5 参** ✓
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

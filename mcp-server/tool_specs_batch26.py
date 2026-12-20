@@ -64,7 +64,7 @@
 # 官方签名依据: 不适用（只做参数搬运）；被搬运函数的官方依据见 `scripts/sw_simulation.py`
 #          与 `scripts/sw_simulation_loads.py` 的来源块（`ICWLoadsAndRestraintsManager.AddRestraint`
 #          / `AddForce` 等）。
-# 许可:   本仓库 MIT。无第三方代码引入（★ 四家**没有**这一域）。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入（★ 四家**没有**这一域）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 """

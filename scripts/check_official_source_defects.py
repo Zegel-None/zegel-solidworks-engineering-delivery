@@ -11,7 +11,7 @@
 #           number_mismatch 10 —— ★ 本门禁**只取能机械判的两类**（见下「不算什么」）。
 #         `docs/recon/official-source-defects-2.md`（人读版，含 §1.1 的 212 条逐条核验）。
 # 官方依据: 不适用（官方源自身的缺陷，判据是**文件系统事实**与**同页两种拼法**）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   scripts/ · mcp-server/ · tools/ 的 .py（★ 不扫 docs/ 与 tests/）
 # ─────────────────────────────────────────────────────────────────────────
 from __future__ import annotations

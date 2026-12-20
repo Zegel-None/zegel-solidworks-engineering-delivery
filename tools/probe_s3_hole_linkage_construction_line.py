@@ -77,7 +77,7 @@ from scripts.sw_sketch_dimensions import (  # noqa: E402
 #           IModelDoc2.AddHorizontalDimension2（X/Y/Z = 文字放置点）
 #           ISketchManager.AddRelation（sgCOINCIDENT：点在线上 / 两点重合）
 #           IFeature.GetFirstDisplayDimension + IDisplayDimension.GetNext2（数尺寸）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

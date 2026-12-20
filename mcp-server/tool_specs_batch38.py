@@ -32,7 +32,7 @@
 # 定位:   24h 计划 段 4 续（Spec Kit `155`）—— Costing 读数 8 个（★ 护城河域）。
 # 官方依据: `IModelDocExtension.GetCostingManager` · `ICostManager` / `ICostPart` /
 #          `ICostAnalysis` / `ICostingDefaults`（★ 见 `scripts/sw_costing.py` 的来源块）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 本批**只读、不保存文档**（红线）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

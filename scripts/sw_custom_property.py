@@ -50,7 +50,7 @@
 #           `GetNames` /
 #          `Count` / `GetType2`；官方示例 `C:\\swapi\\examples\\Add_and_Get_Custom_Properties_Example_VB.md`
 #          （那里 `swCustPropMgr.Get(vName)` 被当**单返回值**用，与实测一致）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 真机验证状态见 `output/custom-property-evidence.json`（铁律 2）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────

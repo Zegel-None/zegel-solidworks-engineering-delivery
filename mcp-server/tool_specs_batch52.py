@@ -38,7 +38,7 @@
 # ★ 反射 `scripts/sw_api_sldworks.py`（`GetUnits: 0` · `GetUserPreferenceIntegerValue: 1
 # `）·
 #   ★ `swUnitsLinear = 47` 取自 `D:\AI\SW\_raw\**\enum_values_sldworks.txt`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -90,7 +90,7 @@ SPECS_BATCH52 = [
 # 官方签名依据: `C:\swapi\types\IModelDoc2\EditUndo2.md`（★ `void EditUndo2(int Steps)`
 # ·
 #   反射 arity **1**）· `EditUndo`（★ **Obsolete**）· `SketchUndo()`（★ 零参）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 

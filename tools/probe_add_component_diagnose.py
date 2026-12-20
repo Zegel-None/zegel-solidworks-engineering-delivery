@@ -55,7 +55,7 @@ from scripts.sw_connect import try_member as _member  # noqa: E402
 #          swAddComponentConfigOptions_e（swAddComponentConfigOptions_CurrentSelectedConfig = 0，
 #          ★ 已核：0 是合法值，不是本 bug 的原因）· IModelDoc2.GetType / GetTitle ·
 #          ISldWorks.ActiveDoc
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

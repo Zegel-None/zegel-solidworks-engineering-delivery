@@ -14,7 +14,7 @@
 # 官方依据: MCP 工具注解三字段的缺省语义（`readOnlyHint` 缺省 False · `destructiveHint` 缺省 True ·
 #   `idempotentHint` 缺省 False）；★ 我们的宿主据此消费它们，见 `tool_registry.py` 的注册路径。
 # ⚠ 限度: ★ 本文件只验**注解形状**，不验「某个工具到底幂不幂等」—— ★ 后者要靠真机指纹差分（另行）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

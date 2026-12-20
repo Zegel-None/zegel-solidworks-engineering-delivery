@@ -41,7 +41,7 @@
 #     · `C:\swapi\types\IFeatureManager\HoleWizard5.md`
 # · `C:\swapi\types\ISketch\GetConstrainedStatus.md`（`System.int GetConstrainedStatus()
 # `）
-#   许可:   本仓库 MIT。★ **无第三方代码引入**（不外抄任何项目文本）。
+#   许可:   本仓库 MITNC-1.0。★ **无第三方代码引入**（不外抄任何项目文本）。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

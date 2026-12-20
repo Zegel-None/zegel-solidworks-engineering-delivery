@@ -23,7 +23,7 @@ r"""★ 判据：`*_ARITY` 表的值必须与出厂反射在**显式声明的 by
 # 定位:   spec 227 FR-001～FR-005 的判据；被测对象是 `scripts/check_arity_tables_vs_reflection.py`。
 # 官方依据: `_raw/reflect_sldworks/iface_sldworks.txt`（出厂反射转储）
 #           · `C:\swapi\types\IModelView\ShowMagnifyingGlass.md`（官方签名，6 个形参、无 by-ref）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

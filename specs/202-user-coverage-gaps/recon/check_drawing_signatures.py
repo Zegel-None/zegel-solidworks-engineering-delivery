@@ -19,7 +19,7 @@
 #   ⑤ ★ **无实参的调用不计入"13 成员到齐"** —— "取一次"不等于"按签名建出来"。
 # 官方依据: `C:\swapi\types\IDrawingDoc\*.md` / `IView\*.md` / `ISheet\*.md` /
 #   `IModelDoc2\*.md` / `IModelDocExtension\*.md` 的 `**Signature**:` 行（逐字，见 api-arity-drawing.md）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

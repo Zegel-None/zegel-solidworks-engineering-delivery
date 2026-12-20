@@ -7,7 +7,7 @@ r"""生成「并集广度地图」—— 域 × 来源 矩阵 + 缺口清单。
 #         读 tools/union-sources.json（外部来源）+ capabilities.yaml（本仓库能力），
 #         产出 docs/union-coverage-matrix.md。
 # 官方依据: 无（本工具不涉及 SolidWorks API）
-# 许可:   本仓库 MIT
+# 许可:   本仓库 MITNC-1.0
 # ⚠ 本工具只做**静态汇总**，不运行任何被扫描项目、不连 SolidWorks，
 #   未在本机实测（见 AGENTS.md 铁律 2）。
 # 覆盖:   后续同级定义

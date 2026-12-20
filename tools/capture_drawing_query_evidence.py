@@ -24,7 +24,7 @@ r"""@brief 真机证据：**当前活动工程图的轻量只读读数 3 个工�
 #           on`（`verdict`）。
 # 官方依据: `IDrawingDoc.GetCurrentSheet` / `GetSheetCount` / `GetSheetNames` · `ISheet.
 #           GetProperties2`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 真机脚本：跑之前确认只有一个 SolidWorks 实例（已知事实 24）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────

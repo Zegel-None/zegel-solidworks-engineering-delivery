@@ -53,7 +53,7 @@
 # · CHM：`AI Solidworks\官方文档\**\IModelDoc2~SketchModify{Flip,Rotate,Scale,Translate}
 # .html`
 #   · 反射：`_raw\reflect_sldworks\iface_sldworks.txt`（★ 与上面两个源**成员名一致**）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件（★ 逐函数另有来源块）。
 # ─────────────────────────────────────────────────────────────────────
 #
@@ -122,7 +122,7 @@ def _require_model(model):
 # · ★★ **`_sketch_transform_translation(model)`** —— ★ 从 `get_model_to_sketch_transform
 # `
 #       取**平移分量** ✓
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 def _sketch_bbox_mm(model):

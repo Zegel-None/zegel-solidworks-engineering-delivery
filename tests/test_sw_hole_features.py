@@ -21,7 +21,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 #           `C:\swapi\types\ISldWorks\GetHoleStandardsData.md`；
 #           `C:\swapi\types\IHoleStandardsData\GetHoleStandards.md`；
 #           真机裁断见已知事实 68（`tools/probe_outparam_object_byref.py`）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

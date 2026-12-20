@@ -5,7 +5,7 @@
 # 文件:   tests/test_sw_equation_contract.py
 # 定位:   守 `scripts/sw_equation.py`（轮 109：从「真缺」档补的第三条能力）。
 # 官方签名依据: 出厂反射 `iface_sldworks.txt` + `C:\\swapi\\types\\IEquationMgr\\*.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 #
 # ★ 本模块**没有真机运行证据**（等级 `stitched`）⇒ **静态判据是它唯一的防线**：
 #   参数顺序、`Add2`/`Add` 的取舍、`-1` 的两种语义（末尾 / 失败）、失败必须可见。

@@ -10,7 +10,7 @@
 #           的  出处（命令 / 脚本路径 / 日志路径 / `git show` 引用 / 上游路径:行号）。
 # 官方依据: `docs/text-to-cad-lessons-verdict.md` §1.3（增量豁免范式）+ `docs/known-fact
 #           s.md` 事实 62（负例测试是门禁有效的唯一证明）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   `docs/*.md` 的**增量行**（相对 `origin/main` 的 diff）
 # ⚠ 存量不查：★ 依据 §1.3 的既有范式（同 `scripts/check_provenance.py`）——
 #   只对**新增行**收税，老文档天然在基线内，不做一次性清洗。

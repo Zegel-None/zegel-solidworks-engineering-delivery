@@ -49,7 +49,7 @@ from scripts.sw_feature_readback import (  # noqa: E402
 #          「孔真的没动」。本探针只量每张草图的段与圆心可读性。
 # 官方依据: IFeature.GetSpecificFeature2 · ISketch.GetSketchSegments ·
 #          ISketchArc.GetCenterPoint2 · ISketchPoint.X / .Y（米）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

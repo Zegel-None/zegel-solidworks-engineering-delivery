@@ -24,7 +24,7 @@ r"""@brief 验收命令：`dxf_preview_scene` 的**端到端**（离线，**不�
 # 文件:   tools/verify_dxf_preview_e2e.py
 # 定位:   给 `capabilities.yaml` 的 `dxf_preview_scene` 条目提供 `evidence`。
 # 官方依据: 不适用（本项目内部工具，只读 DXF、不调 SolidWorks API）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────
 """

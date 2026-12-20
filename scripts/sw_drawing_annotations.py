@@ -40,7 +40,7 @@
 #         的**工具层缺口**：实现已在 subskills 的 drawing_workflow.insert_dimensions，
 #         本模块把它归一成 report 形态并**补回读**。
 # 官方依据: 见上「签名与调用序来源（三源）」①②③（逐字取自 C:\swapi）。
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   IDrawingDoc::InsertModelAnnotations4 / -3 / InsertModelDimensions
 # ⚠ ★ 未真机验证：见模块 docstring 的「等级如实」。
 # ─────────────────────────────────────────────────────────────────────────────

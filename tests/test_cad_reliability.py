@@ -4,7 +4,7 @@
 # 文件:   tests/test_cad_reliability.py
 # 定位:   docs/capabilities-schema-proposal.md §1.2（`pilot`→五级迁移，裁断走选项 A）
 #         与 §五 R11；AGENTS.md 铁律 1「每加一个能力必须能指认出处」。
-# 许可:   本仓库 MIT。本文件为原创实现，无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。本文件为原创实现，无第三方代码引入。
 # ⚠ 未在本机实测 SolidWorks（见 AGENTS.md 铁律 2）。本次是清单形状与授权判据的迁移，
 #   不改变任何 COM 调用；授权等价性由 tests/test_unattended_equivalence.py 对冻结基线守住。
 # 覆盖:   全文件

@@ -15,7 +15,7 @@
 # 官方依据: ① 该 YAML 本身（★ 来源块在 `subskills/solidworks-vibecad/`）② `subskills/sol
 #           idworks-fillet-chamfer-cnc/references/   cnc-fillet-chamfer-lessons.md`（★
 #           特征顺序与降级策略的另一份来源）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 等级 `stitched`：★ 尚未真机验证（★ 纯查表，不碰 COM）。
 # -----------------------------------------------------------------------------

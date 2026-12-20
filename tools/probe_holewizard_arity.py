@@ -45,7 +45,7 @@ from scripts.sw_feature_readback import feature_names  # noqa: E402
 #          double，而既有实参表写了 14 个 ⇒ 实测 13 与 14 哪个真能建出特征。
 #          第 26 轮那段表曾成功，故不能只按文档下结论，必须两边都真机跑。
 # 官方依据: IFeatureManager.HoleWizard5（27 参）· IModelDocExtension.SelectByRay（12 参）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

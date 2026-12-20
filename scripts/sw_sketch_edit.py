@@ -33,7 +33,7 @@
 #   ⚠ 两源一致（都不收参）⇒ **标记是"选中时定的"，不是传参定的**。
 #     本模块**不代选**（保持"不猜"），由调用方按上述标记自行选中。
 #
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ⚠⚠ **验证等级：`stitched`，且其中一半已确认「到不了」**（2026-10-01 轮 122 真机实测）：
 #   ```
@@ -365,7 +365,7 @@ def convert_entities(model, *, chain: bool = True, inner_loops: bool = False):
 #         ⑤ `C:\swapi\types\ISketchManager\SketchUseEdge3.md`（`Chain` / `InnerLoops` 的说明）
 #         ⑥ `C:\swapi\types\IModelDoc2\SketchUseEdge2.md`（明写 **Obsolete**）⇒ 走后继
 #         ⚠ 枚举 `swSketchChamferType_e` **两源冲突**，按铁律 4 取反射（见文件头）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 等级 `stitched`：**无本机运行证据**，不得标 `verified`。
 # ─────────────────────────────────────────────────────────────────────

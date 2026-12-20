@@ -67,7 +67,7 @@ from scripts.sw_sketch_dimensions import count_sketch_dimensions  # noqa: E402
 #           RelationsToApply = swSketchFullyDefineRelationType_e 位掩码；
 #           Datum 传 Nothing 时用 mark=6 的实体）
 #           ISketch.AutoDimension2（Obsolete，指向上面那个）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

@@ -6,7 +6,7 @@
 #   ModelToSketchTransform.ArrayData 的平移分量变化` ／ 改几何的 ⇒ `判据 = 草图线段端点的
 #   bbox 变没变` ★ 而目标：`return {"ok": True, … "verified_by": "no_exception", …}` ／
 #   ★★ **`ModelToSketchTransform` 与 `ArrayData` 在该文件各 0 次**」· 判定「**确认**」✓
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

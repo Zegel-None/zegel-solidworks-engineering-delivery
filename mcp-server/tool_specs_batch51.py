@@ -25,7 +25,7 @@
 # *）·
 #   `ISensor/SensorType.md`（属性 get/set）· `ISensor/GetSensorFeatureData.md`（0 参）·
 #   `ISensor/SensorAlertState.md`（**只读**）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

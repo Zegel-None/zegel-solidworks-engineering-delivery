@@ -17,7 +17,7 @@
 # 官方依据: ① 本仓事实 8（选择返回值不可信，回读计数）② ISelectionMgr.GetSelectedObject6
 #           (Index, Mark) / GetSelectedObjectType3③ C:\swapi\types\ISelectionMgr\GetSele
 #           ctedObjectCount2.md（Mark 语义）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations

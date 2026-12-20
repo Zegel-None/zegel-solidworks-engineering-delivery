@@ -15,7 +15,7 @@
 # 文件:   mcp-server/tool_specs_batch57.py —— 本文件（新）
 # 定位:   24h 计划 v2 段 4：把 `sw_hole_features.hole_pattern_report` 挂成 MCP 工具。
 # 官方签名依据: `IFeatureManager.HoleWizard5`（各 `create_*_hole` 走它）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

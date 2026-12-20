@@ -5,7 +5,7 @@
 # 文件:   tests/test_sw_helix_contract.py
 # 定位:   守 `scripts/sw_helix.py`（轮 104：从「真缺」档补的第一条能力）。
 # 官方签名依据: `iface_sldworks.txt` + `C:\\swapi\\types\\IModelDoc2\\InsertHelix.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 #
 # ★ **为什么这几条判据重要**：
 #   本模块**没有真机运行证据**（等级 `stitched`）⇒ **静态判据是它唯一的防线**。

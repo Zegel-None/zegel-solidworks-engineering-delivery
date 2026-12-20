@@ -6,7 +6,7 @@
 # 定位:   AGENTS.md A2/A4 的载体 —— 每条并入/新增能力都要在 capabilities.yaml
 #         里有 id / level / backends / limitations，level 取自五级枚举。
 #         docs/capabilities-schema-proposal.md §五 R5/R6/R11。
-# 许可:   本仓库 MIT。本文件为原创实现，无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。本文件为原创实现，无第三方代码引入。
 # ⚠ 本工具只改清单，未在本机实测 SolidWorks（见 AGENTS.md 铁律 2）。
 # 覆盖:   全文件
 # ────────────────────────────────────────────────────────────────────

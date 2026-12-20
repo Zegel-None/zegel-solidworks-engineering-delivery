@@ -17,7 +17,7 @@
 # 官方依据: `C:\\swapi\\types\\IFeatureManager\\{PreIntersect2,PostIntersect}.md` ·
 #   `C:\\swapi\\types\\IIntersectFeatureData\\*.md` ·
 #   ★★ `C:\\swapi\\examples\\Create_Intersect_Feature_Example_VB.md`（**调用序**）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

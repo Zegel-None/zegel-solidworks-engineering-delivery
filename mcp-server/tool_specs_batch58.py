@@ -59,7 +59,7 @@
 # ElasticConnector}.html` 的 VB 声明（**逐字抄自**：`AddXxx(DispArray As Object, ByRef E
 # rrorCode)`）·
 #   `swsAnalysisStudyTypeThermal = 3`（`scripts/sw_simulation.SWS_ANALYSIS_STUDY_TYPES`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

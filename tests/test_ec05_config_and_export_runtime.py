@@ -13,7 +13,7 @@
 #         `scripts/engineering/part_loop.py`（★ `config_switch_verdict` · `export_compare_verdict`）
 # 定位:   ★ 守卫 EC05-T07 的**真机**面。
 # 官方依据: `IConfigurationManager::AddConfiguration` · `IModelDocExtension::SaveAs3`
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   只读（★ 读证据 JSON —— ★ 不碰 COM）
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

@@ -35,7 +35,7 @@ sys.path.insert(0, str(R / "tools"))
 # 官方依据: IModelDocExtension::SelectByRay（11 参，Mark=1）·
 #          ISelectionMgr::GetSelectedObjectsComponent4(Index, Mark) ·
 #          IFace2::GetClosestPointOn → IMathPoint::ArrayData（米）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

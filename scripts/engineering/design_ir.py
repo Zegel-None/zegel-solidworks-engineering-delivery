@@ -13,7 +13,7 @@
 # 官方依据: ① 外部方案阶段 4 的验收 S4-A / S4-B（逐字）② `corpus/l3-semantic.yaml`（★ 60
 #            条 · 24/12/12/12 · 20/40）③ `scripts/engineering/compiler.py` 的 `METHOD_LI
 #           BRARY` 与 `RejectCode`④ 本仓 `scripts/check_corpus.py` 的既有语料判据
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 等级 `stitched`：★ 尚未真机验证（真机验收入口 `tools/run_stage4_corpus.py`）。
 # ─────────────────────────────────────────────────────────────────────────────

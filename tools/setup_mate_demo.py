@@ -43,7 +43,7 @@ sys.path.insert(0, str(R / "tools"))
 #          之后由 `tools/observe_mate_demo.py` 读它建出来的特征，反推 API 该给什么。
 # 官方依据: IAssemblyDoc::AddComponent5（文件必须已在内存）· IAssemblyDoc::GetComponents ·
 #          ISldWorks::ActivateDoc3 · IModelDoc2::Save3（经 `save_document`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

@@ -44,7 +44,7 @@
 # 官方依据: IAssemblyDoc::AddComponent5 · IComponent2::GetBox ·
 #          IComponent2::SetMaterialPropertyValues2 · IModelDoc2::ShowNamedView2 ·
 #          IModelDocExtension::SaveAs（6 参）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

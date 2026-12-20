@@ -146,4 +146,4 @@ SolidWorks API 帮助与官方示例是日常依据，用来核对签名、Remar
 
 ## 八、许可
 
-MIT，见 [LICENSE](LICENSE)。第三方代码与许可义务见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+MITNC-1.0（MIT + NO CLAUDE），见 [LICENSE](LICENSE)。第三方代码与许可义务见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。

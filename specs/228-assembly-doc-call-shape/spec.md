@@ -18,13 +18,13 @@
 
 | 编号 | 需求 | 来源 | 许可 |
 |---|---|---|---|
-| FR-001 | 新增门禁 `scripts/check_assembly_doc_call_shape.py`：扫 `call_assembly_doc(doc, "<成员>", …)` 的**字面量**调用点，① 实参个数 == `ASSEMBLY_DOC_ARITY` 表值；② 形参以 `&` 结尾的位置必须是 by-ref 包装器 | `audit_byref_args.py`（姊妹工具，已有同族判据）+ `out_i4()` 真机结论 | 本仓库 MIT |
-| FR-002 | 契约必须**显式声明**：复用 227 已立的 `#: arity-reflect: byref=included\|excluded`（表起始行正上方），**不新造第二个机制**；未表态 ⇒ 红 | `check_arity_tables_vs_reflection.py`（227） | 本仓库 MIT |
-| FR-003 | **检查量为 0 判失败**（`检查过 0 个` 不许 PASS） | 事实 46 | 本仓库 MIT |
-| FR-004 | by-ref 包装器的判定**从 `audit_byref_args` import，不重写一份** | `audit_byref_args.py` 自己的来源块（「口径必须同源，否则两边会漂移」） | 本仓库 MIT |
-| FR-005 | 与 `audit_call_arity.PURE_OUT`（纯出参不传）**口径不符**的条目**只报不判罪**，并登记（当前 5 条） | 227 的纪律「门禁不得自动挑选约定」 | 本仓库 MIT |
-| FR-006 | **便携性**：拿不到 `_raw/**/iface_*.txt` 时，arity 仍判（表值在源码里），by-ref 标为**未核**并 `exit 0` | `check_arity_tables_vs_reflection.py` 同口径 | 本仓库 MIT |
-| FR-007 | 门禁接进 `release_check.py`（硬门禁）+ 登记 `docs/gate-classification.json` | `check_gate_wiring.py`（元门禁三层要求） | 本仓库 MIT |
+| FR-001 | 新增门禁 `scripts/check_assembly_doc_call_shape.py`：扫 `call_assembly_doc(doc, "<成员>", …)` 的**字面量**调用点，① 实参个数 == `ASSEMBLY_DOC_ARITY` 表值；② 形参以 `&` 结尾的位置必须是 by-ref 包装器 | `audit_byref_args.py`（姊妹工具，已有同族判据）+ `out_i4()` 真机结论 | 本仓库 MITNC-1.0 |
+| FR-002 | 契约必须**显式声明**：复用 227 已立的 `#: arity-reflect: byref=included\|excluded`（表起始行正上方），**不新造第二个机制**；未表态 ⇒ 红 | `check_arity_tables_vs_reflection.py`（227） | 本仓库 MITNC-1.0 |
+| FR-003 | **检查量为 0 判失败**（`检查过 0 个` 不许 PASS） | 事实 46 | 本仓库 MITNC-1.0 |
+| FR-004 | by-ref 包装器的判定**从 `audit_byref_args` import，不重写一份** | `audit_byref_args.py` 自己的来源块（「口径必须同源，否则两边会漂移」） | 本仓库 MITNC-1.0 |
+| FR-005 | 与 `audit_call_arity.PURE_OUT`（纯出参不传）**口径不符**的条目**只报不判罪**，并登记（当前 5 条） | 227 的纪律「门禁不得自动挑选约定」 | 本仓库 MITNC-1.0 |
+| FR-006 | **便携性**：拿不到 `_raw/**/iface_*.txt` 时，arity 仍判（表值在源码里），by-ref 标为**未核**并 `exit 0` | `check_arity_tables_vs_reflection.py` 同口径 | 本仓库 MITNC-1.0 |
+| FR-007 | 门禁接进 `release_check.py`（硬门禁）+ 登记 `docs/gate-classification.json` | `check_gate_wiring.py`（元门禁三层要求） | 本仓库 MITNC-1.0 |
 
 ## 三、★ 裁决：by-ref 该不该算进 arity？（**订正上一轮交接单的错误前提**）
 

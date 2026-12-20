@@ -39,7 +39,7 @@
 # 定位:   24h 计划 段 4（Spec Kit `147`）—— 配置族 6 + 导出族 6。
 # 官方依据: `IConfigurationManager` / `ICustomPropertyManager` / `IModelDoc2.SaveAs3` 等
 #          （见 `scripts/sw_document_data.py` 与 `scripts/sw_export.py` 的来源块）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 本批**不保存文档**（只改配置/属性与导出文件）—— ★ 红线：不碰高风险写操作。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

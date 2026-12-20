@@ -7,7 +7,7 @@
 # 定位:   ★ 待办原话是「`Extension.SaveAs` → `SaveAs3`（★ **改错会直接坏掉写盘**）」
 #         ⇒ ★★ **实测正好证明确实会** ⇒ ★ **不换**（★ 「先量」救了一次）。
 # 官方依据: 见上（★ `SaveAs` → `Obsolete. Superseded by SaveAs2` → `Obsolete. Superseded by SaveAs3` ⇒ ★ 链终点是 `SaveAs3`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   只读（★ 真机读数由探针产出；★ 本文件不连 COM）
 # ────────────────────────────────────────────────────────────────────
 from __future__ import annotations

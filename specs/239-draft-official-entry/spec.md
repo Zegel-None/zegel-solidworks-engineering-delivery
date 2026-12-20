@@ -11,11 +11,11 @@
 | FR-002 | `sw_sheet_metal.create_draft` **必须改走**官方入口 `IFeatureManager::InsertMultiFaceDraft`（6 参），**不得**再经 `CreateDefinition` | 同上 + `D:\AI\SW\_raw\reflect_sldworks\iface_sldworks.txt:6970` | 同上 |
 | FR-003 | `DraftFeatureSpec` 必须能表达官方 **6 个形参**（`angle` / `reverse_direction`↔`FlipDir` / `edge_draft` / `prop_type` / `is_step_draft` / `is_body_draft`）；`prop_type` 越界（官方只列 0–4）必须在**进 COM 前**拒绝 | `InsertMultiFaceDraft.md` 的 `## Parameters` | 同上 |
 | FR-004 | 官方 `Angle` 是**弧度**、本仓 spec 层是**度** ⇒ COM 边界处必须显式转换 | 同页「Draft angle in radians」 | 同上 |
-| FR-005 | 新判据码 **`unsupported-path`**（加在 `scripts/check_cd_host_scope.py`，与 238 的三码同门禁）：站点 `unmapped` 的常量**没有任何**官方宿主页收录 ⇒ 代码走了**官方不支持**的路径 ⇒ 必须表态官方替代入口 | 本项目自身（元门禁） | 本仓库 MIT |
-| FR-006 | `unsupported-path` 的声明契约 `#: create-entry: alt <官方成员名\|unknown> <理由>`，**三条自证**：成员页必须存在 · **不得**带 `Obsolete` · `unknown` 必须写理由（有界逃生门） | 本项目自身 + 官方页的 `Obsolete. Superseded by …` 惯例 | 本仓库 MIT |
-| FR-007 | 237/238 的 `sites` 棘轮**正当下调** 10 → 9（一个站点因改走官方入口而消失）⇒ 必须**补一条内容断言**接住「写回去」（本码 + FR-008） | 本项目自身 | 本仓库 MIT |
+| FR-005 | 新判据码 **`unsupported-path`**（加在 `scripts/check_cd_host_scope.py`，与 238 的三码同门禁）：站点 `unmapped` 的常量**没有任何**官方宿主页收录 ⇒ 代码走了**官方不支持**的路径 ⇒ 必须表态官方替代入口 | 本项目自身（元门禁） | 本仓库 MITNC-1.0 |
+| FR-006 | `unsupported-path` 的声明契约 `#: create-entry: alt <官方成员名\|unknown> <理由>`，**三条自证**：成员页必须存在 · **不得**带 `Obsolete` · `unknown` 必须写理由（有界逃生门） | 本项目自身 + 官方页的 `Obsolete. Superseded by …` 惯例 | 本仓库 MITNC-1.0 |
+| FR-007 | 237/238 的 `sites` 棘轮**正当下调** 10 → 9（一个站点因改走官方入口而消失）⇒ 必须**补一条内容断言**接住「写回去」（本码 + FR-008） | 本项目自身 | 本仓库 MITNC-1.0 |
 | FR-008 | `sw_weldment` 的 `swFmMateProfileCenter` 站点补 `alt CreateMateData` 声明（官方替代入口 = `IAssemblyDoc::CreateMateData(swMatePROFILECENTER=24)` + `CreateMate`，两页**均无** `Obsolete`）—— ★ 代码**本轮未改**，登记为待办 | `C:\swapi\types\IAssemblyDoc\CreateMateData.md` · `CreateMate.md` · `C:\swapi\enums\swMateType_e.md` | 官方文档 |
-| FR-009 | 状态表 `SHEET_METAL_RUNTIME_STATUS["create_draft"]` 必须是 `None`（**未测**），**不得**是 `True`；工具层 doc 同步（旧措辞标「已作废」） | 本项目自身 | 本仓库 MIT |
+| FR-009 | 状态表 `SHEET_METAL_RUNTIME_STATUS["create_draft"]` 必须是 `None`（**未测**），**不得**是 `True`；工具层 doc 同步（旧措辞标「已作废」） | 本项目自身 | 本仓库 MITNC-1.0 |
 
 ## 二、★★★ 先量：官方入口是哪一个
 

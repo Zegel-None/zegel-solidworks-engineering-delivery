@@ -31,16 +31,16 @@ COM 包装器调用点总数                        1310
 
 | 编号 | 需求 | 来源 | 许可 |
 |---|---|---|---|
-| FR-001 | 新增门禁 `scripts/check_dispatch_entry_guard.py`：扫 `scripts/**/*.py`，找出**分发口**（`def` 体内把**自己的形参**当成员名转发给 COM 包装器的函数）| `audit_byref_args.py`（姊妹工具）+ spec 228 §三/§四 | 本仓库 MIT |
-| FR-002 | 每个分发口的 `def` **正上方**（跳过空行，取第一行非空行 —— **确定性关联**）必须有 `#: dispatch-guard: …`；**未表态即红** | 224 的 `#: enum-gate:` / 227 的 `#: arity-reflect:` 同一形态；225 的教训（**不用行窗口启发式**） | 本仓库 MIT |
-| FR-003 | 封闭词表 `covered <gate-id>` / `covered-wrappers` / `exempt {generated-api, internal-helper, module-local}`，**认不出即红** | 224 FR-002 | 本仓库 MIT |
-| FR-004 | ★ **声明 ≠ 通过** —— 每条 code 都由门禁**自证**（见 plan.md §二 的表）| 227 的纪律「门禁不得自动挑选约定」的推广：**声明必须承重** | 本仓库 MIT |
-| FR-005 | ★ `covered <gate-id>` 的承重性：`<gate-id>` 必须在 `docs/gate-classification.json` 里**已登记** | `check_gate_wiring.py`（元门禁）；228 的接线纪律 | 本仓库 MIT |
-| FR-006 | ★ **只增不减**（下界冻结）：分发口数 / 不可见调用点数 / 可见字面量数**减少即红** | 225/226 的「门禁盲区张数只允许增不允许减」 | 本仓库 MIT |
-| FR-007 | **检查量为 0 判失败**（`检查过 0 个` 不许 PASS） | 事实 46 | 本仓库 MIT |
-| FR-008 | by-ref 包装器名集合**从 `audit_call_arity.WRAPPERS` import，不重写一份** | `audit_byref_args.py` 的来源块（「口径必须同源」） | 本仓库 MIT |
-| FR-009 | 门禁接进 `release_check.py`（硬门禁）+ 登记 `docs/gate-classification.json`（40 → 41） | `check_gate_wiring.py` | 本仓库 MIT |
-| FR-010 | **便携性**：登记表读不到时**不做承重性判罪**（缺数据源 ≠ 检查失败）；门禁本身**不需要**反射转储 ⇒ 无 SKIP 路径 | 227 / 228 同口径 | 本仓库 MIT |
+| FR-001 | 新增门禁 `scripts/check_dispatch_entry_guard.py`：扫 `scripts/**/*.py`，找出**分发口**（`def` 体内把**自己的形参**当成员名转发给 COM 包装器的函数）| `audit_byref_args.py`（姊妹工具）+ spec 228 §三/§四 | 本仓库 MITNC-1.0 |
+| FR-002 | 每个分发口的 `def` **正上方**（跳过空行，取第一行非空行 —— **确定性关联**）必须有 `#: dispatch-guard: …`；**未表态即红** | 224 的 `#: enum-gate:` / 227 的 `#: arity-reflect:` 同一形态；225 的教训（**不用行窗口启发式**） | 本仓库 MITNC-1.0 |
+| FR-003 | 封闭词表 `covered <gate-id>` / `covered-wrappers` / `exempt {generated-api, internal-helper, module-local}`，**认不出即红** | 224 FR-002 | 本仓库 MITNC-1.0 |
+| FR-004 | ★ **声明 ≠ 通过** —— 每条 code 都由门禁**自证**（见 plan.md §二 的表）| 227 的纪律「门禁不得自动挑选约定」的推广：**声明必须承重** | 本仓库 MITNC-1.0 |
+| FR-005 | ★ `covered <gate-id>` 的承重性：`<gate-id>` 必须在 `docs/gate-classification.json` 里**已登记** | `check_gate_wiring.py`（元门禁）；228 的接线纪律 | 本仓库 MITNC-1.0 |
+| FR-006 | ★ **只增不减**（下界冻结）：分发口数 / 不可见调用点数 / 可见字面量数**减少即红** | 225/226 的「门禁盲区张数只允许增不允许减」 | 本仓库 MITNC-1.0 |
+| FR-007 | **检查量为 0 判失败**（`检查过 0 个` 不许 PASS） | 事实 46 | 本仓库 MITNC-1.0 |
+| FR-008 | by-ref 包装器名集合**从 `audit_call_arity.WRAPPERS` import，不重写一份** | `audit_byref_args.py` 的来源块（「口径必须同源」） | 本仓库 MITNC-1.0 |
+| FR-009 | 门禁接进 `release_check.py`（硬门禁）+ 登记 `docs/gate-classification.json`（40 → 41） | `check_gate_wiring.py` | 本仓库 MITNC-1.0 |
+| FR-010 | **便携性**：登记表读不到时**不做承重性判罪**（缺数据源 ≠ 检查失败）；门禁本身**不需要**反射转储 ⇒ 无 SKIP 路径 | 227 / 228 同口径 | 本仓库 MITNC-1.0 |
 
 ## 三、★ `exempt *` 的语义（**必须写清，否则会被读成「已验证安全」**）
 
@@ -71,9 +71,9 @@ COM 包装器调用点总数                        1310
 
 | 事实 | 来源 | 许可 |
 |---|---|---|
-| 分发口集合与分类计数 | 本仓 `scripts/**/*.py` 的 AST（自己跑出来的） | 本仓库 MIT |
-| COM 包装器名集合 | `scripts/audit_call_arity.py::WRAPPERS`（本仓既有） | 本仓库 MIT |
-| 门禁登记表 | `docs/gate-classification.json`（本仓既有） | 本仓库 MIT |
-| by-ref 必须给占位的真机依据 | `scripts/sw_connect.py::out_i4` / `out_dispatch` 的来源块（2026-10-01 / 2026-10-03） | 本仓库 MIT |
+| 分发口集合与分类计数 | 本仓 `scripts/**/*.py` 的 AST（自己跑出来的） | 本仓库 MITNC-1.0 |
+| COM 包装器名集合 | `scripts/audit_call_arity.py::WRAPPERS`（本仓既有） | 本仓库 MITNC-1.0 |
+| 门禁登记表 | `docs/gate-classification.json`（本仓既有） | 本仓库 MITNC-1.0 |
+| by-ref 必须给占位的真机依据 | `scripts/sw_connect.py::out_i4` / `out_dispatch` 的来源块（2026-10-01 / 2026-10-03） | 本仓库 MITNC-1.0 |
 
 ★ **本切片没有引入任何第三方代码**，也没有新增任何官方 API 事实。

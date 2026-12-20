@@ -10,7 +10,7 @@
 #   （★ 并注明"间距已测"）⇒ ★★ **在测清楚之前挂出去会把"单位"这个错固化进工具面**。
 # 官方依据: `IFeatureManager.FeatureLinearPattern3` · `IModelDoc2.AddDimension2` ·
 #   `IAnnotation.GetPosition`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

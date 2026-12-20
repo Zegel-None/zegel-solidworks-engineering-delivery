@@ -7,7 +7,7 @@
 #         specs/281-sheet-metal-family-backend-limit/acceptance.md（★ hem 走 `Insert*` ⇒ 与 `CreateDefinition` 族**不同因**）
 # 定位:   ★ 209 试了 5 形态但**没读消息栈** ⇒ ★ 本轮补上 ⇒ ★ 真因读出 ⇒ ★ 再量一层「为什么选了还说没选」。
 # 官方依据: `ISelectionMgr::GetSelectedObjectType3` ⇒ `swSelectType_e`（★ `swSelEDGES`=1 · `swSelFACES`=2）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   只读（★ 真机读数由探针产出；★ 本文件不连 COM）
 # ────────────────────────────────────────────────────────────────────
 from __future__ import annotations

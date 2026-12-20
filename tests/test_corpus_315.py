@@ -5,7 +5,7 @@
 # 文件:   tests/test_corpus_315.py
 # 定位:   规格 `specs/315-eval-corpus` 的 FR-010/FR-011 的契约测试
 # 官方依据: `tools/check_corpus.py`（门禁本体）· `corpus/*.yaml`（被校验对象）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # -----------------------------------------------------------------------------
 from __future__ import annotations

@@ -30,7 +30,7 @@ r"""@brief 决定性实验：**把载荷 `State` 设成"另一侧"，再跑 `Run
 # 定位:   给"载荷活动状态"定**哪一侧是活动**；产物 `output/load-state-active.json`。
 # 官方依据: `ICWLoadsAndRestraints.get_State()` / `SuppressUnSuppress()`
 #          （`D:\AI\SW\_raw\reflect\iface_cosmosworks.txt`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 真机脚本：跑之前确认只有一个 SolidWorks 实例（已知事实 24）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

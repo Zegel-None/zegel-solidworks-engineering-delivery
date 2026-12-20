@@ -10,7 +10,7 @@
 #           ② `SaveAs(output_path, …)` 收 `Path` ⇒ `TypeError: must be real number, not WindowsPath`。
 #         ⇒ 本文件把这两处**钉死**，不许回退。
 # 官方依据: `ISldWorks.GetExportFileData`（`C:\\swapi\\types\\ISldWorks\\GetExportFileData.md`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

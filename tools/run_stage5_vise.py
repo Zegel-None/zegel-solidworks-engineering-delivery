@@ -14,7 +14,7 @@
 # 官方依据: ① 外部方案阶段 5 的验收 S5（逐字）② `scripts/engineering/vise.py`（H1~H4）③
 #           `scripts/engineering/assembly.py`（既有 `ConstraintGraph` / `InterferenceSca
 #           n`）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # -----------------------------------------------------------------------------
 from __future__ import annotations

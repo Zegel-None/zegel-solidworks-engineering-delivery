@@ -22,7 +22,7 @@ scratch 存到 `output/` 的每轮子目录；收尾**关件不保存** + **查�
 # 定位:   给 Spec Kit `082` 定位「投影后实体数为 0」是**投影没成**还是**读数对象错**。
 # 官方依据: `ISketchManager.SketchUseEdge3` · `ISketch.GetSketchSegments` · `IModelDoc2.
 #           GetActiveSketch2`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

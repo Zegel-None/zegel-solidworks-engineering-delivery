@@ -34,7 +34,7 @@
 # 依据:   `scripts/sw_part.py` 的 `circular_pattern`（L1428-1443）·
 #         `mcp-server/tool_specs_batch17.py`（`solidworks_circular_pattern` 的 `angle_deg`）·
 #         事实 8（mark 回读计数为准）· 事实 62（负例是唯一证明）· 事实 550（交集法）✓
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────
 from __future__ import annotations

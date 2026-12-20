@@ -17,7 +17,7 @@
 # 文件:   tools/probe_setsavetoname_successor.py
 # 定位:   ★ 阶段 2：`scripts/sw_delivery.py` 的 `_pywin32_pack_and_go` 里两处
 #   `package.SetSaveToName(True, str(target) + os.sep)`。
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

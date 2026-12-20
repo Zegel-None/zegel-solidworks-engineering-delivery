@@ -74,7 +74,7 @@ from scripts.sw_sketch import active_sketch as _active_sketch  # noqa: E402
 # 官方依据: ISketchManager.FullyDefineSketch（10 参，官方指向它）；
 #           ISketch.AutoDimension2（Obsolete，但既有真机证据证其可用）；
 #           IDisplayDimension.GetNext2（遍历显示尺寸的正确入口）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

@@ -34,7 +34,7 @@ python tools/capture_topology_evidence.py
 #         （「空白域护城河有可跑的工程实现」）的**可跑化**。调用的全部是
 #         `scripts/sw_topology.py` 与 `scripts/sw_simulation.py` 里已核过的函数。
 # 官方签名依据: 本脚本**不引入新的 COM 成员**。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 连真机。**需要含拓扑优化的 Simulation 许可**（本机 2026-10-01 起可用）；
 #   无许可时求解会弹「拓扑算例未获许可」且 `Results` 为空 ⇒ 本脚本会以非零退出并写明原因。
 # ⚠ 不在 pytest 里跑（单次求解约 3 分钟，且需要许可），由人按需执行。

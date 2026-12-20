@@ -24,7 +24,7 @@
 #         `docs/tool-official-claims/official-web/`（页面快照 + manifest）
 # 定位:   ★ 铁律 5「查不到」的最后一公里：本地没有就去官网，**并把原文留档**。
 # 官方依据: `https://help.solidworks.com/<year>/english/api/<assembly>/…~<Iface>~<Member>.html`
-# 许可:   本仓库 MIT。★ 快照是 Dassault 帮助页的**少量原文摘录**（用于逐字核对锚点），
+# 许可:   本仓库 MITNC-1.0。★ 快照是 Dassault 帮助页的**少量原文摘录**（用于逐字核对锚点），
 #         不入库时请按 `THIRD-PARTY-NOTICES.md` 的既有口径处理。
 # 覆盖:   只处理台账里 `documented:false` 的成员；**不连 SolidWorks**
 # ─────────────────────────────────────────────────────────────────────

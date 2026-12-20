@@ -18,7 +18,7 @@
 # ` 轮 ✓
 #   ★ 回 `{"closed", "kept", "refused", "rounds", "why"}` ✓
 # 官方依据: `ISldWorks.CloseDoc(Name)`（已读该页：★ 关指定文档；★ 名字见 Remarks）✓
-# 许可:   本仓库 MIT。无第三方代码引入。覆盖: 全文件
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。覆盖: 全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 

@@ -26,7 +26,7 @@
 #           ions.py` 的 `RELATION_TYPES`  —— 官方 `swConstraintType_e` 逐项照录（★ 本模
 #           块只**产出名字**，  派发由那个模块做 —— ★ 单一职责）。③ `specs/315-eval-corp
 #           us/sketch-definition-protocol.md`（★ 本仓协议）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 等级 `verified`：★ 纯计算，无 COM；★ 自带**跨形状回归**
 #   （`tests/test_sketch_relation_generator.py` 覆盖 L/U/H/X/T/矩形/带弧槽口）。

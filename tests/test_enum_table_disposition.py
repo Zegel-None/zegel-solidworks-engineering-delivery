@@ -21,7 +21,7 @@ r"""★ 判据：枚举表盲区必须**表态**，且表态必须**可核**（s
 # 定位:   spec 224 FR-002/003/004/005 的判据；被测对象是 `scripts/check_enum_values_vs_reflection.py`。
 # 官方依据: `_raw/enum_values_sldworks.txt` · `_raw/reflect/enum_cosworks.txt`（出厂反射转储）
 #           · `C:\swapi\types\<Iface>\<Member>.md`（官方成员页）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

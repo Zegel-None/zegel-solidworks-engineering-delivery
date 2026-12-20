@@ -30,7 +30,7 @@
 # · ★ **Slacker-LLC** `README.md:227` 逐字：★「★ **`ISketchRelationManager.AddRelation`
 # and verifies
 #     via the relation count**」✓ ⇒ ★ **正解入口 + 判据** ✓
-# 许可:   本仓库 MIT。★ 引用的四家均为 MIT（★ 仅作对照，未抄代码 ✓）。
+# 许可:   本仓库 MITNC-1.0。★ 引用的四家均为 MIT（★ 仅作对照，未抄代码 ✓）。
 # 覆盖:   全文件
 # ★★ 判据：★★ 每条关系 ⇒ **`GetRelationsCount` 真的 +1** ✓（★ 不看返回码 ✗ —— 本仓事实 8
 #  ✓）

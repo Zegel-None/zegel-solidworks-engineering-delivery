@@ -137,7 +137,7 @@
 # ': 0`
 # · `'InsertEndCapFeature3': 10` · `'InsertGussetFeature3': 20` · `'InsertMidSurface': 4
 # ` ✓✓✓✓✓
-#   许可:   本仓库 MIT。★ **无第三方代码引入**（只照官方签名与官方示例写）。
+#   许可:   本仓库 MITNC-1.0。★ **无第三方代码引入**（只照官方签名与官方示例写）。
 #   覆盖:   全文件
 # ⚠ 本文件为**静态签名比对后新写**，**未在本机实测**（铁律 2：真机由 Lead 独家执行）。
 # ─────────────────────────────────────────────────────────────────────
@@ -1060,7 +1060,7 @@ def create_midsurface(
     # 「all the reference surfaces are **sewn** into a single reference surface if `knit
     # Flag` is true」
     #   ★ `placement` 官方**既没说单位也没说量纲** ⇒ ★ 原样透传（铁律 5）。
-    # 许可:   本仓库 MIT。★ 无第三方代码引入。
+    # 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
     # 覆盖:   全文件
     # ─────────────────────────────────────────────────────────────────
     if model is None:

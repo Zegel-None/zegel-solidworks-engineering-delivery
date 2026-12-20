@@ -27,7 +27,7 @@
 #   `C:\swapi\types\IFeatureManager\CreateDefinition.md`（swFmSweep = 17）·
 # `C:\swapi\types\ISweepFeatureData\`（54 成员）· ★ 反射 `sw_api_sldworks.py`（swFmSweep
 #  = 17 / swFmSweepCut = 18）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

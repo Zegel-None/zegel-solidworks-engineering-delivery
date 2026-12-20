@@ -10,7 +10,7 @@
 # 建得成。
 #   官方依据: `scripts/sw_sweep.py` 的 docstring（mark：轮廓 1 · 路径 4）·
 #     `c:\\swapi\\types\\IFeatureManager\\CreateDefinition.md`（`swFmSweep`）
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

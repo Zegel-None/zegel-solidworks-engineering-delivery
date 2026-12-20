@@ -10,7 +10,7 @@
 #       ★ **`< 0` = Failed** · ★ **`= 0` = Succeeded** · ★ **`> 0` = Succeeded（但有情况）** ✓
 #     · ★★ `IView/GetSection.md` ⇒ ★ 从视图拿 `IDrSection`（★ 链路 `IView` → `GetSection()` →
 #       `IDrSection` → `SetLabel2`）✓
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

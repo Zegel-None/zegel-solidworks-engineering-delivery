@@ -35,7 +35,7 @@ r"""@brief **D3 对照实验**：`IMassProperty2.Mass` 的物理单位 —— �
 #            Remarks）·
 #          `IMassProperty2\Mass.md` / `Volume.md` / `CenterOfMass.md`（★ 都在，但**都没写单位**）·
 #          `IPartDoc\SetMaterialPropertyName2`（★ 赋材料）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 真机脚本：跑之前确认只有一个 SolidWorks 实例（已知事实 24）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

@@ -13,7 +13,7 @@
 # 图）✓
 # 官方依据: `ISketchManager.ActiveSketch` / `IModelDoc2.GetActiveSketch2`（★ 见 `sw_fing
 #           erprint` 的 OFFICIAL）✓
-# 许可:   本仓库 MIT。无第三方代码引入。覆盖: 全文件
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。覆盖: 全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 

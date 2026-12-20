@@ -31,7 +31,7 @@
 # 定位:   24h 计划 段 4 续（Spec Kit `151`）—— 声明式建孔 5 个。
 # 官方依据: `IModelDoc2.HoleWizard5` 族（★ 见 `scripts/sw_hole_features.py` 的来源块）·
 #          `ISelectionMgr.GetSelectionPoint2(Index, Mark)`（★ 读点，Index 从 1 起）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 本批**不保存文档**（红线）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

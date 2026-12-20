@@ -11,7 +11,7 @@
 #      `configure_tapered_tap` 吃 `IStraightTapElementData` / `ITaperedTapElementData`，
 #      ★ 而本仓**没有任何路径能从孔特征拿到那个元素** ⇒ ★ MCP 层给不出 ⇒ **不该有工具指向它们**。
 # 官方依据: `IFeatureManager.HoleWizard5`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

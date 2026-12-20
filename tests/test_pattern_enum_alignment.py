@@ -20,7 +20,7 @@ r"""★ 判据：sw_pattern 的两张枚举表必须与官方枚举**逐项相�
 #           C:\swapi\enums\swPatternEndCondition_e.md（2 项）
 #           C:\swapi\types\IModelDoc2\SketchAddConstraints.md（Remarks 77 行 / 45 名）
 #           出厂反射 D:\AI\SW\_raw\enum_values_sldworks.txt
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 本文件为静态照录，未在本机实测（见 AGENTS.md 铁律 2）
 # ─────────────────────────────────────────────────────────────────────

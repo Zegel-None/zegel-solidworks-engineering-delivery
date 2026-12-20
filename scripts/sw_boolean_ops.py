@@ -45,7 +45,7 @@
 #     excludeArray = bodyExcludeArray
 #     Set swFeature = swFeatureMgr.PostIntersect(excludeArray, True, False)
 #     ```
-# 许可:   本仓库 MIT。无第三方代码引入（★ 全部按官方签名与官方示例自建）。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入（★ 全部按官方签名与官方示例自建）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 # ★★ **数组实参必须包 `VARIANT`**（★ 本仓的既有教训，不是猜的）：

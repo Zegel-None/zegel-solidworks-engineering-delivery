@@ -77,7 +77,7 @@ python tools/sw_dialog_watchdog.py --apply --json D:\AI\SW\output\dialog-watch.j
 # 定位:   24h 计划的**地基工具** —— 让"无人值守挂起"这一类事故**可自动收敛**。
 # 官方依据: 不适用（纯 Win32 窗口枚举）；★ 判据来自本项目实测：
 #          known-facts 174（模态框挂住 COM）· 175（`WM_CLOSE` 扫荡把关掉 SolidWorks）
-# 许可:   本仓库 MIT。纯 ctypes，无第三方依赖。
+# 许可:   本仓库 MITNC-1.0。纯 ctypes，无第三方依赖。
 # ⚠ 本工具**会点按钮** ⇒ 默认 dry-run；真点要显式 `--apply`。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

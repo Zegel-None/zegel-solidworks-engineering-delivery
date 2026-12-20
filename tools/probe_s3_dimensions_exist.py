@@ -60,7 +60,7 @@ from scripts.sw_sketch import active_sketch as _active_sketch  # noqa: E402
 #           `IDisplayDimension.GetDimension` / `IDimension.FullName` / `.Value` / `.SystemValue`
 #           （均为既有用法；本探针不新引成员名，沿用 `sw_document_data.update_dimension_mm`
 #             所用的 `model.Parameter(name)` 路线做交叉印证）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

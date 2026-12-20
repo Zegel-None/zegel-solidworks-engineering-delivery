@@ -10,7 +10,7 @@
 # `C:\swapi\enums\swFeatureFillSurfaceOptions_e.md`（★ `swOptimizeSurface = 1`，Bitmask
 # ）·
 #   官方示例 `Insert_Fill-surface_Feature_Example_CSharp.htm`。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

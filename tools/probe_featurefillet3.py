@@ -16,7 +16,7 @@
 #       object Radii, object Dist2Arr, object RhoArr, object SetBackDistances,
 #       object PointRadiusArray, object PointDist2Array, object PointRhoArray)` ✓
 #   ★★★★ **判据（★ 可核、★ 与 `FeatureCutThicken` 那次同法）**：★ 特征树**增量** ✓
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

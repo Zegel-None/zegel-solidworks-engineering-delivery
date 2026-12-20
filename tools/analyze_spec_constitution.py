@@ -16,7 +16,7 @@
 #
 #   ★ 用法：`python tools/analyze_spec_constitution.py specs/202-user-coverage-gaps`
 #     ★ 退出码：有 `FAIL` 即 1；只有 `WARN` 即 0。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

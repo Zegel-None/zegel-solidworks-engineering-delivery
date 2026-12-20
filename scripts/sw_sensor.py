@@ -33,7 +33,7 @@
 #   `ISensor/GetSensorFeatureData.md`（0 参）· `ISensor/SensorType.md`（属性 get/set）·
 # `ISensor/SensorAlertState.md`（**只读**）· ★ 反射 `scripts/sw_api_sldworks.py`（`GetSe
 # nsorValue: 0`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

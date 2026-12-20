@@ -13,7 +13,7 @@
 #           \\types\\IFeatureManager\\CreateDefinition.md`（`CONST → 接口` 映射表）③ `_r
 #           aw/**/enum_values_sldworks.txt`（模块常量 → `swFm*` 名反查）★ 读取器**全部 i
 #           mport** `check_interface_member_ownership`，不重写。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────
 #

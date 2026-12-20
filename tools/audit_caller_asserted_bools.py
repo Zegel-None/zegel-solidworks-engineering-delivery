@@ -37,7 +37,7 @@ python -B tools/audit_caller_asserted_bools.py --json
 #          ★ 第 38 轮在 E2 的 downstream_linked 上修过一次；本工具给全景。
 #          ★ 只报不判：有些布尔本来就只能由调用方给（如 opened_existing）。
 # 官方依据: 不适用（纯本地 AST 静态扫描，不调 SolidWorks API、不联网）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

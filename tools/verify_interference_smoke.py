@@ -19,7 +19,7 @@ r"""@brief 真机冒烟：`sw_assembly.get_interference_detection` —— ★★
 # 定位:   给 Spec Kit `078` 取「干涉检查真能拿到数据」的证据。
 # 官方依据: `IInterferenceDetectionMgr`（`C:\swapi\types\IInterferenceDetectionMgr\`）·
 #          反射 `get_InterferenceDetectionManager()`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

@@ -29,7 +29,7 @@ python -B tools/sw_scene_report.py --prefix v2           # 截图命名前缀
 #          以后向业主描述三维场景，先跑它再照着说，不再手推坐标。
 # 官方依据: IComponent2::GetBox · IComponent2::SetMaterialPropertyValues2 ·
 #          IModelDoc2::ShowNamedView2 · swStandardViews_e
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

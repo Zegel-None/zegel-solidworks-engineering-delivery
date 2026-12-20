@@ -26,7 +26,7 @@ r"""@brief 探针：**载荷的「活动状态」**（`ICWLoadsAndRestraints.Sta
 # 定位:   给"载荷活动状态"定取值与开关语义；产物 `output/load-state.json`。
 # 官方依据: `ICWLoadsAndRestraints.get_State()` / `SuppressUnSuppress()`
 #          （`D:\AI\SW\_raw\reflect\iface_cosmosworks.txt`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 真机脚本：跑之前确认只有一个 SolidWorks 实例（已知事实 24）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

@@ -35,7 +35,7 @@
   · `C:\\swapi\\types\\IModelDocExtension\\InsertDeleteFace.md`（`bool (Option)`）
   · `C:\\swapi\\enums\\swFaceDeleteOption_e.md`（★ 0..3 的取值表）
   · `C:\\swapi\\types\\IModelDoc2\\InsertFeatureReplaceFace.md`（`void ()` + mark 1/2）
-许可:   本仓库 MIT。无第三方代码引入。
+许可:   本仓库 MITNC-1.0。无第三方代码引入。
 覆盖:   全文件
 """
 
@@ -44,7 +44,7 @@
 # 文件:   mcp-server/tool_specs_batch68.py
 # 定位:   B6-a 曲面编辑的声明式工具（5 条）。
 # 官方依据: = 各条 ToolSpec 所包装函数的来源（见同文件内 `module=` / `function=`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

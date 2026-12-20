@@ -16,7 +16,7 @@
 #           的核心判据是   **正例必须能过**，★ 不是「把所有环都拒掉」③ `scripts/engineer
 #           ing/part_loop.py` 的 `DofPlan.is_acceptable()`④ `scripts/engineering/rule_ve
 #           rdicts.py` 的 `INDETERMINATE` / `BLOCKED_VERIFICATION`
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 等级 `stitched`：★ 尚未真机验证（★ 本模块是**纯数学**，无真机依赖）。
 # ─────────────────────────────────────────────────────────────────────────────

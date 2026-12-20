@@ -75,7 +75,7 @@
 
 ## 7. 许可与红线
 
-- 主仓 **AGPL-3.0**（`LICENSE:1-2`）⇒ **只读思想**，红线最重：AGPL 的网络分发条款会传染，**一行代码都不能进本仓**（本仓以 MIT 分发）。源文件头还逐个写「All Rights Reserved」（如 `plankassembly/models.py:1`），与 AGPL 并存，按最严的读。
+- 主仓 **AGPL-3.0**（`LICENSE:1-2`）⇒ **只读思想**，红线最重：AGPL 的网络分发条款会传染，**一行代码都不能进本仓**（本仓以 MITNC-1.0 分发）。源文件头还逐个写「All Rights Reserved」（如 `plankassembly/models.py:1`），与 AGPL 并存，按最严的读。
 - `third_party/boxes.py`、`third_party/matcher.py` 是 detectron2（Apache-2.0）的改作（`third_party/boxes.py:1-4`、`third_party/matcher.py:1-3`），`README.md:160` 声明它们走 Apache-2.0 ⇒ 若要用这两个文件，**去 detectron2 上游取**，不要从本仓取（本仓的副本已被 AGPL 仓库整体笼罩）。
 - 数据集与权重另有条款：数据托管在 HF（`README.md:78`）、权重在 HF 与 CDN（`README.md:150-156`），仓库 LICENSE 不覆盖它们。
 - 可写进文档的只有机制描述与我方自己的实现；**不得**复制它的渲染脚本、数据增强、模型代码。

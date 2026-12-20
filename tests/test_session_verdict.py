@@ -9,7 +9,7 @@
 #   ★★ 裁决**必须报 `path_used`**；★ 两条都探不通时 **`ok=False` 且说清是「探不通」**，
 #   不是「会话干净」（★ 这两种的含义完全不同）✓
 # 官方依据: `IModelDoc2.GetSaveFlag`（「dirty and needs to be saved」）· `ISldWorks.GetDocuments`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

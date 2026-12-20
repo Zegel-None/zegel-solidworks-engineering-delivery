@@ -32,7 +32,7 @@ r"""@brief 真机证据：**读质量属性 1 个工具**（砌墙 W5 / Spec Kit
 # 官方依据: `IModelDocExtension.CreateMassProperty` · `IMassProperty2` 的 Mass/Volume/Su
 #           rfaceArea/
 #          CenterOfMass/Density
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 真机脚本：跑之前确认只有一个 SolidWorks 实例（已知事实 24）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

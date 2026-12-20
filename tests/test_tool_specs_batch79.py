@@ -4,7 +4,7 @@
 # 文件:   `mcp-server/tool_specs_batch79.py`（★ 被测）· `scripts/sw_assembly_doc.py` 的爆炸视图段 ·
 #         `scripts/sw_macro.py`（新建）· `scripts/sw_macro_guard.py`（既有）
 # 定位:   ★ 规格 202 的 **FR-008**（爆炸视图 + 宏/VBA 执行 MUST 可用）· 规格 204 的 SC-002/SC-004
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

@@ -11,7 +11,7 @@
 #           eering/compiler.py` 的 `METHOD_LIBRARY`（4 方法）③ `scripts/engineering/desi
 #           gn_ir.py` 的 `DesignIR`（G1）④ `scripts/engineering/registry.py` 的名字解析
 #           与参数绑定（阶段 1）⑤ `scripts/engineering/expand.py` 的子方法展开（阶段 2）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 等级 `stitched`：★ 尚未真机验证（真机验收入口 `tools/run_stage4_corpus.py`）。
 # ─────────────────────────────────────────────────────────────────────────────

@@ -19,7 +19,7 @@ r"""@brief 门禁：`docs/harvest-digest.md` 必须与 `tools/gen_harvest_digest
 # 定位:   给 `tools/gen_harvest_digest.py` 的产物加新鲜度判据。
 #         与 `check_union_conventions.py` 的 R8 段同源手法（生成物 + 新鲜度）。
 # 官方依据: 不适用（本项目内部工具，不调 SolidWorks API）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────
 """

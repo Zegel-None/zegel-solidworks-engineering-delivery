@@ -18,7 +18,7 @@ r"""@brief 探针：`get_sketch_slots` / `get_sketch_points` 的形状（轮 142
 # 文件:   tools/probe_slot_and_point_shapes.py
 # 定位:   给 Spec Kit `061` 取证：`get_sketch_slots` / `get_sketch_points` 的返回形状。
 # 官方依据: 出厂反射 `iface_*.txt` 的 `ISketch` 段；⚠ 官方文档**未写**返回结构
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

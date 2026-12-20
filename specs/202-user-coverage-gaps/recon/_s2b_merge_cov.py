@@ -7,7 +7,7 @@
 #          的 CHECKLIST / _hit 口径，算三路候选的建议工具名对覆盖率表的净影响。
 # 依据:   mcp-server/tool_specs_batch*.py（AST）+ server.py（AST）+ register_capabilities.BATCH_MODULES
 #         + D:\SW-coverage-tool\gen_user_feature_coverage.py 的 CHECKLIST/_hit/FALSE_POS
-# 许可:   本仓库 MIT。
+# 许可:   本仓库 MITNC-1.0。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

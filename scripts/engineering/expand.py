@@ -10,7 +10,7 @@
 #           **子方法展开**」把它变成具体工具序列。
 # 官方依据: 不适用（本仓自研编排层）。方法真源：`scripts/engineering/compiler.METHOD_LIB
 #           RARY`名字真源：`scripts/engineering/registry.resolve_step_name`
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 等级 `stitched`：★ 尚未真机验证（真机验收见 `tools/run_stage2_plate.py`）。
 # ─────────────────────────────────────────────────────────────────────────────

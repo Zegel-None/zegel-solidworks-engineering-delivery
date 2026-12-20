@@ -12,7 +12,7 @@
 #   `void InsertExtendSurface(bool ExtendLinear, int EndCondition, double Distance)`；
 #   「Extends a surface along the **selected** faces or edges」；
 #   `EndCondition`：**0 = 按距离** · **1 = 到选定点**。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

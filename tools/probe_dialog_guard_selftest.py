@@ -56,7 +56,7 @@ from scripts.sw_connect import get_com_member  # noqa: E402
 # 官方依据: C:\swapi\types\ISldWorks\SendMsgToUser2.md（3 参）·
 #          enums\swMessageBoxIcon_e.md（swMbInformation=2）·
 #          enums\swMessageBoxBtn_e.md（swMbOk=2）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

@@ -30,7 +30,7 @@ r"""@brief 探针：`ISketchManager.CreateSpline` 的**实参形态**（官方�
 # 官方依据: `C:/swapi/types/ISketchManager/CreateSpline.md`（Remarks：**扁平的 X,Y,Z 序
 #           列**）·
 #          `CreateSpline2.md`（同 Remarks + `SimulateNaturalEnds`）· 出厂反射
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

@@ -67,7 +67,7 @@ from scripts.sw_sketch_dimensions import count_sketch_dimensions  # noqa: E402
 #           `C:\swapi\enums\swConstrainedStatus_e.md`（7 个成员）
 #           ★ 三源互证：反射 `Int32 GetConstrainedStatus()` 一致
 #             （`_raw/reflect/iface_sldworks.txt`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

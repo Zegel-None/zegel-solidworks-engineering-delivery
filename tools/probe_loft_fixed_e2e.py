@@ -8,7 +8,7 @@
 #   ★ 本探针**按工具层契约**调（`param_alias` → 注入 → `pre_call` → 目标函数）。
 #   官方依据: `scripts/sw_loft.py` 的 docstring（轮廓 mark=1 · 顺序即语义）·
 #     `c:\\swapi\\types\\IFeatureManager\\InsertProtrusionBlend2.md`（18 参）
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

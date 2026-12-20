@@ -72,7 +72,7 @@ sys.path.insert(0, str(R / "tools"))
 # 官方依据: C:\swapi\types\IModelDocExtension\AddDimension.md（4 参 + 两条 Remarks）·
 #          enums\swSmartDimensionDirection_e.md（Right=0/Up=1/Left=2/Down=3）·
 #          examples\Create_Angular_Dimension_Example_CSharp.md（实际调用形态）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

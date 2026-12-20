@@ -558,7 +558,7 @@ def validate_motion_studies(asm_model, **requirements):
 # • 有马达 + 挑对算例 + `ActivateMotionStudy` + 保存装配体 + 先 `Play` ⇒ **仍 `False`**
 # （边界未定位）。
 #     ⇒ 本组以「**文件存在且大小 > 0**」为唯一判据。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 #         ⚑ 本组是「下列 3 个薄封装逐一对应同一份 `swmotionstudy` 反射来源」的成组声明
 #           ⇒ 用 `GROUP_MARK`（`覆盖: 后续同级定义`）覆盖到文件末尾，
@@ -669,7 +669,7 @@ _AVI_PARAMETER_MEMBERS = frozenset(
 # 文件:   scripts/sw_motion.py —— 本段
 # 定位:   段 5 续：把 `validate_motion_studies` 的 `**requirements` 变成**显式形参**。
 # 官方依据: `IMotionStudyManager`（★ 见 `scripts/sw_motion.py` 的既有来源块）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖: 后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 

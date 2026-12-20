@@ -6,7 +6,7 @@
 #         specs/274-double-out-param-form/acceptance.md（★ 274 的结论：★ 「`out_double` 只有类推、**无 `Double&` 真机正例**」）
 # 定位:   ★ 273 说「12 条里 **6 个 `Double&`**」· ★ 274 说「**没有** `Double&` 的真机正例」⇒ ★★ 本轮**把它找出来**。
 # 官方依据: `CosmosWorksLib~CWMesh~GetDefaultElementSizeAndTolerance.html`（★ `ByRef DElementSize As Double`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   只读（★ 回源码核；★ 本文件不连 COM）
 # ────────────────────────────────────────────────────────────────────
 from __future__ import annotations

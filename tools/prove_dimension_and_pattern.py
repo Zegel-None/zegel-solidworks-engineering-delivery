@@ -10,7 +10,7 @@
 #   `FeatureLinearPattern3` 的 `Spacing1` 是**米**、`Num1` **含原件**。
 # 官方依据: `C:\swapi\types\IModelDoc2\AddDimension2.md` ·
 #   `C:\swapi\types\IFeatureManager\FeatureLinearPattern3.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

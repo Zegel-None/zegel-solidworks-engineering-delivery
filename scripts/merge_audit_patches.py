@@ -7,7 +7,7 @@
 #         由本脚本统一合并进 `docs/state/file-audit.jsonl`。★ 这样多个审阅者并行时
 #         **不会互相覆盖**台账；且合并前统一校验，坏补丁进不了台账。
 # 官方依据: docs/state/INDEX.md 记录纪律（口径要说出来 / 不凭记忆报数）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   docs/state/file-audit.jsonl 的 verdict/evidence/round/checked_by 四列
 # ⚠ 只接受 `reviewed` / `derived-verified` 两种裁决；其它一律拒收（出册由生成器决定）。
 # -----------------------------------------------------------------------------

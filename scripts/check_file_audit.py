@@ -9,7 +9,7 @@
 #           者，一律红。★ 自带负例自证（selftest）：凭空造一条 pending，必须被抓出来。
 # 官方依据: `docs/known-facts.md` 事实 62（负例测试是门禁有效的唯一证明）；
 #           AGENTS.md §铁律 3（archive/ 与 output/ 不参与扫描）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   `docs/state/file-audit.jsonl`（由 `scripts/gen_file_audit.py` 产出）
 # -----------------------------------------------------------------------------
 from __future__ import annotations

@@ -9,7 +9,7 @@
 #            · `scripts/sw_mass_property.py` 的来源块（mass_property_object / crosscheck）
 #            · `scripts/sw_feature_readback.py` 的来源块（rib_params）
 #            · `scripts/sw_drawing_view.py` 的来源块（list_drawing_views_report）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 规模:   **4 个工具** ⇒ 工具数 463 → **467**
 # ★★★ 等级如实：★ 本条**只增加暴露面**，★ **不动台账任何 `level`** ✓
 #   （★ 挂柜台定则：暴露成功 / 可运行 / 返回语义已验证是**三件事**；

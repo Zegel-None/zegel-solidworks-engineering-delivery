@@ -24,7 +24,7 @@
 # 官方签名依据: 复用 sw_topology 内部已核过的官方签名（ICWStudyManager.CreateNewStudy3 /
 #         ICWTopologyStudyManager.CreateGoal / GetMassConstraint 等），
 #         本文件不引入任何新的 COM 调用。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 本文件**不是**可直接 import 的模块（缺 `mcp` / `BaseInput` 等宿主符号），
 #   它是**供复制**的草稿 ⇒ 不做语法外的自测。
 # 覆盖:   全文件

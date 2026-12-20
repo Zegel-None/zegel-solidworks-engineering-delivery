@@ -8,7 +8,7 @@
 # ★ 手续与探针一致：造结构构件（焊件）⇒ 选面 ⇒ 每步后回读 `GetSelectedObjectCount2(mark)
 # `。
 #   官方依据: `IFeatureManager.InsertEndCapFeature3`（「select one or more end faces」）
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

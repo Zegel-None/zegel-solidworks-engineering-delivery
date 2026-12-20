@@ -14,7 +14,7 @@
 #   ⚠ 只挑**安全可逆**的（★ 不碰 Costing / Simulation / 几何）：
 #     `CommandInProgress` · `EnableSelection` · `SelectionColor` · `EnableContourSelection`
 # 官方依据: 各成员在 `C:\\swapi\\types\\` 的签名（★ 属性 vs 方法）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

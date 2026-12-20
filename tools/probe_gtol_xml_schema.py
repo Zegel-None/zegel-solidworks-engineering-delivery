@@ -23,7 +23,7 @@ r"""@brief 探针：拿官方 `ISldWorks.GetGtolFrameXMLSchema()`，看它要求
 # 定位:   给 Spec Kit `091` 判定 XML 路径有没有可行起点。
 # 官方依据: `C:/swapi/types/IGtolFrame/SetSymbolXml.md` 的 See Also：
 #          `ISldWorks::GetGtolFrameXMLSchema Method ()`；出厂反射
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

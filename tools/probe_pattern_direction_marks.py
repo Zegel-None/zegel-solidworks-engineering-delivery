@@ -16,7 +16,7 @@
 #   ★ 与 `AddDimension2` 的「**必须先选中实体**」**同族前置**（★ 那一条本轮刚学到）。
 # 官方依据: `IFeatureManager.FeatureLinearPattern3` 的 Remarks（mark 表，见上）·
 #   `IModelDocExtension.SelectByID2`（**9 参**，第 7 个是 `Mark`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

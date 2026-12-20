@@ -9,7 +9,7 @@
 #           不产判断；判断由 `scripts/check_file_audit.py` 按枚举强制。
 # 官方依据: docs/state/INDEX.md 的记录纪律（不凭记忆报数 / 口径要说出来）；
 #           AGENTS.md §铁律 3（archive/ 与 output/ 是归档与产物，不被门禁扫描）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   `git ls-files` 全部入库文件；产物 docs/state/file-audit.jsonl
 # ⚠ 幂等：文件内容 sha 未变时，保留既有 verdict/evidence/round，不覆盖人工裁决。
 # -----------------------------------------------------------------------------

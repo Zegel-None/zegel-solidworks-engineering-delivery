@@ -18,7 +18,7 @@
 # 仓库:   本项目自身（真机验证）。
 # 文件:   tools/probe_getsystemvalue_successor.py
 # 定位:   ★ 阶段 2：`scripts/sw_document_data.py::_dimension_value_mm` 的两条废弃调用。
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

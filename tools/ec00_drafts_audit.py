@@ -35,7 +35,7 @@ CHECKS = {
         r"(?:D:\\AI\\SW|C:\\swapi|C:\\swprojects|\.specify/|scripts/|mcp-server/|tools/|tests/|specs/)",
         "★ 指认了**真实路径**（本仓或官方源）",
     ),
-    #: ② 许可：★ 必须**明写** license（★ 本仓 MIT 或外部来源的许可）
+    #: ② 许可：★ 必须**明写** license（★ 本仓 MITNC-1.0 或外部来源的许可）
     "license": (
         r"(?:MIT|Apache-2\.0|AGPL|GPL|本仓.{0,4}MIT|license|许可)",
         "★ 明写了 license / 许可",

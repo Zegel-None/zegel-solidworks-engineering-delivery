@@ -64,7 +64,7 @@ from scripts.sw_feature_readback import feature_info, feature_names, whats_wrong
 # 官方依据: IModelDocExtension.SaveAs3 / ISldWorks.LoadFile4（经 sw_export.export_step_report
 #           与 sw_connect.open_document）· IFeature.GetTypeName2（导入体类型名**实测**）
 #           IModelDocExtension.GetWhatsWrongCount（经 sw_feature_readback.whats_wrong）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

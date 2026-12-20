@@ -111,7 +111,7 @@ from scripts.sw_sketch_dimensions import count_sketch_dimensions  # noqa: E402
 #          IBody2.GetBodyBox()（几何）· IModelDocExtension.GetWhatsWrongCount ·
 #          IFeature.GetTypeName2（类型，经 e3_feature_types 的实测词表分类）·
 #          IDimension.SetSystemValue3（经 update_dimension_mm，单位米）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

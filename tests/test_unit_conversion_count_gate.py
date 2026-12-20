@@ -13,7 +13,7 @@
 # 官方依据: ① 本仓事实 2「入参毫米 · COM 侧米」⇒ 换算**恰好一次**
 #           ② 真机定案 `output/probe-unit-decisive/decisive.json`
 #           ③ 本仓门禁测试先例 `tests/test_env_pitfalls_gate.py`
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # -----------------------------------------------------------------------------
 from __future__ import annotations

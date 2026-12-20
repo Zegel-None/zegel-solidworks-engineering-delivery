@@ -43,7 +43,7 @@ from ctypes import wintypes
 #          起因：2026-10-26 PSR 只记「在修改框按了 Enter」，数值全丢（根因 D）。
 # 官方依据: Win32 `EnumWindows` / `EnumChildWindows` / `GetWindowTextW` /
 #          `SendMessageW(WM_GETTEXT)`；均为 user32 API，无第三方依赖。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

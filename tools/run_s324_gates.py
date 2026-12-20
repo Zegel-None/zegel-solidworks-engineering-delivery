@@ -6,7 +6,7 @@
 # 文件:   tools/run_s324_gates.py
 # 定位:   规格 `specs/324-gate-inventory-and-meta-coverage` 的**验收入口**
 # 官方依据: `output/PROJECT_STATUS_REVIEW_CONTINUATION.md` Q16（L329-347）逐字
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # -----------------------------------------------------------------------------
 from __future__ import annotations

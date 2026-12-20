@@ -23,7 +23,7 @@
 # iewAt4`
 #     · `IDrawingDoc.SetupSheet6` · `IModelDoc2.InsertNote` · `IView.InsertHoleTable3`
 #     · `ISheet.InsertRevisionTable2` · `IView.AutoInsertCenterMarks2`
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

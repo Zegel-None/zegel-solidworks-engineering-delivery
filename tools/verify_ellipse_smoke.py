@@ -21,7 +21,7 @@ r"""@brief 真机冒烟：`sw_part.sketch_ellipse` + **顺带量准 sketch 助�
 #         并**量准 sketch 助手的长度单位**。
 # 官方依据: `C:\swapi\types\ISketchManager\CreateEllipse.md`；`C:\swapi\types\IBody2\Get
 #           BodyBox.md`（已知事实 71：返回**毫米**）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

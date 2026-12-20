@@ -33,7 +33,7 @@
 # 官方依据: `IModelDoc2.EditRebuild3`（bool）· `IModelDoc2.GetWhatsWrong2`（按 by-ref 数
 #           组出参）
 #          · `IModelDoc2.FirstFeature` / `IFeature.GetNextFeature`（遍历特征树按名找）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 只做**读取与重建**，不做保存。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
@@ -320,7 +320,7 @@ def feature_readback(
 #     ★★ `## Parameters`：★ `Forward` = True for forward / false for reverse ·
 #     ★★★ `## Returns`：★ 「**Depth of the extrusion**」——
 #       ★★ **⚠ 官方**没写单位**** ⇒ ★ 铁律 5：★ **不许替它假定** ✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 def extrude_depth(model, feature_name: str = "", *, forward: bool = True) -> dict:
@@ -424,7 +424,7 @@ def extrude_depth(model, feature_name: str = "", *, forward: bool = True) -> dic
 #     · ★★ `GetFace` ⇒ **已废弃** ⇒ ★ **不用**（★ T1 那批刚处理过）✓
 #     · ★ `GetDirectionReference(out Ref1, out Type1, …)` ⇒ ★ **带 out 参数** ⇒
 #       ★★ **pywin32 有风险**（★ 事实 47 那一族）⇒ **本函数不碰它** ✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 def extrude_params(model, feature_name: str = "") -> dict:
@@ -529,7 +529,7 @@ def extrude_params(model, feature_name: str = "") -> dict:
 #       ★ 同一个仓里已经有**三种**口径**：★ **随文档 · 写死弧度 · 写死米**
 #       ★★ ⇒ **每读一个量都要单独查它那一页的 `## Returns`** ✓
 #       （★ 铁律 5：★ 查不到就写「查不到」、**不许按族推断**）✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 def pattern_params(model, feature_name: str = "") -> dict:
@@ -637,7 +637,7 @@ def pattern_params(model, feature_name: str = "") -> dict:
 # `/`3B` ·
 #     ★ `GetSketchPointCount()` ⇒ 「Number of center-hole sketch points」·
 #     ★★ `FastenerType` ⇒ **已废弃** ⇒ **不读** ✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 def hole_params(model, feature_name: str = "") -> dict:
@@ -772,7 +772,7 @@ def hole_params(model, feature_name: str = "") -> dict:
 #   ★★★★ **⚠ 废弃的那 24 个（★ 新判据）⇒ 一个都不碰**：
 #     ★ `GetBody` / `GetErrorCode` / `GetSpecificFeature` / `IsSuppressed` / `Select` /
 #     ★★ `SetBody` / `SetSuppression` / `MoveFreezeBarTo` … ✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 def feature_info(model, feature_name: str = "") -> dict:
@@ -882,7 +882,7 @@ def feature_info(model, feature_name: str = "") -> dict:
 # ck.py`）✓
 #   ★★★★ **⚠ 前置**：★ 本仓 `fillet(model, selection, radius_mm)` 需要**先选中一条边**
 #     （★ 而边没有名字 ⇒ ★ 按 `index:<n>` 选 · ★ 见已知事实 32）✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 def fillet_params(model, feature_name: str = "") -> dict:
@@ -971,7 +971,7 @@ def fillet_params(model, feature_name: str = "") -> dict:
 #     **不涉及单位口径** —— ★ **那本身是一条读数** ✓
 #     （★ 对照本会话已见的六层：★ 随文档 · ★ radians · ★ meters · ★ 官方没写 ·
 #       ★ 接口内部分裂 · ★ 随文档）✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 def csys_params(model, feature_name: str = "") -> dict:
@@ -1076,7 +1076,7 @@ def csys_params(model, feature_name: str = "") -> dict:
 #   ★★★★ **⚠ `D1OffsetDistance` ⇒ **真废弃****（★ 新判据也认）⇒ **本函数不读** ✓
 #   ★★★★★ **⚠ 本仓入口**（★ **按功能词搜出来的**）：★
 #     `sw_sheet_metal.create_base_flange(model, sketch_ref, spec: BaseFlangeSpec)` ✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 def base_flange_params(model, feature_name: str = "") -> dict:

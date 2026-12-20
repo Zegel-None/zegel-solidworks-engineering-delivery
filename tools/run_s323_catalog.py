@@ -8,7 +8,7 @@
 # 官方依据: ① `output/PROJECT_STATUS_REVIEW_CONTINUATION.md` Q4（L36-57）· Q6（L96-112）
 #           ② `metadata/domains.yaml` · `facets.yaml` · `thresholds.json`③ `scripts/engi
 #           neering/catalog.py`
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # -----------------------------------------------------------------------------
 from __future__ import annotations

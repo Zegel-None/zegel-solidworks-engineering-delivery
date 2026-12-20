@@ -14,7 +14,7 @@
 #   `sw_chamfer_geometry` 是**纯数学**（倒角切掉的体积）；`sw_surface.runtime_available`
 #   读的是本仓自己的 `IMODELER_RUNTIME_*` 实测表 ⇒ ★ 真源 = **本仓源码**，如实写进 doc，
 #   ★ **不编官方签名**（铁律 5）✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 规模:   **11 个工具** ⇒ 工具数 422 → **433**
 # ★★ 本批**不做**的（FR-002/D-5）：
 #     · `sw_capture.capture(...)` —— 返回 **PIL `Image`** ⇒ ★ 过不了 MCP 的 JSON 边界

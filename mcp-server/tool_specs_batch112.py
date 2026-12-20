@@ -15,7 +15,7 @@
 #   · 签名 16 参**逐字**（★ Type1·Size1·Length1·PenetrationType1·PenetrationValue1·Pitch·
 # Type2·Size2·Length2·PenetrationType2·PenetrationValue2·Flag·EdgeNum1·DeSelEdge1·EdgeNu
 # m2·DeSelEdge2 ✓）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 规模:   **1 个工具** ⇒ 工具数 478 → 479
 # ★★★ 等级如实：★★ 尚未真机验证 ⇒ ★ 台账**不提 level**（★ 红线⑥）✓
 # ★★ 参数契约：★ `inject='model'` 与目标函数首参名**一致** ✓（★ 第 22–24 轮门禁读数逼出

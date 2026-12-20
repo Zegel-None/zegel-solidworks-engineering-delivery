@@ -47,7 +47,7 @@
 #   · 仓内 `pre_call` 先例（**形状照抄**）:
 #       `mcp-server/tool_specs_batch23.py::_select_edge`（声明式 `selection` + 回读计数）
 #       `mcp-server/tool_specs_batch74.py::_select_faces_for`（按 mark 选 + 回读 + 不够就抛）
-# 许可:   本仓库 MIT。**无第三方代码引入**（solidpilot-salvage 的 `sdP.Mark = 1` 写法
+# 许可:   本仓库 MITNC-1.0。**无第三方代码引入**（solidpilot-salvage 的 `sdP.Mark = 1` 写法
 #         只在**核对时**看过，未抄文本 —— 本文件用的是上面那条**官方例子**）。
 # 覆盖:   全文件
 # ⚠ **未在本机实测**（真机由 Lead 独家执行）。凡**没有官方依据**的地方逐条写「未证实」。

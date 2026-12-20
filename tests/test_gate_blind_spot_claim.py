@@ -25,7 +25,7 @@ r"""★ 判据：门禁盲区探测器必须认得出 `sws[A-Z]` 名族与「反
 # 定位:   spec 225 FR-001～FR-005 的判据；被测对象是 `scripts/check_enum_values_vs_reflection.py`。
 # 官方依据: `_raw/reflect/enum_cosworks.txt`（出厂反射转储，`sws*` 枚举节）
 #           · `_raw/enum_values_sldworks.txt` · `_raw/chm_cosworks/`（CHM 解包，交叉核对用）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

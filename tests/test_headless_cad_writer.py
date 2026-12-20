@@ -170,7 +170,7 @@ def test_headless_writer_rejects_invalid_neutral_document(tmp_path: Path):
 #         · 「**只读**」—— 输入端不该被写操作反噬。
 # ⚠ 依据 `AGENTS.md §一 A5`（行为要与承诺对齐）与 §一 A4（`verified` 要有运行证据）：
 #   验收要**逐条覆盖承诺**，不是"测过一个未知格式就算"。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────
 def test_headless_writer_refuses_dwg_and_does_not_fake_a_file(tmp_path: Path):

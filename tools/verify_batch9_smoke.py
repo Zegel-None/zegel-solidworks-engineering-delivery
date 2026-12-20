@@ -8,7 +8,7 @@
 #         `insert_core_cavity_solids` ⇒ SolidWorks 弹出**模态框**
 #         「此拔模方向尚未定义。」⇒ 会话卡住（用户截图报错）。
 # 官方依据: 不适用（调的是本仓库自己的包装函数）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 #
 # ⚠⚠ **本文件记下的一条新事实**：
 #   **`ISldWorks.CommandInProgress = True` 不能抑制这个模态框。**

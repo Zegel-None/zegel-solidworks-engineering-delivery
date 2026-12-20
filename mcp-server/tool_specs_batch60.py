@@ -38,7 +38,7 @@
 # 官方签名依据: CHM `ICWLoadsAndRestraintsManager~Add{DistributedMass,Force}.html` ·
 #   本模块既有来源块（`AddDistributedMass` 的官方声明**逐字抄在 L444-445**）·
 #   `swsAnalysisStudyTypeStatic = 0`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

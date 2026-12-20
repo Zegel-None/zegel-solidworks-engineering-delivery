@@ -31,7 +31,7 @@ if not (isinstance(m, ast.Constant) and isinstance(m.value, str)):
 
 - **来源**：本仓 `scripts/audit_byref_args.py`（`BYREF_OK` / `SCALAR_OUT` / `PURE_OUT` 口径）；
   by-ref 语义依据 = `specs/228-assembly-doc-call-shape/` §三（`out_i4()` 真机实测，2026-10-01 · SW 2026 SP4.1）。
-- **license**：本仓库 MIT。无第三方代码引入。
+- **license**：本仓库 MITNC-1.0。无第三方代码引入。
 - **口径纪律**：判据**全部 import，不重写** ——
   `audit_byref_args.{PURE_OUT, SCALAR_OUT, BYREF_OK, counted_positions, byref_variables,
   byref_alias_names, load_full_signatures}`；
@@ -44,33 +44,33 @@ if not (isinstance(m, ast.Constant) and isinstance(m.value, str)):
 - **来源**：spec 230 的真树读数（`output/_probe230_resolved_check.py`）。
 - **理由**：spec 230 的教训 —— **「解析不出」必须显式判出来，不能静默降级成 0**；
   静默降级产出的读数看起来像结论，会把人骗到错的方向。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 
 ### FR-003 只增不减（下界冻结）
 「可核分发口数」与「已核调用点数」**只允许增**；减少 ⇒ `[baseline-shrunk]` `[FAIL]`。
 
 - **来源**：spec 229 立的同族纪律（`BASELINE_ENTRIES` / `BASELINE_INVISIBLE` / `BASELINE_VISIBLE`）。
 - **理由**：减少 = **解析器或取点漏了**，**不是**「问题解决了」。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 
 ### FR-004 零检查判失败
 下界非 0 而「已核调用点 == 0」⇒ `[zero-checked]` `[FAIL]`（事实 46：`检查过 0 个` 不许 PASS）。
 
 - **来源**：本仓既有纪律（`audit_byref_args.py` 的「≥300」同源）。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 
 ### FR-005 缺数据源走 SKIP
 一份反射转储都拿不到 ⇒ `[SKIP]` + `exit 0`（**缺数据源 ≠ 检查失败**）。
 
 - **来源**：`scripts/check_arity_tables_vs_reflection.py`（spec 227）同口径。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 
 ### FR-006 两条只计数、不判罪的桶
 「成员名在转储里查不到」与「实参个数与任何候选签名都对不上」**只计数、不判罪**。
 
 - **来源**：spec 227 的教训 —— **门禁不得自动挑选约定**（两种约定并存时取「残差最小」
   会让**错值被自动解释掉**）。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 
 ## 三、非目标（明确不做）
 

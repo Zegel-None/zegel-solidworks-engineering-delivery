@@ -11,7 +11,7 @@
 #           `changed_after_revision` / `propagation_report`② 本仓 `scripts/config_update
 #           _dimension.py` 与   `solidworks_config_update_dimension`（改具名尺寸的入口）
 #           ③ 本仓**事实 71**（`GetPartBox` 回毫米）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 等级 `stitched`：★ 尚未真机验证（真机验收见 `tools/run_stage2_plate.py --change`）。
 # ─────────────────────────────────────────────────────────────────────────────

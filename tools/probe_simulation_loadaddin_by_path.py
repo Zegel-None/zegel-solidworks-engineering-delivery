@@ -38,7 +38,7 @@ swAddinsDisabled=4 · swLoadConflict=5 · swRegistrationError=6 · **swLicenseEr
 # 定位:   给「仿真加载项取不到」**定因**（许可 vs 未启用 vs 参数形态）。
 # 官方依据: `C:\swapi\types\ISldWorks\LoadAddIn.md`（参数与返回值）+ `C:\swapi\enums\swL
 #           oadAddinError_e.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

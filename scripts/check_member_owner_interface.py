@@ -32,7 +32,7 @@ r"""@brief 检查器：`get_com_member(<owner>, "X")` 里的 `X` **在不在 `ow
 # 文件:   scripts/check_member_owner_interface.py
 # 定位:   补 `check_interface_member_ownership.py` 的盲点（它只管 `CreateDefinition` 那条路径）。
 # 官方依据: 反射里的 `## <Iface>` 分段与行首返回类型；已知事实 36 的家族关系
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

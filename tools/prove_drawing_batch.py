@@ -126,7 +126,7 @@
 #       `Add_Autoballoon_to_Face_Example_VB` · `Insert_Hole_Table_Example_VB` ·
 #       `Create_Drawing_Sheet_Zones_Example_VB` · `Get_Annotations_Array_Example_VB` ·
 #       `Insert_a_Note_Example_VB`
-# 许可:   本仓库 MIT。★ **无第三方代码引入**（不外抄任何项目文本；官方例子只用来核**调用
+# 许可:   本仓库 MITNC-1.0。★ **无第三方代码引入**（不外抄任何项目文本；官方例子只用来核**调用
 # 序**）。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────

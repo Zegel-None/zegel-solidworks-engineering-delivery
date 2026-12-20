@@ -37,7 +37,7 @@ MANIFEST = R / "docs" / "repro-manifest.yaml"
 # 文件:   scripts/check_repro_manifest.py
 # 定位:   读 `docs/repro-manifest.yaml`，核 Python/包/输入哈希/脚本路径/缺口三要素。
 # 官方依据: 不适用（本仓自定口径）；哈希用标准库 hashlib，git 查询用 subprocess
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

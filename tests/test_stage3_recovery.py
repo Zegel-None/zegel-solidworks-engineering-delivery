@@ -14,7 +14,7 @@
 #           ② 本仓 `scripts/engineering/jobs.py` 的既有资产（`FenceToken` /
 #              `VersionBinding` / `JobState.TRANSITIONS` 封闭表）
 #           ③ 本仓**事实 8**（返回值不可信 ⇒ 窗口②必须回读）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # -----------------------------------------------------------------------------
 from __future__ import annotations

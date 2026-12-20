@@ -24,7 +24,7 @@
 #   `C:\swapi\enums\swWrapSketchType_e.md` + 反射（0=Emboss · 1=Engrave · 2=Scribe）·
 #   `C:\swapi\examples\Create_Wrap_Feature_on_Multiple_Faces_Example_VB.md`（★ 调用序）·
 #   ★ 反射 arity `scripts/sw_api_sldworks.py:4481`（`InsertWrapFeature2` = **5**）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

@@ -10,7 +10,7 @@
 #         `boolstatus = Part.Extension.SelectByID2("Sketch1", "SKETCH", 0, 0, 0, False, 0, Nothing, 0)`
 #         ★★ 臂 A（选中）⇒ **建成**、★ 臂 B（不选）⇒ **返回 None**。
 # 官方依据: 见上（★ Example 给的是**调用序** —— ★ 铁律 §十四）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   只读（★ 不连 COM · ★ 用**静态核 + 真机读数**）
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

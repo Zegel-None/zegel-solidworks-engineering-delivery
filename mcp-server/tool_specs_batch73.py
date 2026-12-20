@@ -57,7 +57,7 @@
 # `'InsertBreak3': 6` · `'CreateAuxiliaryViewAt2': 7` · `'InsertSurfaceFinishSymbol3': 1
 # 4`
 #       · `'InsertDatumTag2': 0` · `'AutoBalloon5': 1` · `'CreateAutoBalloonOptions': 0`
-#   许可:   本仓库 MIT。★ **无第三方代码引入**。
+#   许可:   本仓库 MITNC-1.0。★ **无第三方代码引入**。
 #   覆盖:   全文件
 # ⚠ 本批为**静态签名比对后新写**，**未在本机实测**（铁律 2：真机由 Lead 独家执行）。
 # ─────────────────────────────────────────────────────────────────────

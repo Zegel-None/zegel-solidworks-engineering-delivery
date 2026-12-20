@@ -13,7 +13,7 @@
 #       （★ 来自 `tools/probe_spec211_curvedriven.py` ✓）
 #   ★ **B3**：本文件 ✓
 # 官方依据: 见三个模块函数各自的来源块（`swapi` 签名 + `## Remarks` 的 mark 表 / 前置）✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 规模:   **3 个工具** ⇒ 工具数 456 → **459**
 # ★★★ **等级要如实分两档**（★ A7：★ 全文不许把 `stitched` 写成 `verified`）：
 # · ★ **`explode_line_sketch`** ⇒ 真机建成（★ `ActiveSketch` 在 + 特征树增量 ✓）⇒ **`ver

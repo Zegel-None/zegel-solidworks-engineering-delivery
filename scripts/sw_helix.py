@@ -28,7 +28,7 @@
 #        （与 Height 同类，是长度）、`taper_angle_deg` **按度直传**（与 Startangle 同类，是角度）
 #        —— 这是**同类推断，不是查证**，已在 limitations 里声明。
 #
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ⚑ **验证等级：`verified`**（2026-10-01 轮 121 由 `stitched` 升上来）——
 #   依据 **真机冒烟** `python tools/verify_helix_smoke.py`（**13/13**，SW 2026 SP4.1 / 34.4.1）：
@@ -161,7 +161,7 @@ def _newest_feature_name(model):
 # 依据:   ① 出厂类型库反射 `iface_sldworks.txt`（IModelDoc2.InsertHelix，10 参）
 #         ② `C:\swapi\types\IModelDoc2\InsertHelix.md`（参数名与逐条说明）
 #         ③ `C:\swapi\examples\Create_Spiral_Example_VB.md`（官方示例的调用形态）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 等级 `stitched`：**无本机运行证据**，不得标 `verified`。
 # ─────────────────────────────────────────────────────────────────────

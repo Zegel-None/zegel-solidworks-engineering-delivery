@@ -5,7 +5,7 @@
 # 文件:   tests/test_tool_specs_batch5.py
 # 定位:   守 `mcp-server/tool_specs_batch5.py`（轮 90：孤立能力暴露的第一步）。
 # 官方签名依据: 不适用（纯静态核对）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ **本测试的核心价值**：声明里的 `module`/`function`/参数是**手抄**的，手抄会漂移。
 #   故用 `inspect.signature` 对着**真实函数**核 —— 对不上就红。
 # 覆盖:   全文件

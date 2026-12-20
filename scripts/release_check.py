@@ -243,7 +243,7 @@ def _run_unit_conversion_count_gate() -> dict[str, object]:
     官方依据: ① 本仓事实 2「入参毫米 · COM 侧米」⇒ 换算必须**恰好一次**
               ② 真机定案 `output/probe-unit-decisive/decisive.json`
                  （同文档同会话单变量：草图 40×40 ✓ 而 `extrude_boss(20.0)` ⇒ Z=**20000 mm**）
-    许可:   本仓库 MIT。★ 无第三方代码引入。
+    许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
     覆盖:   后续同级定义
     ─────────────────────────────────────────────────────────────────
     """
@@ -291,7 +291,7 @@ def _run_length_units_gate() -> dict[str, object]:
     定位:   新增 `_run_length_units_gate`：跑 check_length_units_guard.py
             并把结果并入 run_release_check 的结果（字段名 `length_units`）。
     官方依据: 本仓单位纪律（事实 2）：★ 入参毫米 · COM 侧米 ⇒ 进 COM 前必须换算 ✓
-    许可:   本仓库 MIT。无第三方代码引入。
+    许可:   本仓库 MITNC-1.0。无第三方代码引入。
     覆盖:   后续同级定义
     ─────────────────────────────────────────────────────────────────
     """
@@ -375,7 +375,7 @@ def _run_union_conventions_gate() -> dict[str, object]:
     #         它第一次跑就抓出判据漏了「授权函数体内按 level 判」这一形状
     #         （即 unattended_allowed() 被改回旧实现的形状）。
     # 官方依据: 无（本检查只读本仓库文件）
-    # 许可:   本仓库 MIT
+    # 许可:   本仓库 MITNC-1.0
     # ⚠ 纯文本判据的单元验证，未在本机实测 SolidWorks（见 AGENTS.md 铁律 2）。
     # 覆盖:   后续同级定义
     # ─────────────────────────────────────────────────────────────────
@@ -439,7 +439,7 @@ def _run_union_conventions_gate() -> dict[str, object]:
 #             ⇒ **D:/E: 盘的 CAD 一直发现不了**（真实功能 bug，事实 59）
 #         **⇒ 与 `_run_interface_ownership_probe`（诊断）的区别：那个**只报告**，
 #            这个**拦发布** —— 因为这两类**不是「可能有问题」，而是「一定会坏」。**
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────
 def _run_relative_imports_gate() -> dict[str, object]:
@@ -744,7 +744,7 @@ def _run_env_pitfalls_gate() -> dict[str, object]:
 #           ★ **它唯一依据的那个 JSON 当时在仓里不存在** ⇒ ★ 那条闸**没有可读对象、
 #           永远「通过」**（★ 与**事实 40**「存在但没人用的守卫与没有守卫等价」同族）✓
 #         ★★★ **本函数 = 把那条闸从「有对象」推进到「在跑」** —— 一个不发动的门禁不算门禁 ✓
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────
 def _run_refuted_patterns_gate() -> dict[str, object]:
@@ -783,7 +783,7 @@ def _run_refuted_patterns_gate() -> dict[str, object]:
 #         ⚠ **便携性**：specs 目录不在本机时，那个脚本**自己 SKIP 并 exit 0**
 # ⇒ 别的机器上不会无条件红（这一点由它的契约测试 `test_missing_specs_root_skips` 守着）
 # 。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────
 def _run_spec_acceptance_paths_gate() -> dict[str, object]:
@@ -851,7 +851,7 @@ def _run_s3_blockers_gate() -> dict[str, object]:
 # *」✗
 #         ★★★ 存量 21 条已按「探针 × 工具」登记进 `docs/probe-reuse-baseline.json`
 #           （★ 每条带理由；★ 未登记的**新增命中**就是违规）⇒ ★ 它是**棘轮**，不是一次性清零 ✓
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────
 def _run_probe_reuse_gate() -> dict[str, object]:
@@ -893,7 +893,7 @@ def _run_probe_reuse_gate() -> dict[str, object]:
 #           `mark1 = 2 → 0`）⇒ ★ 「调用方先选好我再调工具」经 MCP 表面**不可能成立** ✓
 #         ★★ 存量 **14 条**（★ 逐条读目标函数体落档、★ 每条带 verdict + 理由）登记进
 #           `docs/preselect-family-baseline.json` ⇒ ★ 棘轮：未登记的新增才拦发布 ✓
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────
 def _run_preselect_family_gate() -> dict[str, object]:
@@ -935,7 +935,7 @@ def _run_preselect_family_gate() -> dict[str, object]:
 #           · ★ 本组         ⇒ 命中 **3**、真阳性 **3** ⇒ ★ **零假阳性 ⇒ 无需豁免表** ✓
 #         ★ 为什么它是**硬门禁**而不是诊断：★ lean 只保留第一句（`firstLine()`）
 #           ⇒ ★ 写在第三段的结论**等于没写** —— ★ 这是"守卫存在但没人看得见"的又一张面孔 ✓
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────
 def _run_lean_first_line_gate() -> dict[str, object]:
@@ -976,7 +976,7 @@ def _run_lean_first_line_gate() -> dict[str, object]:
 #           native / index 档看整段 ⇒ **两档都要治** ✓
 #         ★ 为什么是硬门禁：这是业主**第三次**提同一件事（前两次只改首句，
 #           doc 主体仍是考古记录）⇒ 只靠人记就会再犯 ✓
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────
 def _run_tool_contract_gate() -> dict[str, object]:
@@ -1020,7 +1020,7 @@ def _run_tool_contract_gate() -> dict[str, object]:
 #           本道判**出处**（这句话有没有官方依据、成员有没有漏查）✓
 # 官方依据: `C:\swapi\types\<接口>\<成员>.md` 的 front-matter（`type:`/`member:`）
 #         与 Description/Parameters/Remarks 原文；锚点逐字比对口径见门禁 `normalize()`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────
 def _run_tool_official_claims_gate() -> dict[str, object]:
@@ -1057,7 +1057,7 @@ def _run_tool_official_claims_gate() -> dict[str, object]:
 #         **8 倍文件数 / 20 倍行数 / 10 倍 commit 数** 偏差 ——
 #         此前 `REQUIRED_ABILITY_FILES` **只查这两份报告存在、不查数字**。
 #         ⚠ **便携性**：报告没有那行、或拿不到 `origin/main` ⇒ 它**自己 SKIP 并 exit 0**。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────
 def _run_report_freshness_gate() -> dict[str, object]:
@@ -1677,7 +1677,7 @@ def _run_undefined_names_gate() -> dict[str, object]:
 #         （`drawing_workflow` 140→198 · `sw_simulation` 34→44 · `sw_topology` 45→49）——
 #         与 `harvest-report` 是**同型**缺口（只查存在、不查数字），只是这份还能**实跑复核**。
 #         ⚠ **便携性**：拿不到 `D:\AI\SW\_raw` 或模块文件 ⇒ 它**自己 SKIP 并 exit 0**。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────
 def _run_signature_audit_freshness_gate() -> dict[str, object]:
@@ -1712,7 +1712,7 @@ def _run_signature_audit_freshness_gate() -> dict[str, object]:
 # ⚠ 为什么必须是硬门禁：`docs/harvest-digest.md` 是**生成物**，
 #   一旦它与真源（`capabilities.yaml` / `git log` / 门禁栈）分叉，报告就在**说假话** ——
 #   而这类分叉**不会自己暴露**（本项目已多次记录「文档与代码不符比没有文档更糟」）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_digest_freshness_gate() -> dict[str, object]:
@@ -1744,10 +1744,10 @@ def _run_digest_freshness_gate() -> dict[str, object]:
 # 定位:   新增 `_run_license_redlines_gate`：**硬门禁** ——
 #         把 `AGENTS.md §一 A6`「逐文件对照许可判定表」做成**可跑的那一半**。
 #         三条判据：① 点名第三方 ⇒ 许可须含白名单词（MIT / Apache-2.0）；
-#         ② **已知 Apache-2.0 的来源** ⇒ 许可须**明写 Apache**（不能只写「本仓库 MIT」）；
+#         ② **已知 Apache-2.0 的来源** ⇒ 许可须**明写 Apache**（不能只写「本仓库 MITNC-1.0」）；
 #         ③ 声明 Apache-2.0 ⇒ `THIRD-PARTY-NOTICES.md` 必须存在。
 #         ⚠ 它判**声明是否自洽/越界**，**不判声明是否属实**（后者是语义判断，靠人核）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────
 def _run_license_redlines_gate() -> dict[str, object]:
@@ -1848,7 +1848,7 @@ def _run_member_name_gate() -> dict[str, object]:
 # ★ 而它**第一次跑就逼出了自己的契约**：命中了 3 处，★ 而那 3 处是**事实 428 的取证代码*
 # *
 #     ⇒ ★ 故补了**带理由的取证豁免**（`ALLOWED`），★ **而新增的命中会被拦**。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #: ★ 2026-10-03（轮 594）接进：**A4** —— `level: verified` 必须带**我们自己的运行证据**
@@ -1980,7 +1980,7 @@ def _run_unreachable_members_gate() -> dict[str, object]:
 # **修复前的原文**（`git show …`）喂进去 ⇒ **命中**；★ 修好版 + 4 个合法方法 ⇒ **不命中*
 # * ✓
 #   ⚠ **便携性**：两个源任一不在 ⇒ 门禁自己 `[SKIP]` 并 exit 0 ⇒ **可以无条件接线** ✓
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_property_form_members_gate() -> dict[str, object]:
@@ -2019,7 +2019,7 @@ def _run_property_form_members_gate() -> dict[str, object]:
 #     门禁在，但**没接线**。
 # ⚠ **便携性**：工作区不在（别的机器）⇒ 该脚本自己 `[SKIP]` 并 exit 0 ⇒ **可以无条件接线
 # **。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 # ── 来源 ─────────────────────────────────────────────────────────────
@@ -2039,7 +2039,7 @@ def _run_property_form_members_gate() -> dict[str, object]:
 #     见 `check_user_preference_writes.py` 的来源块；★ 门禁**边界**也写在那里：
 # 它保证"走过守卫 / 写过理由"，**不证明"还原真的生效"**（★ 那由 guard 的 10 条负例在做）
 # ✓
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_user_preference_writes_gate() -> dict[str, object]:
@@ -2103,7 +2103,7 @@ def _run_official_md_claims_gate() -> dict[str, object]:
 #     分别守「名字在不在」「属于哪个接口」「调不调得动」，★ **都不管"文档里写了没有"**。
 #     ⇒ ★ 而门禁一接上去就**当场抓出第二处**（`InsertSplitLineSil` 同样是假的，
 #       官方给的是方向项 2 / 面 1）—— ★ 那条**直接变成了一次真机攻关**。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_workspace_shadowing_gate() -> dict[str, object]:
@@ -2140,7 +2140,7 @@ def _run_workspace_shadowing_gate() -> dict[str, object]:
 #   ⇒ 本门禁把「接线」也变成机器判据：每个 `scripts/check_*.py` 必须**被调用**，
 #     或登记进 `docs/gate-wiring-exemptions.json`（带非空 reason + evidence）。
 # ⚠ **它自己也接受同一条检查**（不自外于规则）—— 否则就是同一个笑话。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_gate_wiring_gate() -> dict[str, object]:
@@ -2180,7 +2180,7 @@ def _run_gate_wiring_gate() -> dict[str, object]:
 #   ★ **靠人记必然再漂** ⇒ 把「编号一致」变成机器判据。
 # ⚠ **便携性**：`AGENTS.md` 在工作区（不在本仓库）⇒ 拿不到时该脚本**自己 SKIP 并 exit 0*
 # *。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_report_criteria_alignment_gate() -> dict[str, object]:
@@ -2222,7 +2222,7 @@ def _run_report_criteria_alignment_gate() -> dict[str, object]:
 # ⚠ **覆盖面**：它**只**判「变换没生效」这一类；类型 2/3/4
 #   （坏的理由不对 / 负例与正例同结果 / 断言打在恒定字段）**需要语义判断，未判** ——
 #   门禁自己在 `[PASS]` 时也会把这条声明打出来（**不夸大覆盖面**）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_negative_input_selfproof_gate() -> dict[str, object]:
@@ -2261,7 +2261,7 @@ def _run_negative_input_selfproof_gate() -> dict[str, object]:
 # ⚠ **覆盖面**：它判「代码里写了官方成员名的**值**是否与出厂反射一致」，
 #   并**顺带报出两源冲突**（冲突**不判失败** —— 铁律 4 已定取反射）。
 #   它**不判**「成员名写的是不是对的枚举」「值的语义对不对」。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_enum_values_gate() -> dict[str, object]:
@@ -2302,7 +2302,7 @@ def _run_enum_values_gate() -> dict[str, object]:
 # ★ 约定**必须由人写死**：两种 by-ref 约定并存（实测「原样计数」不符 37 / 「剔除 by-ref
 # 」不符 15
 #     而真相是各自约定下 552/552 全对）⇒ 若门禁自己挑约定，**错值会被自动「解释」掉**。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_arity_tables_gate() -> dict[str, object]:
@@ -2343,7 +2343,7 @@ def _run_arity_tables_gate() -> dict[str, object]:
 # ；
 #   ② 每个字面量调用点：实参个数 == 表值；③ 形参以 `&` 结尾的位置必须是 by-ref 包装器
 #   （口径从 `audit_byref_args` **import，不重写**）；④ 检查量为 0 判失败（事实 46）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_assembly_doc_call_shape_gate() -> dict[str, object]:
@@ -2388,7 +2388,7 @@ def _run_assembly_doc_call_shape_gate() -> dict[str, object]:
 #   ③ `covered <gate-id>` 必须在该登记表里（**承重性**：登记表改名即红）；
 #   ④ 分发口数 / 不可见调用点数 / 可见字面量数**只增不减**（下界冻结）；
 #   ⑤ 检查量为 0 判失败（事实 46）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_dispatch_entry_guard_gate() -> dict[str, object]:
@@ -2426,7 +2426,7 @@ def _run_dispatch_entry_guard_gate() -> dict[str, object]:
 #   ③ 检查量为 0 判失败（事实 46）；④ 缺反射转储 ⇒ `[SKIP]` + exit 0（缺数据源 ≠ 失败）。
 # ★ 口径**全部 import，不重写**：取点/绑定/一级转发来自 `check_dispatch_entry_guard`，
 #   by-ref 判据来自 `audit_byref_args`。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_dispatch_byref_guard_gate() -> dict[str, object]:
@@ -2467,7 +2467,7 @@ def _run_dispatch_byref_guard_gate() -> dict[str, object]:
 #   ④ 已覆盖调用点数**只增不减**（下界 362；减少 = 取点漏了）。
 # ★ 口径**全部 import，不重写**：取点/entries/已覆盖口径来自 `check_dispatch_entry_guard
 # `。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_dispatch_blindspot_guard_gate() -> dict[str, object]:
@@ -2508,7 +2508,7 @@ def _run_dispatch_blindspot_guard_gate() -> dict[str, object]:
 #     `probe` ⇒ 红；枚举不出却声明 `probe` ⇒ 红）—— 防止拿逃生门一键躺平。
 # ★ 与 `check_dispatch_entry_guard.scan()` 的 `buckets["local"]` **必须相等**
 #   （两个独立实现 + 一致性断言 ⇒ 防止本门禁另起一套口径，spec 233 的教训）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_dispatch_arg_guard_gate() -> dict[str, object]:
@@ -2549,7 +2549,7 @@ def _run_dispatch_arg_guard_gate() -> dict[str, object]:
 # ★ 与 `check_dispatch_entry_guard.resolution()` 的**口径不变量**：带非字面量调用点的入
 # 口
 #   必须被判 `partial` / `unresolved`（`resolved` = 全字面量）⇒ 不符即红。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_dispatch_forward_arg_gate() -> dict[str, object]:
@@ -2598,7 +2598,7 @@ def _run_dispatch_forward_arg_gate() -> dict[str, object]:
 # 它**不是**
 # orphan（由工具层按名注册）⇒ ★ 「AST 调用点为 0」**不等于**「没人用」（spec 234 同族）
 # 。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_dispatch_upstream_gate() -> dict[str, object]:
@@ -2644,7 +2644,7 @@ def _run_dispatch_upstream_gate() -> dict[str, object]:
 #   ⇒ `scripts/sw_weldment.py` 的常量表成 `{}` ⇒ 它唯一的站点被静默判成 `dynamic`
 #   （真处置是 `unmapped`）——「**窄读取器读出 0 也会骗人**」第七次。
 #   本门禁把每个站点**摊开并要求逐站点表态**，且四个 code 各自**自证**。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_cd_site_disposition_gate() -> dict[str, object]:
@@ -2692,7 +2692,7 @@ def _run_cd_site_disposition_gate() -> dict[str, object]:
 #   `swFmDraft` 官方清单里没有（且本仓有真机证据 `CreateDefinition(3)` 返回 None）、
 # `swFmMateProfileCenter` 只有枚举页收录。⇒ ★ 照字面补 `MANUAL_MAP` 会**污染一张本来正确
 # 的表**。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本函数
 # ─────────────────────────────────────────────────────────────────────
 def _run_cd_host_scope_gate() -> dict[str, object]:
@@ -2740,7 +2740,7 @@ def _run_cd_host_scope_gate() -> dict[str, object]:
 #
 #          ⚠ 检测 `[HIT]` 必须**按行首**匹配：该脚本的**说明文字里**也写着「报 `[HIT]` 时
 #            值得看」，用 `in` 判会**误报**（本轮踩过）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ────────────────────────────────────────────────────────────────────
 def _run_interface_ownership_probe() -> dict[str, object]:

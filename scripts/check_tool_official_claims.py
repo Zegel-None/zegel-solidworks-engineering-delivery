@@ -60,7 +60,7 @@
 #             （`- \\`Member\\` [method] on **IInterface** …`）
 #           ③ DSH `dsh-mcp-builder` 的断言台账机制
 #             （`references/claim-verification.md` §二：`anchor` 必须逐字存在于 source）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   `scripts/` 下可解析的实现文件 + 台账目录；**不连 SolidWorks**
 # ─────────────────────────────────────────────────────────────────────
 """

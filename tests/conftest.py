@@ -27,7 +27,7 @@ tests/test_sw_gui_input.py  L212/L233  assert gi.type_text(ctl, "195") ...
 # 定位:   一个 `autouse` 的会话级拦截器：把 `win32api.keybd_event` / `mouse_event` /
 #         `SetCursorPos` 换成**记录器**，并把调用记进 `input_injection_log`。
 # 官方依据: Win32 `keybd_event` / `mouse_event` / `SetCursorPos`（user32.dll）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 它**不改变**被测代码；只把「真的按键」换成「记账」。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────

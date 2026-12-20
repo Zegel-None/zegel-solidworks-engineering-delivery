@@ -8,7 +8,7 @@
 #         ③ ★★ **布尔数组必须包 `VARIANT(VT_ARRAY | VT_BOOL)`** ——
 #            ★ 本仓既有教训：**裸 list/tuple 会静默返回 `None`**（`sketch_relations.py` 轮 183 实测）✓
 #         ④ 判据声明：**体数 + 特征树增量 + `GetIntersectionsCount()`**（★ 不拿 `IFeature` 当判据）✓
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

@@ -16,7 +16,7 @@
 #     （★ 不许留着 —— 留着会让后面的 DSH 抢同一个 stdio ✗）
 # 官方依据: `docs/subsystems/mcp.zh.md` 的「配置」节（★ `transport: 'stdio'` ✓）·
 #   `packages/mcp/mcp-client/README.zh.md`（★ 配置字段 ✓）
-# 许可:   本仓库 MIT。★ 只读（★ 不改任何配置、★ 不连 SolidWorks ✓）。覆盖: 全文件
+# 许可:   本仓库 MITNC-1.0。★ 只读（★ 不改任何配置、★ 不连 SolidWorks ✓）。覆盖: 全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 

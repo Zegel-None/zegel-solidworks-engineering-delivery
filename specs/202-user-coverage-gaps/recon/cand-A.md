@@ -58,7 +58,7 @@ ToolSpec 的 `module` 指向它。
 #     （`mcp-server/tool_registry.py:278-285` 明写「单位换算也放这里」）。
 # 官方签名依据: 逐个函数的来源块在 `drawing_workflow.py` 各 def 处；
 #   本文件不新增任何 COM 调用。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 等级：全部函数沿用其自身来源块的等级（`add_detail_view` 自述"未在本机实测" ⇒ `stitched`）。
 # ─────────────────────────────────────────────────────────────────────
@@ -183,7 +183,7 @@ return getattr(mod, spec.function)(**kwargs)             # ★ 只用关键字�
 #      孔表 / 修订表（官方入口是 `IView.InsertHoleTable3` / `ISheet.InsertRevisionTable2`，
 #      本仓**无实现**；而 `drawing_workflow.insert_table_annotation` 的 `table_type`
 #      落在官方的 **AnchorType** 槽里，建不出这两种表）· 表面粗糙度（本仓**无任何实现**）。
-#   许可:   本仓库 MIT。无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

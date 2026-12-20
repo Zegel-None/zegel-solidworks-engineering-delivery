@@ -56,7 +56,7 @@
 #         但**代码里读不出来** ⇒ 本轮用 `call_com_member` **让名字表态**。
 # 官方签名依据: 本次迁移**不改任何 COM 调用**（只是换个名字），
 #         各调用的官方依据在原函数的来源块里。
-# 许可:   本仓库 MIT（上游部分见 `THIRD-PARTY-NOTICES.md`）。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0（上游部分见 `THIRD-PARTY-NOTICES.md`）。无第三方代码引入。
 # 覆盖:   全文件 —— ⚠ 本块是**轮 145 迁移这件事**的说明，
 #         它**不替代**本文件里原有的、更精确的逐函数来源块。
 # ─────────────────────────────────────────────────────────────────────
@@ -553,7 +553,7 @@ def collect_view_evidence(view) -> dict[str, Any]:
 # 官方依据: `IView` 族（★ Name / ScaleDecimal / GetAnnotationCount / GetVisibleComponent
 #           Count /
 #          SetScale）—— ★ 见 `scripts/sw_drawing_view.py` 的既有来源块
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   下面 4 个包装
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -729,7 +729,7 @@ def collect_view_evidence_report(model) -> dict:
 # 官方依据: `C:\swapi\types\IView\ScaleRatio.md`（★ 真名 + "Array of 2 doubles" + ratio
 #           语义）·
 #          ★ 与 `ScaleDecimal` 同族（★ 本文件 docstring 里的那条已存在的更正经）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   下面 3 个函数
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -823,7 +823,7 @@ def set_view_scale(view, scale: float) -> bool:
 # 官方依据: `C:\swapi\types\IView\ScaleRatio.md`（★ ratio 形态 / Array of 2 doubles）·
 #          `UseSheetScale.md`（★ 布尔：视图是否跟随图纸比例）·
 #          ★ 本项目 `sw_connect.set_com_member` 的真机结论（"唯一被验证通过的形态：属性赋值"）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   下面 2 个函数
 # ─────────────────────────────────────────────────────────────────────────────
 

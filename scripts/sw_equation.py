@@ -32,7 +32,7 @@
 #   "D1@Extrude2" = (IIf("D1@Extrude3">20, 15, 6))+5  （用到 VB 的 IIf 函数）
 #   ```
 #
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ⚑ **验证等级：`verified`**（2026-10-01 轮 116 由 `stitched` 升上来）——
 #   依据 **真机冒烟** `python tools/verify_equation_smoke.py`（**5/5 通过**，SW 2026 SP4.1 / 34.4.1）：
@@ -142,7 +142,7 @@ def evaluate_equations(model):
 #            `Delete` / `EvaluateAll` 逐条核过）
 # ② `C:\swapi\types\IEquationMgr\*.md`（参数名 + **`Add` 已 Obsolete** + 字符串格式 Rema
 # rks）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ⚠ 等级 `stitched`：**无本机运行证据**，不得标 `verified`。
 # ─────────────────────────────────────────────────────────────────────

@@ -41,7 +41,7 @@
 #   · `C:\\swapi\\types\\IModelDoc2\\InsertLoftRefSurface.md`（★ **Obsolete** 那一行）
 # · `C:\\swapi\\types\\IFeatureManager\\InsertRevolvedRefSurface.md`（★ 未登记，仅存依据
 # ）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 # ★★ 2026-10-03（轮 476）**我自己在这里栽了一下，值得留一行**：

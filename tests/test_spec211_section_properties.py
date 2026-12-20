@@ -12,7 +12,7 @@
 #   ★★ 并**钉住副作用声明**：★ `SECTION_SIDE_EFFECT` 必须存在且非空
 #     —— ★ 因为按**规格 210** 的效应声明体系，★ 这条决定了它**不许被标 `read_only`** ✓
 # 官方依据: `C:\swapi\types\IModelDocExtension\GetSectionProperties2.md`（24 元 + status 取值）
-# 许可:   本仓库 MIT。无第三方代码引入。覆盖: 全文件
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。覆盖: 全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 

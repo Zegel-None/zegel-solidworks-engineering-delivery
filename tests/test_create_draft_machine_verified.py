@@ -7,7 +7,7 @@
 #         specs/239-*/（★ 把路径从 `CreateDefinition(3)` 改到 `InsertMultiFaceDraft` —— ★ **离线切片**）
 # 定位:   ★ 业主**已授权**（GOAL §三 C）⇒ ★ 本轮**首次真机跑** `create_draft` ⇒ ★ 从「未测」变「可用」。
 # 官方依据: `C:/swapi/types/IFeatureManager/InsertMultiFaceDraft.md`（★ 6 参 · ★ mark 1/2/4）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   只读（★ 真机读数由探针产出；★ 本文件不连 COM）
 # ────────────────────────────────────────────────────────────────────
 from __future__ import annotations

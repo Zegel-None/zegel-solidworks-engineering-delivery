@@ -75,7 +75,7 @@ from scripts.sw_sketch_dimensions import count_sketch_dimensions  # noqa: E402
 #           Datum 传 VARIANT Nothing —— 第 12 轮验过 call_ok=True）·
 #          ISketchArc.GetCenterPoint2 → ISketchPoint.X/.Y ·
 #          IDimension.SetSystemValue3（经 update_dimension_mm，单位米）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

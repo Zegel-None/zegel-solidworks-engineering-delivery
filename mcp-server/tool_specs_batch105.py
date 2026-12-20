@@ -8,7 +8,7 @@
 #          本文件只做声明式包装 ⇒ 详见：
 #            · `scripts/sw_sheet_metal.py` 的来源块（iter_features）
 #            · `scripts/sw_topology.py` 的来源块（topology_constraints_report）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 规模:   **2 个工具** ⇒ 工具数 467 → **469**
 # ★★★ 等级如实：★ 本条**只增加暴露面**，★ **不动台账任何 `level`** ✓
 #   （★ 挂柜台定则：暴露成功 / 可运行 / 返回语义已验证是**三件事**）✓

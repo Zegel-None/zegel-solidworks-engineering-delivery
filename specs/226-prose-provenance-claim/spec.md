@@ -90,10 +90,10 @@ CLAIM = re.compile(r"官方|swapi|sws?[A-Z]\w+|反射|转储|CHM|_raw")   # spec
 | ③ 离线文档 | `手册` · `帮助` · `文档` | 值来自**离线文档**（★ 与 `CHM` 同族） |
 | ④ 摘录动词 | `摘自` · `取自` | 显式声明**从别处摘录** |
 
-- **来源**：本仓库自身门禁 `scripts/check_enum_values_vs_reflection.py`（本仓 MIT，自研）。
+- **来源**：本仓库自身门禁 `scripts/check_enum_values_vs_reflection.py`（本仓 MITNC-1.0，自研）。
 - **官方依据（判据侧）**：`_raw/enum_values_sldworks.txt` · `_raw/reflect/enum_cosworks.txt`（反射转储）
   · `C:\swapi\enums\*.md`（官方 SDK 解包）· `_raw/chm_cosworks/`（CHM 解包）—— 本仓三源。
-- **许可**：本仓库 MIT。无第三方代码引入。
+- **许可**：本仓库 MITNC-1.0。无第三方代码引入。
 - **实测依据**：见 §1.3（爆炸半径 **1** 张）· §1.2（该张真自称）。
 
 ★ **不含**的形态（**有意排除**，附理由）：
@@ -111,7 +111,7 @@ CLAIM = re.compile(r"官方|swapi|sws?[A-Z]\w+|反射|转储|CHM|_raw")   # spec
   - ① `C:\swapi\enums\swLengthUnit_e.md`：`swMM=0 · swCM=1 · swMETER=2 · swINCHES=3 · swFEET=4 · swFEETINCHES=5 · swANGSTROM=6 · swNANOMETER=7 · swMICRON=8 · swMIL=9 · swUIN=10`（11 项）
   - ② `_raw/enum_values_sldworks.txt`（第 959–970 行）：**逐条一致**
   ⇒ 表内值集 `{0,1,2,3,4}` **⊆** 官方取值集 ⇒ `check_dispositions()` 的「值集包含」会**通过**。
-- **许可**：本仓库 MIT。
+- **许可**：本仓库 MITNC-1.0。
 - ★ **不做**：**不逐行补 `# swXxx`** —— 键是**本地语义键**（`"mm"` / `"meter"` / `"in"`），
   官方成员名（`swMM`/`swMETER`/`swINCHES`）**不在键里**；且该表**有意允许同义键**（`m`/`meter`/`meters` → 2）。
   224 已判过这个结论，本轮沿用。
@@ -128,7 +128,7 @@ CLAIM = re.compile(r"官方|swapi|sws?[A-Z]\w+|反射|转储|CHM|_raw")   # spec
 - **为什么必须有**：★ 否则「放宽正则」这件事**没有可红的判据** ——
   改前改后门禁都能 exit 0（未覆盖本来就不判罪）⇒ 正是 223 判过的「**空判据**」形态。
 - **官方依据**：不适用（本项目自身门禁的契约）。
-- **许可**：本仓库 MIT。
+- **许可**：本仓库 MITNC-1.0。
 
 ### FR-004 表态可核性沿用 224/225 机制，**不新造**
 
@@ -136,7 +136,7 @@ CLAIM = re.compile(r"官方|swapi|sws?[A-Z]\w+|反射|转储|CHM|_raw")   # spec
 **不新增** code、**不新增** `not-enum` 子类、**不改**退出码语义（未覆盖仍**不**判罪，只判「未表态」）。
 
 - **来源**：`specs/224-.../spec.md` FR-002/FR-005 · `specs/225-.../spec.md` FR-005。
-- **许可**：本仓库 MIT。
+- **许可**：本仓库 MITNC-1.0。
 - ★ 后果：224 的 54 条声明 + 225 的 10 条声明**零影响**（本轮只**新增 1 条**）。
 
 ### FR-005 旧探针不许丢
@@ -146,7 +146,7 @@ CLAIM = re.compile(r"官方|swapi|sws?[A-Z]\w+|反射|转储|CHM|_raw")   # spec
 - **来源**：`specs/225-.../tests` 的 `test_claim_still_matches_legacy_official_probes` 同型。
 - **为什么**：放宽正则最常见的事故是**改坏了原来的** —— 那会让已表态的 54 张**掉出清单**、
   于是 224 的判红对它们**静默失效**。判据必须当场抓住。
-- **许可**：本仓库 MIT。
+- **许可**：本仓库 MITNC-1.0。
 
 ---
 

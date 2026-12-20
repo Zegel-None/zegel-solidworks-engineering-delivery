@@ -23,7 +23,7 @@
 #     判据侧的**零参回读成员**照抄 `tools/prove_drawing_batch.py` 的 `_COUNTERS`
 #     （`IView::GetNoteCount` / `GetTableAnnotationCount` / `GetAnnotationCount` /
 #     `GetCenterMarkCount2`）与 `IView::GetOutline`。
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

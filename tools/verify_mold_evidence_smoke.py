@@ -26,7 +26,7 @@ r"""@brief 真机冒烟：`sw_mold.py` 的**只读**函数（`mold_evidence` 等
 # 官方依据: `sw_mold.py::mold_evidence` 的 docstring（GetPartingLinesCount /
 #          GetPartingSurfacesCount / GetCavitySurfacesCount / GetCoreSurfacesCount /
 #          get_PartingType / get_CoreCavitySplit）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

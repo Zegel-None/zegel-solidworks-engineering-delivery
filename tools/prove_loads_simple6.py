@@ -14,7 +14,7 @@
 #   选区里**留着上一个面** ⇒ 回读计数变 2 ⇒ **判据假红**。★ 本探针照做。
 # 官方依据: `ICWLoadsAndRestraintsManager` 的 `AddConvection` / `AddElasticConnector` /
 #   `AddHeatFlux` / `AddHeatPower` / `AddTemperature` / `AddRadiation`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

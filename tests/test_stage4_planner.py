@@ -17,7 +17,7 @@
 # 官方依据: ① 外部方案阶段 4 的验收 S4-A / S4-B（逐字）
 #           ② `corpus/l3-semantic.yaml`（★ 60 条真语料）
 #           ③ `scripts/engineering/compiler.py` 的 `METHOD_LIBRARY`
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # -----------------------------------------------------------------------------
 from __future__ import annotations

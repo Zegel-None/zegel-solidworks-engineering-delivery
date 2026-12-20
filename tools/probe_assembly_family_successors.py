@@ -16,7 +16,7 @@
 # 文件:   tools/probe_assembly_family_successors.py
 # 定位:   ★ 阶段 2：`scripts/sw_assembly.py` 的装配族 6 条
 #   （EditSuppress · EditUnsuppress · SetTransformAndSolve2 · AddComponent4 · AddMate5）。
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

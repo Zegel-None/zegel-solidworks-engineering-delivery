@@ -25,7 +25,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 #         （`GetBodyBox` 的原始值就是毫米、官方 approximate 声明要照抄、失败要抛）。
 # 官方依据: `C:\swapi\types\IBody2\GetBodyBox.md`；
 #           真机单位裁断见 `tools/verify_bbox_smoke.py` 与已知事实 71。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

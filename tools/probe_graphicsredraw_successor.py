@@ -24,7 +24,7 @@
 # aw.md` ·
 # 官方例子 `Apply_and_Remove_Texture_By_Body_Display_State_Example_CSharp.md` 的 `(null)
 # `）
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

@@ -31,7 +31,7 @@
 # `ICWLoadsAndRestraintsManager.AddLinkConnector`（★ **arity 3** · 形参名如上 · ★ 真机反
 # 射读得）·
 #   `IBody2.GetVertices`（★ 顶点对象）· `IEntity`/`IVertex` 的 `GetPoint`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

@@ -43,7 +43,7 @@ sys.path.insert(0, str(R / "tools"))
 #          本条只加「存盘」一步，不引入新 API。复用 `probe_e4_assembly` 的取面与配合计数。
 # 官方依据: IAssemblyDoc::CreateMate / CreateMateData · ICoincidentMateFeatureData::EntitiesToMate ·
 #          IModelDocExtension::SelectByRay（Mark=1）· IModelDoc2::Save3（经 `save_document`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

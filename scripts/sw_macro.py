@@ -19,7 +19,7 @@
 # ）✓
 #   ★ 顺带更正仓库一处旧记载：`scripts/sw_com_traps.py` 写「`swRunMacroError_e` **不在官方
 #     interop 类型库中**」——★ 实测**在**（反射里 28 个成员齐全），该句已过时（见事实 531）。
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
@@ -103,7 +103,7 @@ _ERROR_NAME_BY_VALUE = {v: k for k, v in RUN_MACRO_ERRORS.items()}
 #   · `C:\swapi\enums\swCommands_e.md` —— ★ 逐字两条：
 #       `swCommands_RecordPauseMacro | 29`（Macro toolbar > **Record\Pause Macro**）
 #       `swCommands_StopMacro | 31; valid for a running macro, **opens the Save As dialog**`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 # ★★ **判据**（规则 6）：★ 这几个调用回的都是 `bool`（**返回值**）⇒ ★ 本模块**不拿它当唯

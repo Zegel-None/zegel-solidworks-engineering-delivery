@@ -480,7 +480,7 @@ def collect_sketch_evidence(sketch) -> dict[str, Any]:
 #           薄函数把它翻译成**条数**，那才是调用方要的东西。
 # 官方依据: `ISketch.GetLines2` / `GetArcs2` / `GetSketchSegments` / `Is3D`
 #          （结构不在官方文档里 —— ★ 官方**没写**返回结构，见下「除数」的实测依据）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 除数的依据是**本机实测**，不是官方文档：
 # `D:\AI\SW\output\sketch-getter-shapes.json`（`tools/probe_sketch_getter_shapes.py`，轮
 #  141）
@@ -577,7 +577,7 @@ def count_segments(sketch) -> int:
 #         ★ 这个错**只有真机能暴露** —— 静态门禁、62 个工具全部挂载成功，全绿。
 # 官方依据: `IModelDoc2.FeatureByName` / `IFeature.GetSpecificFeature2` / `IModelDoc2.Fe
 #           atureByPositionReverse`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 名字随 UI 语言变是本仓库的既有事实（见 `docs/known-facts.md` 第 9 条：
 #   基准面名 `Front Plane` / `前视基准面` 同理）⇒ **一律走候选名，不写死一种**。
 # 覆盖:   本组 1 个函数
@@ -749,7 +749,7 @@ def require_sketch(model):
 #     swModel.BlankSketch                      ← ① 隐藏**选中的**草图
 #     swModel.UnblankSketch                    ← ② 显示（也要先选中）
 #     ```
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 # ★★ **为什么工具名里没有 "all"**（★ 明写，免后人「顺手改回来」）：

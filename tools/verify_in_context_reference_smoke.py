@@ -31,7 +31,7 @@ scratch 存到 `output/` 的**每轮子目录**（上一轮的文件被 SW 占�
 #           erencesCount` ·
 #          `ISketchRelationManager.AddRelation` · `swConstraintType_e.swConstraintType_COLINEAR = 27` ·
 #          `swSketchRelationFilterType_e.swExternal = 3`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

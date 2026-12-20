@@ -222,7 +222,7 @@ def session(version=None, wait_seconds=5, visible=True):
 #   IModelDoc2.EditUndo2(int Steps)（★ 1 参、回 void）⇒ 判据只能是特征树退回（规则 6）。
 # 官方依据: C:\swapi\types\IModelDoc2\EditUndo2.md（★ void EditUndo2(int Steps)）
 #   · EditUndo（★ Obsolete）· SketchUndo()（★ 零参）· 反射 arity 1
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 #: ★ 本模块新增入口所需的两个依赖（★ 就地 import，★ 避免动首部结构）
@@ -332,7 +332,7 @@ def undo_report(model, steps: int = 1) -> dict:
 # · `C:\swapi\enums\swModelRebuildStatus_e.md` —— `FullyRebuilt=0` · `NonFrozenFeatureNe
 # edsRebuild=1`
 #     · `FrozenFeatureNeedsRebuild=2`；★ 官方 `## Description` 逐字写 **Bitmask**
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义
 # ─────────────────────────────────────────────────────────────────────────────
 # ★★★ **本函数最容易犯的错（裁决书点名的硬约束）**：★ `EditRebuild3` 是**方法**、不是**

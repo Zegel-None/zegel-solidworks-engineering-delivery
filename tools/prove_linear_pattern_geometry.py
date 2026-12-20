@@ -28,7 +28,7 @@
 # FlipDir1, FlipDir2, DName1, DName2, GeometryPattern, VaryInstance`）· 间距**单位是米**
 # （事实 315）·
 #   本仓 `scripts/sw_part.py` 的 `linear_pattern`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

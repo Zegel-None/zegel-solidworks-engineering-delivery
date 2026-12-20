@@ -44,7 +44,7 @@
 #          FaceInfo / EdgeInfo，给 reference_resolver（纯模块）供料。
 # 官方依据: IFace2.Normal / IFace2.GetBox / ISurface.IsPlane 三源互证
 #           （C:\swapi + _raw/reflect/iface_sldworks.txt）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

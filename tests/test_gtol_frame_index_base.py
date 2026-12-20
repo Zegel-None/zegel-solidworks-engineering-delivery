@@ -12,7 +12,7 @@
 #       「valid only if … **2022 or later**」· ★ `FrameIndex` ⇒「**One-based**」✓
 #     · ★★★ **帧号不连续**：★ `IGtol/GetFrameCount.md` 的 Remarks ⇒
 #       「…displayed with **three** frames … those are frames **1, 2, and 5**. Frames 3 and 4 are **empty**.」✓
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

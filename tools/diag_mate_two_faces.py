@@ -29,7 +29,7 @@ sys.path.insert(0, str(R / "tools"))
 # 定位:   同时选中两块板的一个面，再逐项读归属与名字 —— 分清「选错」与「读法错」。
 # 官方依据: IModelDocExtension::SelectByRay · ISelectionMgr::GetSelectedObjectsComponent4 ·
 #          ISelectionMgr::GetSelectedObject6 · ISelectionMgr::GetSelectedObjectCount2
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

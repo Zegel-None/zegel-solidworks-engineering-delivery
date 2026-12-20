@@ -17,7 +17,7 @@
 # 官方依据: `IFeatureManager.InsertFeatureChamfer`（★ 8 参）· 本仓 `scripts/sw_part.py`
 #           的 `chamfer`
 #   （★ 实参 `4, 1, distance, angle_rad, 0, 0, 0, 0`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

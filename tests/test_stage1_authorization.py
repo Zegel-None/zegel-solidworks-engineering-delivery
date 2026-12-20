@@ -15,7 +15,7 @@
 #           ③ 外部方案阶段 1 逐字要求：
 #              「未准入返回 TOOL_NOT_ADMITTED · 路径和文档越权分别返回
 #                PATH_OUTSIDE_WORKSPACE、DOCUMENT_NOT_OWNED · COM 写调用数全部为 0」
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # -----------------------------------------------------------------------------
 from __future__ import annotations

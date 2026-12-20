@@ -5,7 +5,7 @@
 # 定位:   ★ `JUDGE-C_D_E.md` 的 🔴 **#3**（★ `E-3 #1 / #2`）逐字：「★ doc 承诺的回读判据在代码里
 #   **完全不存在**；★ `sketch_mirror` / `convert_entities` 甚至 **`return True` 写死**」✓
 #   ★★ 对外契约逐字：「★ The criterion is that the **sketch entity count changes**.」✓
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

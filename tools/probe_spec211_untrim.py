@@ -20,7 +20,7 @@
 # 如实标 ✓
 # 官方依据: `C:\swapi\types\IFeatureManager\InsertUntrimSurface2.md`（签名 + Parameters
 #           + Remarks 两条）
-# 许可:   本仓库 MIT。无第三方代码引入。覆盖: 全文件
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。覆盖: 全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 

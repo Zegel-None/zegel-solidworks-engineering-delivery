@@ -45,7 +45,7 @@
 #            0 工具）。
 # 官方依据: `IMotionStudyManager` / `IMotionStudy` / `ISimulation` 族
 #          （★ 见 `scripts/sw_motion.py` 的来源块）· `swmotionstudy.tlb`（★ Motion 类型库）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 本批**不保存文档**（红线）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

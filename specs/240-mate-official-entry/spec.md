@@ -8,16 +8,16 @@
 
 | # | 需求 | 来源 | 许可 |
 |---|---|---|---|
-| FR-001 | **先量**：`scripts/sw_weldment.py` 的 `CreateDefinition` 站点**有几个**、`_create_from_definition` 的调用方**各自传什么常量** | `scripts/check_interface_member_ownership.py::scan_sites` | 本仓库 MIT |
+| FR-001 | **先量**：`scripts/sw_weldment.py` 的 `CreateDefinition` 站点**有几个**、`_create_from_definition` 的调用方**各自传什么常量** | `scripts/check_interface_member_ownership.py::scan_sites` | 本仓库 MITNC-1.0 |
 | FR-002 | `sw_weldment.create_profile_center_mate` **必须改走**官方入口 `IAssemblyDoc::CreateMateData(swMatePROFILECENTER=24)` + `IAssemblyDoc::CreateMate(data)`；**不得**再经 `IFeatureManager::CreateDefinition` | `C:\swapi\types\IAssemblyDoc\CreateMateData.md` · `CreateMate.md` · `C:\swapi\enums\swMateType_e.md:34` | 官方文档（非开源，无第三方许可） |
 | FR-003 | 调用序必须与官方 `## Remarks` 的 5 步一致：① `CreateMateData` → ②/③ 设 5 个属性 → ④ `CreateMate`；`CreateMateData` 回 `None` 时**不得**继续调 `CreateMate` | `C:\swapi\types\IAssemblyDoc\CreateMate.md` 的 `## Remarks` | 同上 |
 | FR-004 | **不得**用已废弃的 `IAssemblyDoc::AddMate{,2,3,4,5}` 族（官方**五页全带** `Obsolete`） | `C:\swapi\types\IAssemblyDoc\AddMate*.md`（`grep -c -i obsolete` = 1/1/1/2/2） | 同上 |
-| FR-005 | 无调用方的共用骨架 `sw_weldment._create_from_definition` **整体删除**（留墓碑注释）—— 保留它会让站点因 `fm_type` 无法绑定而退化成 `dynamic` | 本项目自身 + `scripts/check_create_definition_site_disposition.py` 的 `[reader-too-narrow]` 自证 | 本仓库 MIT |
-| FR-006 | `SW_FM_MATE_PROFILE_CENTER`（101）**保留**为证据锚点（「官方枚举里确有这个 fm 条目，但不在任何 `CreateDefinition` 宿主页的 `Type` 清单里」）；新增 `SW_MATE_PROFILE_CENTER = 24` | `C:\swapi\enums\swMateType_e.md:34` · `_raw/reflect/` 的 `swFeatureNameID_e` 反射 | 官方文档 + 本仓库 MIT |
-| FR-007 | 两条棘轮**正当下调**：`check_create_definition_site_disposition` 的 `sites` 9→8 · `unmapped` 1→**0**；`check_cd_host_scope` 的 `sites` 9→8 · `no-host` 1→**0**。★ 必须**补内容断言**接住「写回去」 | 本项目自身 | 本仓库 MIT |
-| FR-008 | 新判据必须**同时收点式调用与裸名调用**，且**经共用骨架的间接路径**也要判出来（spec 239 的「只看点式调用 = 空判据」教训） | 本项目自身 | 本仓库 MIT |
-| FR-009 | 既有契约测试 `tests/test_extended_modules_contract.py` 里钉住**旧行为**（`fm 101`）的用例必须随实现改写为钉住**官方入口** | 本项目自身 | 本仓库 MIT |
-| FR-010 | 工具层 `mcp-server/tool_specs_batch35.py` 的 `doc` 同步（写明走官方入口、不用 `AddMate*` 族） | 本项目自身 | 本仓库 MIT |
+| FR-005 | 无调用方的共用骨架 `sw_weldment._create_from_definition` **整体删除**（留墓碑注释）—— 保留它会让站点因 `fm_type` 无法绑定而退化成 `dynamic` | 本项目自身 + `scripts/check_create_definition_site_disposition.py` 的 `[reader-too-narrow]` 自证 | 本仓库 MITNC-1.0 |
+| FR-006 | `SW_FM_MATE_PROFILE_CENTER`（101）**保留**为证据锚点（「官方枚举里确有这个 fm 条目，但不在任何 `CreateDefinition` 宿主页的 `Type` 清单里」）；新增 `SW_MATE_PROFILE_CENTER = 24` | `C:\swapi\enums\swMateType_e.md:34` · `_raw/reflect/` 的 `swFeatureNameID_e` 反射 | 官方文档 + 本仓库 MITNC-1.0 |
+| FR-007 | 两条棘轮**正当下调**：`check_create_definition_site_disposition` 的 `sites` 9→8 · `unmapped` 1→**0**；`check_cd_host_scope` 的 `sites` 9→8 · `no-host` 1→**0**。★ 必须**补内容断言**接住「写回去」 | 本项目自身 | 本仓库 MITNC-1.0 |
+| FR-008 | 新判据必须**同时收点式调用与裸名调用**，且**经共用骨架的间接路径**也要判出来（spec 239 的「只看点式调用 = 空判据」教训） | 本项目自身 | 本仓库 MITNC-1.0 |
+| FR-009 | 既有契约测试 `tests/test_extended_modules_contract.py` 里钉住**旧行为**（`fm 101`）的用例必须随实现改写为钉住**官方入口** | 本项目自身 | 本仓库 MITNC-1.0 |
+| FR-010 | 工具层 `mcp-server/tool_specs_batch35.py` 的 `doc` 同步（写明走官方入口、不用 `AddMate*` 族） | 本项目自身 | 本仓库 MITNC-1.0 |
 
 ## 二、★★★ 先量：调用点与站点（FR-001 的读数）
 

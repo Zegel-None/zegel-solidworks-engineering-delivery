@@ -38,7 +38,7 @@ from scripts.sw_connect import try_call as _try  # noqa: E402
 # 定位:   `open_doc_count` 与 `probe_list_open_docs` 对同一会话给出不同计数
 #          （2 vs 0）。而 `open_doc_count` 是「关闭成功」的判据 ⇒ 必须核定谁对。
 # 官方依据: ISldWorks.GetDocuments（签名与返回形状见 C:\swapi）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

@@ -18,7 +18,7 @@ r"""@brief 诊断：`InsertDome` 到底该怎么调？（轮 143，第 3 次终�
 # 文件:   tools/diag_insert_dome.py
 # 定位:   给 Spec Kit `062` 定位 `InsertDome` 的正确调用形态。
 # 官方依据: `C:\swapi\types\IModelDoc2\InsertDome.md`；`examples\...Dome...CSharp.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

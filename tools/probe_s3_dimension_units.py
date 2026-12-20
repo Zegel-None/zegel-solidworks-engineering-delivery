@@ -63,7 +63,7 @@ from scripts.sw_sketch import active_sketch as _active_sketch  # noqa: E402
 # 官方依据: IDimension.SetSystemValue3 / GetSystemValue3、
 #           IPartDoc.GetBodies2（两参必填）、IBody2.GetBodyBox、
 #           swBodyType_e.swSolidBody=0、swInConfigurationOpts_e.swThisConfiguration=1
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

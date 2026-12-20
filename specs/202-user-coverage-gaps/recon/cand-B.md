@@ -134,7 +134,7 @@
 # 桥的依据: scripts/sw_drawing.py:12-29（spec_from_file_location + globals() 逐个导出）
 #           mcp-server/tool_registry.py:524（`__import__("scripts.%s" % spec.module)` 契约）
 #           mcp-server/register_capabilities.py:136（RESOLVERS 已有 "drawing_model"）
-# 许可:   本仓库 MIT。★ **零第三方代码引入**。
+# 许可:   本仓库 MITNC-1.0。★ **零第三方代码引入**。
 # 覆盖:   全文件
 # ────────────────────────────────────────────────────────────────────
 

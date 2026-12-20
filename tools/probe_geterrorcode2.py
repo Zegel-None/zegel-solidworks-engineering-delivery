@@ -16,7 +16,7 @@
 # 文件:   tools/probe_geterrorcode2.py
 # 定位:   ★ 阶段 2：生产第 15 条 `sw_weldment.py::GetErrorCode` 的处置依据。
 #   官方依据: `c:\\swapi\\types\\IFeature\\GetErrorCode.md` · `GetErrorCode2.md`
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

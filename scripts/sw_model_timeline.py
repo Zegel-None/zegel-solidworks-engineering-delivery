@@ -49,7 +49,7 @@ MIN_INTERVAL_S = 1.8
 # 官方依据: 复用 scripts/sw_model_snapshot.py 的 dump_document ·
 #          IModelDoc2.GetType/GetTitle · IFeature.GetTypeName2 ·
 #          ISketch.GetConstrainedStatus/RelationManager · IFeature.GetDefinition
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

@@ -24,7 +24,7 @@ r"""@brief 探针：**mark 到底落没落？** —— 用「已知能选中」�
 # 定位:   给 Spec Kit `073` 判别「mark 设不上」与「mark 读法错」这两个候选。
 # 官方依据: `IModelDocExtension.SelectByID2` 的 mark 参数 · `ISelectionMgr.GetSelectedOb
 #           jectCount2`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

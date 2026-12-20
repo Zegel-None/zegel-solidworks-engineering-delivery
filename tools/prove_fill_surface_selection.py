@@ -19,7 +19,7 @@
 # 官方依据: `IFeatureManager.InsertFillSurface2`（★ 6 参）· 本仓 `insert_fill_surface_re
 #           port` ·
 #   `sw_selection_spec.resolve_selection`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

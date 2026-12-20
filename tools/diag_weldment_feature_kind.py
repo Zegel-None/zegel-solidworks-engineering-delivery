@@ -11,7 +11,7 @@
 #     以及「用 `GetTypeName2` 判它有没有特征类型（**结构性判据**，与 UI 语言无关）」。
 # 官方依据: `c:\swapi\types\IFeatureManager\InsertEndCapFeature3.md`（Remarks「end faces
 # 」）
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

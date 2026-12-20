@@ -17,7 +17,7 @@
 #   ★ 调用一律走 **`tool_caller`**（★ 按 `ToolSpec` 契约）✓
 # 官方依据: 读数出处见 `scripts/sw_fingerprint.py` 的 `OFFICIAL`；声明出自 `docs/effect-
 #           declarations.json`
-# 许可:   本仓库 MIT。无第三方代码引入。覆盖: 全文件
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。覆盖: 全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations
 

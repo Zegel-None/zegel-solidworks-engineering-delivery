@@ -27,7 +27,7 @@
 #   `C:\\swapi\\types\\IView\\InsertBomTable6.md`（12 参；★ 用来造「有 BOM 表」那个前置）·
 #   `enums\\{swBomType_e,swBomConfigurationAnchorType_e}.md` ·
 #   ★★ `examples\\Add_Autoballoon_to_Face_Example_VB.md`（**调用序 + Preconditions**）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

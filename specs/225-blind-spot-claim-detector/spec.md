@@ -85,9 +85,9 @@ CLAIM.search('swsTopologyDemoldDirectionOption_e') → False ✗
 
 `CLAIM` 的正则从 `sw[A-Z]\w+` 改为 **`sws?[A-Z]\w+`**。
 
-- **来源**：本仓库自身门禁 `scripts/check_enum_values_vs_reflection.py`（本仓 MIT，自研）。
+- **来源**：本仓库自身门禁 `scripts/check_enum_values_vs_reflection.py`（本仓 MITNC-1.0，自研）。
 - **官方依据（判据侧）**：出厂反射转储 `_raw/reflect/enum_cosworks.txt`（`sws*` 枚举节）。
-- **许可**：本仓库 MIT。无第三方代码引入。
+- **许可**：本仓库 MITNC-1.0。无第三方代码引入。
 - **实测依据**：`CLAIM.search('swsTopologyDemoldDirectionOption_e')` 现为 `False`（见 §1.2）。
 
 ### FR-002 探测器必须认得出「反射 / 转储 / CHM / `_raw`」这类出处自称
@@ -96,7 +96,7 @@ CLAIM.search('swsTopologyDemoldDirectionOption_e') → False ✗
 
 - **来源**：同上。
 - **官方依据**：`_raw/reflect/*.txt`（反射转储）· `_raw/chm_cosworks/`（CHM 解包）—— 本仓三种出处源里的两种。
-- **许可**：本仓库 MIT。
+- **许可**：本仓库 MITNC-1.0。
 - **实测依据**：追加后盲区 47 → **54**，新暴露 7 张（见 §1.3 表下半）。
 - ★ **诚实边界**：`CLAIM` **仍是启发式**（窗口里出现这些词就算「自称」）。它**不**证明该表真有出处，
   只证明**该表旁边的人声称有** ⇒ 于是要求**表态**（把声称变成可核的一句话）。
@@ -122,7 +122,7 @@ CLAIM.search('swsTopologyDemoldDirectionOption_e') → False ✗
     ActivationOption_Deactivate = 0 · ActivationOption_Activate = 1
   ```
   三张表的值集分别为 `{0,1,2,5,6,7,8}` · `{0,1,2}` · `{0,1}` ⇒ **全部 ⊆ 对应枚举取值集**。
-- **许可**：本仓库 MIT。
+- **许可**：本仓库 MITNC-1.0。
 - ★ **不做**：**不逐行补 `# swXxx`** —— 这 10 张表的键是**本地语义键**（`"intel": 8`、`"Close": 0`），
   官方成员名**不在键里**；硬补只能靠人一一对表，成本高且易写错（★ 223 抓的「冒官方名」正是这类）。
   224 已经判过这个结论，本轮沿用。
@@ -136,7 +136,7 @@ CLAIM.search('swsTopologyDemoldDirectionOption_e') → False ✗
 - **为什么必须有**：★ 否则「改宽正则」这件事**没有可红的判据** —— 改前改后都能 exit 0，
   正是 223 判过的「空判据」形态。
 - **官方依据**：不适用（本项目自身门禁的契约）。
-- **许可**：本仓库 MIT。
+- **许可**：本仓库 MITNC-1.0。
 
 ### FR-005 表态可核性沿用 224 机制，不新造
 
@@ -144,7 +144,7 @@ CLAIM.search('swsTopologyDemoldDirectionOption_e') → False ✗
 **不新增** code、**不新增**子类、**不改**退出码语义（未覆盖仍**不**判罪，只判「未表态」）。
 
 - **来源**：`specs/224-.../spec.md` FR-002/FR-005。
-- **许可**：本仓库 MIT。
+- **许可**：本仓库 MITNC-1.0。
 
 ---
 

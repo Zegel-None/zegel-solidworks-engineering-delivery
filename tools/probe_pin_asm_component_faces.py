@@ -20,7 +20,7 @@
 # 官方依据: `IComponent2.GetBody()`（★ 出厂类型库反射）· `IBody2.GetFaces()` ·
 # `AddPinConnector(DispArrayComp1, DispArrayComp2, ErrorCode&)` · `swsAnalysisStudyTypeS
 # tatic = 0`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

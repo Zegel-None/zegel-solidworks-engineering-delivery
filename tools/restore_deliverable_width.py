@@ -35,7 +35,7 @@ sys.path.insert(0, str(R / "tools"))
 # 官方依据: IDimension::SetSystemValue3（经 `update_dimension_mm`，单位米）·
 #          IModelDoc2::EditRebuild3 · IModelDoc2::Save3（经 `save_document`）·
 #          `solid_body_extent_mm` 回读
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

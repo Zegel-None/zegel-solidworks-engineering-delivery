@@ -40,7 +40,7 @@
 # 官方依据: `specs/202-user-coverage-gaps/recon/official-obsolete-index.json`
 #   （★ `tools/build_obsolete_index.py` 生成，★ 只读官方 `C:\swapi\types\**\*.md` 的 `Obsolete` 段）·
 #   `scripts/sw_com_traps.DEPRECATED_ENTRIES` · `scripts/sw_com_traps.deprecated_successor`。
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

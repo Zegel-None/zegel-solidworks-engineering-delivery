@@ -70,7 +70,7 @@ from scripts.sw_sketch import active_sketch as _active_sketch  # noqa: E402
 #           ISketchRelationManager.GetRelationsCount / GetRelations /
 #           IFeature.GetFirstDisplayDimension + IDisplayDimension.GetNext2 /
 #           IFeature.EnumDisplayDimensions（交叉核对用）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

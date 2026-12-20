@@ -19,7 +19,7 @@ r"""@brief 验收命令：`animation_export` 的真机端到端 —— **导出�
 # 定位:   `capabilities.yaml` 的 `animation_export` 条目里 `evidence` 字段要指向的命令。
 # 官方签名依据: `IMotionStudy::SaveToAVI` / `IMotionStudyManager::CreateAVIParameter` /
 #         `IAVIParameter`（swmotionstudy 官方反射）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 连真机；**只用自己新建的文档**；收尾恢复 CommandInProgress 并关自己的文档。
 # ─────────────────────────────────────────────────────────────────────────
 """
@@ -83,7 +83,7 @@ OUT = Path(Path(__file__).resolve().parents[1] / "output" / "motion-avi-evidence
 #     「运动算例 1」duration=0.0/无马达 与「运动算例 2」duration=4.0/motor_count=1）
 #     ⇒ **必须按「含马达」挑**，否则导的是空算例；
 #   • `SaveToAVI` **返 `True` 也可能产出 0 字节文件**（「返回码撒谎」）⇒ 判据只看文件。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 连真机；只用自己新建的文档；收尾恢复 CommandInProgress。
 # ────────────────────────────────────────────────────────────────────
 #: ★★ 2026-10-01（轮 288）：`step()` **把异常记进证据**（不只打到 stdout）。

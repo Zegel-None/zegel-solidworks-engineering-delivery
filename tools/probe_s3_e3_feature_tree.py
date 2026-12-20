@@ -76,7 +76,7 @@ from scripts.sw_feature_readback import (  # noqa: E402
 #           IModelDocExtension.GetWhatsWrongCount（经 sw_feature_readback.whats_wrong）
 #           IDimension.SetSystemValue3（经 sw_document_data.update_dimension_mm，单位米）
 #           IPartDoc.GetBodies2(0,True) → IBody2.GetBodyBox()（读几何变化）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

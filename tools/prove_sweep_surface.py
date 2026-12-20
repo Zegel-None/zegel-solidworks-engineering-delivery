@@ -22,7 +22,7 @@
 #           rface sweep)）·
 #   `D:\AI\SW\_raw\enum_values_sldworks.txt`（`swFmRefSurface = 62`）·
 #   `c:\swapi\types\IModelDoc2\InsertSweepRefSurface{,2}.md`（★ 两条 Obsolete 行）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 #

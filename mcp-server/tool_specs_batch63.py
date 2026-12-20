@@ -30,7 +30,7 @@
 # 本仓 `scripts/sw_simulation.py` 的 `select_face_by_selector` / `resolve_face_selector`
 #  / `select_face_at` ·
 #   `FACE_SELECTORS = ('+x', '-x', '+y', '-y', '+z', '-z')`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

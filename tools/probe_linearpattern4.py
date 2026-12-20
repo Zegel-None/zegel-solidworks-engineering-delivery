@@ -27,7 +27,7 @@
 # 仓库:   本项目自身（真机验证）。
 # 文件:   tools/probe_linearpattern4.py
 # 定位:   ★ 阶段 2：`scripts/sw_part.py::linear_pattern` 的 `FeatureLinearPattern3`。
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

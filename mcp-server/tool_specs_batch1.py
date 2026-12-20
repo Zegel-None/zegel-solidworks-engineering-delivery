@@ -27,7 +27,7 @@
 #         参数**逐条照真实签名抄**（守卫测试用 `inspect.signature` 核）。
 # 官方签名依据: 不适用（本文件只做参数搬运，不做 COM 调用；
 #         被搬运的函数各自的官方依据在其源码的来源块里）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ **尚未接入 `mcp-server/server.py`**（单源原则，已知事实 24）。
 #   接入 = `register(mcp, SPECS_BATCH1, …, resolvers=SIM_RESOLVERS)` 一行。
 # 覆盖:   全文件

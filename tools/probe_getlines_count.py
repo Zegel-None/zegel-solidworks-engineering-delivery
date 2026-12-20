@@ -15,7 +15,7 @@ r"""@brief 探针：`get_lines` 对**1 条直线**到底读回几条？（轮 14
 # 文件:   tools/probe_getlines_count.py
 # 定位:   给 Spec Kit `059` 取证：`get_lines` 的返回条数语义。
 # 官方依据: `C:\swapi\types\ISketch\GetLines2.md`（若在）；出厂反射 `iface_*.txt`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

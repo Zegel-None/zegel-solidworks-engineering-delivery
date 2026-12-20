@@ -54,7 +54,7 @@
 #          `IModelDoc2.InsertCompositeCurve` · `IModelDoc2.EditRebuild3` ·
 #          `IModelDocExtension.GetWhatsWrongCount`（见 `scripts/sw_part.py` 与
 #          `scripts/sw_feature_readback.py` 的来源块）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 本批**不做保存**（红线：不碰高风险写操作）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────

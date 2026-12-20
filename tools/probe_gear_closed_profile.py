@@ -27,7 +27,7 @@
 # 定位:   ★ 业主 2026-10-10「方法要规范」—— ★ 用**真曲线**建闭合齿轮轮廓。
 # 官方依据: `c:\swapi\types\ISketchManager\CreateEquationSpline2.md`（★ 11 参）
 #         `c:\swapi\types\IFeatureManager\FeatureExtrusion3.md`（★ D1 = meters）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

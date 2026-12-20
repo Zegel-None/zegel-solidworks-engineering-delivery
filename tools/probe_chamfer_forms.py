@@ -27,7 +27,7 @@ r"""@brief 探针：`ISketchManager.CreateChamfer` 的**可行参数组合** —
 # 官方依据: `SketchSegment CreateChamfer(Int32 Type, Double Distance, Double AngleORdist
 #           )`；
 #          `swSketchChamferType_e` = DistanceAngle 0 / DistanceDistance 1 / DistanceEqual 2（**三源一致**）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

@@ -35,7 +35,7 @@
 # 4）·
 #   `C:\swapi\enums\swWrapSketchType_e.md` + 反射 `enum_values_sldworks.txt`（0/1/2）·
 #   `C:\swapi\examples\Create_Wrap_Feature_on_Multiple_Faces_Example_VB.md`（★ 调用序）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

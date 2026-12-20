@@ -12,7 +12,7 @@
 #   ④ ★★ **同族共 3 处**（此处 + `sw_assembly.py` 的 `MateEntityType` / `MateComponentName`）✓
 # 依据:   `scripts/sw_equation.py` L99-108 · `scripts/sw_assembly.py` 的同族两处 ·
 #         事实 62（负例是唯一证明）· 事实 51（范围要贴合组织单元）✓
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────
 from __future__ import annotations

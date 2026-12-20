@@ -73,7 +73,7 @@
 #         但**代码里读不出来** ⇒ 本轮用 `call_com_member` **让名字表态**。
 # 官方签名依据: 本次迁移**不改任何 COM 调用**（只是换个名字），
 #         各调用的官方依据在原函数的来源块里。
-# 许可:   本仓库 MIT（上游部分见 `THIRD-PARTY-NOTICES.md`）。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0（上游部分见 `THIRD-PARTY-NOTICES.md`）。无第三方代码引入。
 # 覆盖:   全文件 —— ⚠ 本块是**轮 145 迁移这件事**的说明，
 #         它**不替代**本文件里原有的、更精确的逐函数来源块。
 # ─────────────────────────────────────────────────────────────────────
@@ -103,7 +103,7 @@ except Exception:  # noqa: BLE001
 #         CreateGoal / RemoveConstraint / RemoveControl / BeginEdit / EndEdit；
 #         ICWStudy.get_TopologyStudyManager / get_TopologyStudyOptions；
 #         ICWStudyManager.CreateNewStudy3；swsAnalysisStudyTypeTopology_Static = 13。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 未在本机实测 SolidWorks（见 AGENTS.md 铁律 2）。本模块不启动 SolidWorks、
 #   不加载加载项，所有入口都要调用方传入已连接的应用对象。
 # ⚑ 出参约定（本项目内**尚未裁定**的冲突，此处显式标注而非默默选一边）:
@@ -949,7 +949,7 @@ def collect_topology_evidence(sw_app) -> dict[str, Any]:
 # ⚠ **参数语义未知的那几个成员**登记在 `TOPOLOGY_RESULTS_UNRESOLVED` 里（**不是实现**）
 # ，
 #     连同「为什么没实现」与「要补什么才能实现」——**避免下一个人重踩**。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 本函数**只读**，不改模型；不 `BeginEdit`/`EndEdit`，不弹窗。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────
@@ -1084,7 +1084,7 @@ def collect_topology_numbers(study) -> dict[str, Any]:
 # 定位:   拓扑研究的**读数与参数**回读报告（24h 段 2.2）。
 # 官方依据: `ICWTopologyStudyManager` / `ICWTopologyStudyOptions` 的官方成员
 #          （见本模块上方各来源块；官方例 `Create_Topology_Study_Example_VBA.txt`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   本段整体
 # ─────────────────────────────────────────────────────────────────────────────
 

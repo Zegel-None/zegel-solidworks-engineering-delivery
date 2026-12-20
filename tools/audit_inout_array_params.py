@@ -28,7 +28,7 @@ r"""@brief 审计：**数组类形参的 `[in,out]` 方向** —— 用**类型�
 # 定位:   给 Spec Kit `109` 用**新发现的方向信息**复核既有 byref 规则。
 # 官方依据: `D:/Program Files/SOLIDWORKS Corp/SOLIDWORKS/sldworks.tlb` 的方法表
 #          （`comtypes.client.GetModule(...)` → `<Iface>._methods_`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

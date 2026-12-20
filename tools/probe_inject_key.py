@@ -11,7 +11,7 @@
 # 依据: `mcp-server/tool_registry.py:507`「`kwargs[inject_as or inj] = resolver(params)`
 # 」
 #     + `register()`（`:559`）**不传 `inject_as`** ⇒ ★ 注入键字面上等于 `inject` 的值。
-#   许可:   本仓库 MIT。★ 无第三方代码引入。
+#   许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 #   覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

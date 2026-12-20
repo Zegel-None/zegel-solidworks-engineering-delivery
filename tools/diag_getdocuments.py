@@ -11,7 +11,7 @@
 #   ★ `ISldWorks.GetDocumentCount()` ⇒ 数量 ✓
 #   ★ 本脚本**不推断根因**，只**列出实测**：★ 哪种形状回什么、抛什么 ✓
 # 官方依据: `C:\swapi\types\ISldWorks\GetDocuments.md` · `GetDocumentCount.md`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 from __future__ import annotations

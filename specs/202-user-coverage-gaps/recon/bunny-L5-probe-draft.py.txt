@@ -46,7 +46,7 @@
 #     `C:\swapi\types\IView\IsBroken.md` → `System.bool IsBroken()`（★ 零参、可读：视图**是否已断开**）
 #     `C:\swapi\types\IView\GetBreakLines.md` → `System.object GetBreakLines()`（★ 零参、回 `Breaks` 集合 ⇒ 数组长度 = 断裂对数）
 #     `C:\swapi\types\IView\GetBreakLineCount2.md` → `System.int GetBreakLineCount2( out System.int Size )`（★ **带 out**）
-# 许可:   本仓库 MIT（上游部分见 `THIRD-PARTY-NOTICES.md`）。无第三方代码引入 —— ★ 本文件只读官方文档页 +
+# 许可:   本仓库 MITNC-1.0（上游部分见 `THIRD-PARTY-NOTICES.md`）。无第三方代码引入 —— ★ 本文件只读官方文档页 +
 #         沿用本仓既有探针的写法（铁律 1：来源是官方 API 文档 + 本项目自身既有模式）。
 # 覆盖:   全文件 —— ★ L5 档草稿：① 来源块 ② 四格探针 ③ 判据含可回读量 ④ 末尾「卡住的地方」如实清单。
 # ─────────────────────────────────────────────────────────────────────────────

@@ -21,7 +21,7 @@
 # 官方依据: `AddMate5.md:12`（Obsolete → `CreateMate`）· `:39-43`（三条分流）·
 #           `AddConcentricMateWithTolerance.md:27-29`（前置 + ★★ **反向指回 `AddMate5`** ⇒ 循环引用）·
 #           `AddDistanceMate.md:22-23,34,78`（柱面距离专用参数 + 选择要求）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   只读（★ 现场读源码与官方页；★ 本文件不写任何文件）
 # ────────────────────────────────────────────────────────────────────
 from __future__ import annotations

@@ -126,5 +126,5 @@ export function apply(ctx, config) {
 **机械检查**：`node tools/lean-lint.mjs tools.json` —— 报真实信息损失、待补清单、字节账。
 ## 许可
 
-MIT，见 [LICENSE](LICENSE) 与 [THIRD-PARTY.md](THIRD-PARTY.md)。
+MITNC-1.0，见 [LICENSE](LICENSE) 与 [THIRD-PARTY.md](THIRD-PARTY.md)。
 `cordis.patch.yml` 复述了 DeepSeek Harness 的一份 preset 组成（MIT，Copyright (c) 2026 DeepSeek）；插件源码为原创。

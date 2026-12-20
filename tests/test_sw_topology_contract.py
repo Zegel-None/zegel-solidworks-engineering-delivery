@@ -26,7 +26,7 @@ r"""sw_topology 的官方签名与事务纪律契约测试（不连接 SolidWork
 # 文件:   tests/test_sw_topology_contract.py —— 本文件自身
 # 定位:   护城河域「拓扑优化」的契约测试。被测对象 scripts/sw_topology.py。
 # 官方签名依据: D:\AI\SW\_raw\topo-reflect\{iface,enum}_cosworks.txt
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 未在本机实测（见 AGENTS.md 铁律 2）
 # 覆盖:   全文件
 # ────────────────────────────────────────────────────────────────────
@@ -355,7 +355,7 @@ def test_edit_still_calls_end_edit_when_action_raises(monkeypatch):
 #           ② **未跑过 ⇒ `{"status": "no_results", …}`，不抛未捕获异常、不静默空 dict**
 #         本文件用**假对象**（无 COM）把这两条形态**钉死** ——
 #         真机那一次由 `tools/capture_topology_evidence.py` 的闭环负责（003 已证）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # ⚠ 本文件**不连 SolidWorks**（沿用本文件既有约定：静态比对）。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────

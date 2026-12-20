@@ -51,7 +51,7 @@
 # · `C:\swapi\types\IModelDoc2\InsertFeatureReplaceFace.md`（`void ()` + mark 1/2 的 Rem
 # arks）
 #   · CHM / 反射：见同轮的 `docs/toolbar-ledger.md` 逐条核验
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件（★ 逐函数另有来源块）。
 # ─────────────────────────────────────────────────────────────────────
 #

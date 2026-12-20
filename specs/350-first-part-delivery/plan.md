@@ -27,7 +27,7 @@
 | I 缝合优先 | 全部复用本仓既有 `scripts/engineering/` 模块与既有 SolidWorks 工具 |
 | II 签名三源互证 | **每个新涉及的 COM 调用必须过 CHM + `C:\swapi` + 反射三源**，冲突以反射为准；进 `docs/signature-audit.md` |
 | III 查不到就写查不到 | 见下方「待查清单」 |
-| IV 许可红线 | 不引入外部代码；复用本仓 MIT |
+| IV 许可红线 | 不引入外部代码；复用本仓 MITNC-1.0 |
 | V 验收判据能跑 | tasks.md 每条带 `→ 验收:` |
 
 ### 待查清单（宪法原则 III）

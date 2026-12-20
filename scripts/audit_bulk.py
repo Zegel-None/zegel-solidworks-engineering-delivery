@@ -8,7 +8,7 @@
 #           存在）。本脚本只对明确列出的若干标准生效，且**证据里必须带该文件自己的
 #           用途串**（逐文件不同），防止用一句套话刷满覆盖率。
 # 官方依据: docs/state/INDEX.md 记录纪律（不凭记忆报数）；docs/known-facts.md 事实 62
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   docs/state/file-audit.jsonl（只改 verdict/evidence/round/checked_by 四列）
 # ⚠ 只允许落到 `derived-verified`：★ 它表示「用机械手段验证过行为」，不等于「读懂逻辑」；
 #   product-code 类**不许**用本脚本，必须由人/agent 逐文件读后写 `reviewed`。

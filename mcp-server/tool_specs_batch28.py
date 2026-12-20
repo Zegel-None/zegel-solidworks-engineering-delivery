@@ -50,7 +50,7 @@
 # 定位:   「孤立能力暴露」第二十八批 / 24h 计划 段 1.2（Spec Kit `142`）。
 # 官方签名依据: 不适用（只做参数搬运 + 回读包装）；ShapeFunction 依据见 `scripts/sw_simulation.py`
 #          的来源块（`ICWStudy.CreateMesh` / `RunAnalysis` / `Mesh.ElementCount` / `Results.GetPlotCount`）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 """

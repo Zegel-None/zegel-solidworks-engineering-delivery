@@ -34,7 +34,7 @@
 #   `C:\swapi\types\IFeatureManager\InsertMirrorFeature2.md`（★ mark 表）·
 # `C:\swapi\types\IFeatureManager\FeatureCircularPattern4.md`（★ `1 = 方向轴` · `4 = 特
 # 征`）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────────
 

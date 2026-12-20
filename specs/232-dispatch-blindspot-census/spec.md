@@ -74,7 +74,7 @@ elif (isinstance(f, ast.Attribute) and f.attr == fn.name
 
 - **来源**：本仓 `scripts/check_dispatch_entry_guard.py`（`_entry_sites()` 的三种形态为
   「已覆盖」口径）；形态清单由本轮真树量测得出（`output/_probe232_blindspots.py`）。
-- **license**：本仓库 MIT。无第三方代码引入。
+- **license**：本仓库 MITNC-1.0。无第三方代码引入。
 - **口径纪律**：取点/entries/已覆盖口径**全部 import，不重写** ——
   `check_dispatch_entry_guard.{iter_sources, scan, _entry_sites, _import_map, ROOT}`。
 
@@ -84,27 +84,27 @@ elif (isinstance(f, ast.Attribute) and f.attr == fn.name
 - **来源**：本仓纪律「**盲区必须被枚举且不会被悄悄扩大**」（spec 229 的 `exempt *` 语义）；
   与 spec 230 教训「**解析不出必须显式判出来，不能静默降级**」同族。
 - **理由**：静默漏点产出的读数**看起来像结论**（「可解析 362」），会把人骗到错的方向。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 
 ### FR-003 已覆盖口径的对照读数 + 零检查守卫
 必须打印「现有三种口径已覆盖的调用点总数」（真树 **362**）作为对照；
 且该数 **== 0** ⇒ `[zero-checked]` `[FAIL]`（事实 46：`检查过 0 个` 不许 PASS）。
 
 - **来源**：本仓既有纪律（`audit_byref_args.py` 的「≥300」同源）。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 
 ### FR-004 只增不减（下界冻结）
 「已覆盖调用点总数」**只允许增**；减少 ⇒ `[baseline-shrunk]` `[FAIL]`。
 
 - **来源**：spec 229/230/231 立的同族纪律。
 - **理由**：减少 = **取点漏了**，**不是**「问题解决了」。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 
 ### FR-005 合成树可跑（负例能在临时树上端到端红）
 扫描根可被 `DSH_DISPATCH_BLINDSPOT_ROOT` 覆盖 ⇒ 负例能在**仓库外**的合成树上跑。
 
 - **来源**：spec 225/228/231 的既有做法（`DSH_ENUM_GATE_ROOT` / `DSH_DISPATCH_ROOT` / `DSH_DISPATCH_BYREF_ROOT`）。
-- **license**：本仓 MIT。
+- **license**：本仓 MITNC-1.0。
 
 ## 三、非目标（明确不做）
 

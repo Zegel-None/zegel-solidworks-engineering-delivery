@@ -76,7 +76,7 @@ def _is_transient(dlg: dict) -> bool:
 #          结束必打 VERDICT。起因：2026-10-26 我因 PSR 实例冲突弹窗而干等超时。
 # 官方依据: Win32 User32（EnumWindows/GetWindowTextW/GetClassNameW/EnumChildWindows）
 #          与 subprocess 进程管理；截图复用 tools/sw_screenshot.capture
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 

@@ -13,7 +13,7 @@
 #         ★ spec 239 新增：`unsupported-path` 的 `alt` 两条自证（成员页必须存在 · 不得 Obsolete）
 #           —— 用 `judge_unsupported()` 纯函数**直接喂靶子**（真树上 `alt` 只写 `unknown`）。
 # 官方依据: 合成树夹具（只含被测对象）+ 真树
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────
 from __future__ import annotations

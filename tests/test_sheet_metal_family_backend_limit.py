@@ -7,7 +7,7 @@
 #         C:/swapi/types/{ISketchedBendFeatureData,ISMGussetFeatureData}/（★ 官方页**有** `AccessSelections`）
 # 定位:   ★ 280 只验了常量 37 ⇒ ★ 本轮把**同族的其余常量**逐个测 ⇒ ★★ **整族同一个因**。
 # 官方依据: 见上（★ 官方页）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   只读（★ 真机读数由探针产出；★ 本文件不连 COM）
 # ────────────────────────────────────────────────────────────────────
 from __future__ import annotations

@@ -29,7 +29,7 @@ r"""@brief 探针：`SaveBMP(0,0)` 与 `SaveAs3` 的宽度差，是不是「窗�
 # 定位:   给 Spec Kit `067` 解掉轮 146/147 的「未查明」。
 # 官方依据: `IModelDoc2.SaveBMP`（Remarks：宽高 ≤ 0 ⇒ 按窗口）·
 #          `IModelDocExtension.SaveAs3`（无尺寸入参）· Win32 `GetWindowRect`/`SetWindowPos`
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 """

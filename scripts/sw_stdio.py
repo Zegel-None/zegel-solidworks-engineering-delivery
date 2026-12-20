@@ -9,7 +9,7 @@
 #         ⇒ 收敛到这里。
 #         判据 = `scripts/check_repo_uniformity.py` 指标⑤「跨文件同函数体组」只降不升。
 # 官方依据: 不适用（本模块只调 Python 标准库 `sys.stdout.reconfigure`，不碰 COM）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

@@ -503,7 +503,7 @@ def collect_assembly_doc_evidence(doc, configuration: str = "") -> dict[str, Any
 # ⚠⚠ **本轮的范围与限度**：`ListExternalFileReferences2` 那 7 个 `Object&` 出参
 #    **没有**去啃（事实 47/68：pywin32 迟到绑定下多出参接口常拿不到值）
 #    ⇒ 本模块**只提供计数**；**内容读取标注「未查明」**。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   后续同级定义 —— 本块文档化下面三个函数。
 # ─────────────────────────────────────────────────────────────────────
 def edit_part_in_context(asm_model, component, *, silent=True, allow_read_only=True):
@@ -593,7 +593,7 @@ def list_external_file_references_count(component, *, include_hidden=False):
 #         ★ 成员名与**实参个数**取自本模块上方那张机械生成的登记表 `ASSEMBLY_DOC_ARITY`
 #         （★ 不手抄；`call_assembly_doc` 会在**发起调用之前**核个数）✓
 # 官方依据: 见上「文件」逐页；★ 语义以官方页为准（本段只做薄包装，不解释语义）
-# 许可:   本仓库 MIT。★ 无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。★ 无第三方代码引入。
 # 覆盖:   本段以下 9 个函数（自 `create_exploded_view` 至 `edit_explode_parameters`）
 # ⚠ 未查证（如实标）：`.swb`/VSTA 与 VBA 在 `ModuleName` 语义上的差别（`RunMacro2` 那页
 # Remarks 为空）；

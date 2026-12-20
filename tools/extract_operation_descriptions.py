@@ -26,7 +26,7 @@ python tools/extract_operation_descriptions.py --show 20  # 另打印前 20 条
 # ★ 来源与许可：`Eduardof0nt/Solidworks-MCP-Server`（**MIT**）· `andrewbartels1/Solidwor
 # ksMCP-python`
 #   （**MIT**）—— ★ **只读其工具名与描述文本用于对照**，★ 未抄其代码。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

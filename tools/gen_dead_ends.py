@@ -25,7 +25,7 @@ python tools/gen_dead_ends.py --check    # 只比对（★ 供门禁用）：文
 # 文件:   tools/gen_dead_ends.py
 # 定位:   把"已走死的路"从 capabilities.yaml 抽成一张开工前该扫的表（防止重走）。
 # 官方依据: 不适用（★ 读的是本项目自己的能力清单）。
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

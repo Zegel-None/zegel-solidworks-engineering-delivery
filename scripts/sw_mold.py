@@ -30,7 +30,7 @@
 #         MoldUndercutDetect(Int32, Int32, Boolean, Double, Double, Double)
 #         GetPartingLinesCount / GetPartingSurfacesCount / GetCavitySurfacesCount /
 #         GetCoreSurfacesCount；get_/set_PartingType、get_/set_CoreCavitySplit
-# 许可:   本仓库 MIT；来源 MIT，版权声明见 THIRD-PARTY-NOTICES.md。
+# 许可:   本仓库 MITNC-1.0；来源 MIT，版权声明见 THIRD-PARTY-NOTICES.md。
 # ⚠ **未在本机实测**（铁律 2）：模具设计需要具体选面与拔模方向参考，
 #   本模块只做签名对齐与契约测试 ⇒ capabilities.yaml 的 level 只能标 `stitched`。
 # ⚠ **多个参数语义查不到**（CHM 无这些方法的独立说明页、`C:\\swapi` 未收录、
@@ -50,7 +50,7 @@
 #         但**代码里读不出来** ⇒ 本轮用 `call_com_member` **让名字表态**。
 # 官方签名依据: 本次迁移**不改任何 COM 调用**（只是换个名字），
 #         各调用的官方依据在原函数的来源块里。
-# 许可:   本仓库 MIT（上游部分见 `THIRD-PARTY-NOTICES.md`）。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0（上游部分见 `THIRD-PARTY-NOTICES.md`）。无第三方代码引入。
 # 覆盖:   全文件 —— ⚠ 本块是**轮 145 迁移这件事**的说明，
 #         它**不替代**本文件里原有的、更精确的逐函数来源块。
 # ─────────────────────────────────────────────────────────────────────
@@ -89,7 +89,7 @@ __all__ = [
 #         —— **查不到**（见模块头与来源缺陷记录）。官方另有只读的 `IGetPartingLines`
 #         与属性 `PartingLines`，但**创建**入口只有这一个。
 # 官方签名依据: Feature InsertMoldPartingLine(Boolean)
-# 许可:   本仓库 MIT。
+# 许可:   本仓库 MITNC-1.0。
 # 覆盖:   本函数整体（自本行至函数结束）
 # ─────────────────────────────────────────────────────────────────────────
 def insert_parting_line(model, *, draft_analysis: bool = True):
@@ -119,7 +119,7 @@ def insert_parting_line(model, *, draft_analysis: bool = True):
 # 定位:   IFeatureManager 的模具族其余入口。**署名归本项目自身**（照反射补，来源未覆盖
 #           ）。
 # 官方签名依据: 见模块头「官方签名依据」段逐条
-# 许可:   本仓库 MIT。
+# 许可:   本仓库 MITNC-1.0。
 # 覆盖:   本函数整体（自本行至函数结束）
 # ─────────────────────────────────────────────────────────────────────────
 def insert_parting_surface(
@@ -348,7 +348,7 @@ def mold_undercut_detect(
 # 官方签名依据: GetPartingLinesCount / GetPartingSurfacesCount / GetCavitySurfacesCount
 # /
 #         GetCoreSurfacesCount / get_PartingType / get_CoreCavitySplit
-# 许可:   本仓库 MIT。
+# 许可:   本仓库 MITNC-1.0。
 # 覆盖:   本函数整体（自本行至函数结束）
 # ─────────────────────────────────────────────────────────────────────────
 def mold_evidence(model) -> dict:

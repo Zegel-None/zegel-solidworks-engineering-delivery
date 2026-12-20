@@ -10,7 +10,7 @@
 #   ★★ **保守方向**：路径为空的（新建未存盘）**算非我方**，除非显式 `allow_untitled=True` ✓
 # 官方依据: `C:\swapi\types\ISldWorks\GetDocuments.md` + `Get_Paths_of_Open_Documents_Example_VB.md`
 #   ★ 并**据官方 Remarks 排除了** `GetFirstDocument`（装配体时它返回首个组件，不是完整枚举）
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────
 from __future__ import annotations

@@ -16,7 +16,7 @@
 #        System.object ExportData, System.object AdvancedSaveAsOptions,
 #        out System.int Errors, out System.int Warnings )`
 #   · 同文件 `export_to_image` 是**同仓里能用**的那个（★ 它传 7 个）⇒ **正解就在同一个文件里** ✓
-# 许可:   本仓库 MIT。无第三方代码引入。
+# 许可:   本仓库 MITNC-1.0。无第三方代码引入。
 # 覆盖:   全文件
 # ─────────────────────────────────────────────────────────────────────────
 from __future__ import annotations

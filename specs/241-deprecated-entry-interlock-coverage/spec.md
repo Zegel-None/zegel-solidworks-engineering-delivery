@@ -13,15 +13,15 @@
 
 | # | 需求 | 来源 | 许可 |
 |---|---|---|---|
-| FR-001 | **先量**：全仓（`scripts/sw_*.py`，排除 `sw_api_*` 反射转储）里，**靶子表成员的调用**有多少、**分别是什么形态**（字面量 / 点式） | 本项目自身（`tests/test_deprecated_entry_interlock.py::_scan_calls`） | 本仓库 MIT |
+| FR-001 | **先量**：全仓（`scripts/sw_*.py`，排除 `sw_api_*` 反射转储）里，**靶子表成员的调用**有多少、**分别是什么形态**（字面量 / 点式） | 本项目自身（`tests/test_deprecated_entry_interlock.py::_scan_calls`） | 本仓库 MITNC-1.0 |
 | FR-002 | `sw_com_traps.DEPRECATED_ENTRIES` **新增** `("IAssemblyDoc", "AddMate5"): "CreateMate"` | `C:\swapi\types\IAssemblyDoc\AddMate5.md:12`（`Obsolete. Superseded by [[IAssemblyDoc::CreateMate.]]`）· `CreateMate.md`（`grep -c -i obsolete` = **0**） | 官方文档（非开源，无第三方许可） |
-| FR-003 | 扫描器**必须同时收两种形态**：① 字面量 `get_com_member(obj, "Name", …)`；② **点式** `obj.Name(…)` | 本项目自身（实测 `AddMate5` 在真树上**是点式**调的 ⇒ 原扫描读成 **0 处**） | 本仓库 MIT |
-| FR-004 | 扫描器**必须认 `call_assembly_doc(doc, member, …)`** 这个成员名载体（spec 228 的受登记访问器） | 本项目自身（`scripts/sw_assembly_doc.py::call_assembly_doc`） | 本仓库 MIT |
-| FR-005 | 登记表 `_REGISTERED` **按「文件 → 成员名 → 处数」登记**，**不按行号** | 本项目自身 + 本仓纪律「判据按**名字**定位，不按行号」 | 本仓库 MIT |
-| FR-006 | **登记表不许有死条目**：登记值 > 真树处数 ⇒ **红**（修好了请删登记） | 本项目自身（`tests/test_save_routing_interlock.py` 那条 `(916, "SaveAs")` 的实录） | 本仓库 MIT |
-| FR-007 | 新判据必须**自带合成负例**（点式 / 字面量 / `call_assembly_doc` 三种形态各一），并**冻结边界**（正确后继 `CreateMate` **不得**被误报） | 本项目自身（事实 62「负例是唯一的证明」） | 本仓库 MIT |
-| FR-008 | **不改任何生产调用路由**（`sw_assembly.py:415` / `sw_assembly_doc.py:364` / `sw_connect.py:1167` 三处**保持原样**） | 铁律 2（无真机证据不得升级 `level`）+ 硬约束⑥ | 本仓库 MIT |
-| FR-009 | `tests/test_save_routing_interlock.py` 里那条**死登记**（行号漂到 916、且从没被读过）改成**按名字**，并由新判据**真的去核** | 本项目自身 | 本仓库 MIT |
+| FR-003 | 扫描器**必须同时收两种形态**：① 字面量 `get_com_member(obj, "Name", …)`；② **点式** `obj.Name(…)` | 本项目自身（实测 `AddMate5` 在真树上**是点式**调的 ⇒ 原扫描读成 **0 处**） | 本仓库 MITNC-1.0 |
+| FR-004 | 扫描器**必须认 `call_assembly_doc(doc, member, …)`** 这个成员名载体（spec 228 的受登记访问器） | 本项目自身（`scripts/sw_assembly_doc.py::call_assembly_doc`） | 本仓库 MITNC-1.0 |
+| FR-005 | 登记表 `_REGISTERED` **按「文件 → 成员名 → 处数」登记**，**不按行号** | 本项目自身 + 本仓纪律「判据按**名字**定位，不按行号」 | 本仓库 MITNC-1.0 |
+| FR-006 | **登记表不许有死条目**：登记值 > 真树处数 ⇒ **红**（修好了请删登记） | 本项目自身（`tests/test_save_routing_interlock.py` 那条 `(916, "SaveAs")` 的实录） | 本仓库 MITNC-1.0 |
+| FR-007 | 新判据必须**自带合成负例**（点式 / 字面量 / `call_assembly_doc` 三种形态各一），并**冻结边界**（正确后继 `CreateMate` **不得**被误报） | 本项目自身（事实 62「负例是唯一的证明」） | 本仓库 MITNC-1.0 |
+| FR-008 | **不改任何生产调用路由**（`sw_assembly.py:415` / `sw_assembly_doc.py:364` / `sw_connect.py:1167` 三处**保持原样**） | 铁律 2（无真机证据不得升级 `level`）+ 硬约束⑥ | 本仓库 MITNC-1.0 |
+| FR-009 | `tests/test_save_routing_interlock.py` 里那条**死登记**（行号漂到 916、且从没被读过）改成**按名字**，并由新判据**真的去核** | 本项目自身 | 本仓库 MITNC-1.0 |
 
 ## 二、★★★ 先量：两处覆盖缺口（FR-001 的读数）
 
